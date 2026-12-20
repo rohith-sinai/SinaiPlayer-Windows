@@ -43,18 +43,18 @@
         </Grid.ColumnDefinitions>
 
 
-        <StackPanel Grid.Column="0" Margin="6,0,0,0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Visibility="{Binding CombinedTitleVisibility}">
-            <TextBlock Text="{Binding Title}" FontSize="14" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
-            <TextBlock Text="{Binding SubTitle}" Opacity="0.7" FontSize="13.7" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+        <StackPanel Grid.Column="0" Margin="6,0,0,0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Visibility="{x:Bind ((vm:PlaylistItemViewModel)DataContext).CombinedTitleVisibility, Mode=OneWay}">
+            <TextBlock Text="{x:Bind ((vm:PlaylistItemViewModel)DataContext).Title, Mode=OneWay}" FontSize="14" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" />
+            <TextBlock Text="{x:Bind ((vm:PlaylistItemViewModel)DataContext).SubTitle, Mode=OneWay}" Opacity="0.7" FontSize="13.7" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
         </StackPanel>
 
-        <Grid Grid.Column="0" Visibility="{Binding TitleVisibility}" Margin="6,0,0,0">
+        <Grid Grid.Column="0" Visibility="{x:Bind ((vm:PlaylistItemViewModel)DataContext).TitleVisibility, Mode=OneWay}" Margin="6,0,0,0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="*" />
                 <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
 
-            <TextBlock Grid.Column="0" Text="{Binding Title}" FontSize="14"  HorizontalAlignment="Stretch"  VerticalAlignment="Center" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxLines="1"/>
+            <TextBlock Grid.Column="0" Text="{x:Bind ((vm:PlaylistItemViewModel)DataContext).Title, Mode=OneWay}" FontSize="14"  HorizontalAlignment="Stretch"  VerticalAlignment="Center" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxLines="1"/>
 
             <StackPanel x:Name="HoverContainer" Grid.Column="1" Orientation="Horizontal" Visibility="Collapsed">
                 <Button Click="Play_HoverButton_Click" Height="30" Width="30" Background="Transparent" BorderThickness="0" Padding="0" CornerRadius="15" Margin="12,0,8,0">

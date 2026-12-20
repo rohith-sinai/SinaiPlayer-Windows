@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>افزودن</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>افزودن به فهرست پخش</value></data>
+<data name="Album" xml:space="preserve"><value>آلبوم</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>ویرایشگر معلومات آلبوم</value></data>
+<data name="Albums" xml:space="preserve"><value>آلبوم‌ها</value></data>
+<data name="Artist" xml:space="preserve"><value>هنرمند</value></data>
+<data name="Artists" xml:space="preserve"><value>هنرمندان</value></data>
+<data name="Back" xml:space="preserve"><value>بازگشت</value></data>
+<data name="Cancel" xml:space="preserve"><value>لغو</value></data>
+<data name="Close" xml:space="preserve"><value>بستن</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>ایجاد فهرست پخش</value></data>
+<data name="DateAdded" xml:space="preserve"><value>تاریخ افزودن</value></data>
+<data name="Delete" xml:space="preserve"><value>حذف</value></data>
+<data name="Done" xml:space="preserve"><value>انجام شد</value></data>
+<data name="Edit" xml:space="preserve"><value>ویرایش</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>{0} که می‌خواهید باز کنید، موجود نیست یا برای همیشه حذف شده است.</value></data>
+<data name="Info" xml:space="preserve"><value>معلومات</value></data>
+<data name="Last" xml:space="preserve"><value>آخرین</value></data>
+<data name="Music" xml:space="preserve"><value>موسیقی</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>فهرست پخش جدید</value></data>
+<data name="Next" xml:space="preserve"><value>بعدی</value></data>
+<data name="Now" xml:space="preserve"><value>اکنون</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>در حال پخش</value></data>
+<data name="Pause" xml:space="preserve"><value>مکث</value></data>
+<data name="Play" xml:space="preserve"><value>پخش</value></data>
+<data name="Playlists" xml:space="preserve"><value>فهرست‌های پخش</value></data>
+<data name="Previous" xml:space="preserve"><value>قبلی</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>سال انتشار</value></data>
+<data name="Remove" xml:space="preserve"><value>برداشتن</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>برداشتن از فهرست پخش</value></data>
+<data name="Repeat" xml:space="preserve"><value>تکرار</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>بدون تکرار</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>تکرار خاموش</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>تکرار روشن</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>تکرار یک مورد</value></data>
+<data name="Save" xml:space="preserve"><value>ذخیره</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>ذخیره صف پخش</value></data>
+<data name="Search" xml:space="preserve"><value>جستجو</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>انتخاب ترتیب</value></data>
+<data name="Settings" xml:space="preserve"><value>تنظیمات</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>نمایش آلبوم</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>نمایش هنرمند</value></data>
+<data name="Shuffle" xml:space="preserve"><value>پخش تصادفی</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>پخش تصادفی همه</value></data>
+<data name="Song" xml:space="preserve"><value>آهنگ</value></data>
+<data name="SongInfo" xml:space="preserve"><value>معلومات آهنگ</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>ویرایشگر معلومات آهنگ</value></data>
+<data name="Songs" xml:space="preserve"><value>آهنگ‌ها</value></data>
+<data name="SortBy" xml:space="preserve"><value>مرتب‌سازی بر اساس</value></data>
+<data name="Speed" xml:space="preserve"><value>سرعت</value></data>
+<data name="Stop" xml:space="preserve"><value>توقف</value></data>
+<data name="Title" xml:space="preserve"><value>عنوان</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>معلومات ویدیو</value></data>
+<data name="Videos" xml:space="preserve"><value>ویدیوها</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>این مورد پیدا نشد</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>حذف {0}</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>آیا از Sinai Player لذت می‌برید؟</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player به‌طور کامل از کمک‌های مالی طرفداران ما تأمین می‌شود. اگر از استفاده این برنامه لذت می‌برید، لطفاً با یک کمک کوچک از ما پشتیبانی کنید. این کمک به ما در پرداخت هزینه‌های سرور، ساختن ویژگی‌های جدید و فراهم کردن تجربه‌ای بدون تبلیغات برای شما کمک می‌کند.</value></data>
+<data name="Donate" xml:space="preserve"><value>کمک مالی</value></data>
+<data name="RateUs" xml:space="preserve"><value>به ما امتیاز دهید</value></data>
+<data name="Later" xml:space="preserve"><value>بعداً</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>پروفایل توسعه‌دهنده</value></data>
+<data name="Position" xml:space="preserve"><value>موقعیت</value></data>
+<data name="Index" xml:space="preserve"><value>شاخص</value></data>
+<data name="SongArtist" xml:space="preserve"><value>هنرمند آهنگ</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>هنرمند آلبوم</value></data>
+<data name="Genre" xml:space="preserve"><value>سبک</value></data>
+<data name="Composer" xml:space="preserve"><value>آهنگساز</value></data>
+<data name="Genres" xml:space="preserve"><value>سبک‌ها</value></data>
+<data name="Composers" xml:space="preserve"><value>آهنگسازان</value></data>
+<data name="Unknown" xml:space="preserve"><value>ناشناخته</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>دیگر این را نشان نده</value></data>
+<data name="SongNumber" xml:space="preserve"><value>شماره آهنگ</value></data>
+<data name="Format" xml:space="preserve"><value>قالب</value></data>
+<data name="FileSize" xml:space="preserve"><value>اندازه فایل</value></data>
+<data name="BitRate" xml:space="preserve"><value>نرخ بیت</value></data>
+<data name="FileLocation" xml:space="preserve"><value>محل فایل</value></data>
+<data name="File" xml:space="preserve"><value>فایل</value></data>
+<data name="Folder" xml:space="preserve"><value>پوشه</value></data>
+<data name="Folders" xml:space="preserve"><value>پوشه‌ها</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>نمایش در پوشه</value></data>
+<data name="Duration" xml:space="preserve"><value>مدت زمان</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>هنرمند ناشناخته</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>آلبوم ناشناخته</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>نسخه</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>پروفایل توسعه‌دهنده</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>مجوزهای متن‌باز</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>سیاست حفظ حریم خصوصی</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>ارسال بازخورد</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. تمامی حقوق محفوظ است.</value></data>
+<data name="About" xml:space="preserve"><value>درباره</value></data>
+<data name="General" xml:space="preserve"><value>عمومی</value></data>
+<data name="Metadata" xml:space="preserve"><value>فراداده</value></data>
+<data name="Light" xml:space="preserve"><value>روشن</value></data>
+<data name="Dark" xml:space="preserve"><value>تاریک</value></data>
+<data name="System" xml:space="preserve"><value>سیستم</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>نمایش تصاویر متحرک هنرمند هنگام پخش آهنگ</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>بارگیری تصاویر آلبوم و سایر معلومات از اینترنت</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>حالت پوسته</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>پوشه‌های رسانه</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>انتخاب کنید که فایل‌های موسیقی و ویدیو در کجا جستجو شوند</value></data>
+<data name="AddFolder" xml:space="preserve"><value>افزودن پوشه</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>فایل حذف‌شده</value></data>
+<data name="UnTitled" xml:space="preserve"><value>بدون عنوان {0}</value></data>
+<data name="Item" xml:space="preserve"><value>مورد</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>هیچ آهنگ یا ویدیویی وجود ندارد</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>این {0} با نام «{1}» برای همیشه از دستگاه شما حذف خواهد شد.</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} برای همیشه از دستگاه شما حذف خواهند شد.</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>این فایل‌ها برای همیشه از دستگاه شما حذف خواهند شد.</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>نتایج برای «{0}»</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>حذف فهرست پخش</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>این فهرست پخش با نام «{0}» حذف خواهد شد.</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>ویرایشگر معلومات فهرست پخش</value></data>
+<data name="Modify" xml:space="preserve"><value>تغییر</value></data>
+<data name="Video" xml:space="preserve"><value>ویدیو</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>«{0}» را از این فهرست پخش برمی‌دارد.</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>برداشتن از {0}</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>برداشتن پوشه</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>برداشتن «{0}» از فهرست پوشه‌های مورد بررسی برای فایل‌های رسانه‌ای</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>مجموعه آفلاین</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>پوشه‌های حاوی رسانه‌های خود را انتخاب کنید و کتابخانه شخصی‌تان را بسازید</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>تجربه‌ای فراگیر</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>فراداده رسانه‌های خریداری‌شده دیجیتالی، استخراج‌شده از سی‌دی یا دانلودشده شما را فراهم می‌کند</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>کیفیت بدون افت</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>از طیف گسترده‌ای از قالب‌های صوتی و تصویری پشتیبانی می‌کند و آن‌ها را به‌نرمی پخش می‌کند</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>به Sinai Player خوش آمدید</value></data>
+<data name="Continue" xml:space="preserve"><value>ادامه</value></data>
+<data name="QueueList" xml:space="preserve"><value>فهرست صف پخش</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>چیزی پیدا نشد</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>به نظر می‌رسد هیچ {0} در پوشه‌های انتخاب‌شده شما پیدا نشد. پوشه دیگری را انتخاب کنید.</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>وارد کردن پوشه‌ها</value></data>
+<data name="AddingItems" xml:space="preserve"><value>در حال افزودن موارد ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>در حال برداشتن موارد ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>در حال بررسی موارد جدید</value></data>
+<data name="AddedItems" xml:space="preserve"><value>{0} مورد افزوده شد</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>هیچ فهرست پخشی وجود ندارد</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>فهرست‌های پخشی که ایجاد می‌کنید در اینجا نمایش داده خواهند شد</value></data>
+<data name="RemovedItems" xml:space="preserve"><value>{0} مورد برداشته شد</value></data>
+</root>

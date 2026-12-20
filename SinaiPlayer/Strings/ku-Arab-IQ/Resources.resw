@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>زیادکردن</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>زیادکردن بۆ لیستی گۆرانییەکان</value></data>
+<data name="Album" xml:space="preserve"><value>ئەلبووم</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>دەستکاریکەری زانیاری ئەلبووم</value></data>
+<data name="Albums" xml:space="preserve"><value>ئەلبوومەکان</value></data>
+<data name="Artist" xml:space="preserve"><value>هونەرمەند</value></data>
+<data name="Artists" xml:space="preserve"><value>هونەرمەندەکان</value></data>
+<data name="Back" xml:space="preserve"><value>گەڕانەوە</value></data>
+<data name="Cancel" xml:space="preserve"><value>هەڵوەشاندنەوە</value></data>
+<data name="Close" xml:space="preserve"><value>داخستن</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>دروستکردنی لیستی گۆرانییەکان</value></data>
+<data name="DateAdded" xml:space="preserve"><value>بەرواری زیادکردن</value></data>
+<data name="Delete" xml:space="preserve"><value>سڕینەوە</value></data>
+<data name="Done" xml:space="preserve"><value>تەواو</value></data>
+<data name="Edit" xml:space="preserve"><value>دەستکاریکردن</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>ئەو {0} ـەی هەوڵی کردنەوەی دەدەیت ون بووە یان بە تەواوی سڕاوەتەوە.</value></data>
+<data name="Info" xml:space="preserve"><value>زانیاری</value></data>
+<data name="Last" xml:space="preserve"><value>دواترین</value></data>
+<data name="Music" xml:space="preserve"><value>مۆسیقا</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>لیستی گۆرانیی نوێ</value></data>
+<data name="Next" xml:space="preserve"><value>دواتر</value></data>
+<data name="Now" xml:space="preserve"><value>ئێستا</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>ئێستا لە پەخشکردندایە</value></data>
+<data name="Pause" xml:space="preserve"><value>وەستاندن</value></data>
+<data name="Play" xml:space="preserve"><value>لێدان</value></data>
+<data name="Playlists" xml:space="preserve"><value>لیستەکانی گۆرانی</value></data>
+<data name="Previous" xml:space="preserve"><value>پێشوو</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>ساڵی بڵاوکردنەوە</value></data>
+<data name="Remove" xml:space="preserve"><value>لابردن</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>لابردن لە لیستی گۆرانییەکان</value></data>
+<data name="Repeat" xml:space="preserve"><value>دووبارەکردنەوە</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>بێ دووبارەکردنەوە</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>دووبارەکردنەوە کوژاوەیە</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>دووبارەکردنەوە کارایە</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>دووبارەکردنەوەی یەک دانە</value></data>
+<data name="Save" xml:space="preserve"><value>پاشەکەوتکردن</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>پاشەکەوتکردنی ڕیزبەندی</value></data>
+<data name="Search" xml:space="preserve"><value>گەڕان</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>هەڵبژاردنی ڕیزبەندی</value></data>
+<data name="Settings" xml:space="preserve"><value>ڕێکخستنەکان</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>پیشاندانی ئەلبووم</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>پیشاندانی هونەرمەند</value></data>
+<data name="Shuffle" xml:space="preserve"><value>تێکەڵکردن</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>تێکەڵکردنی هەمووی</value></data>
+<data name="Song" xml:space="preserve"><value>گۆرانی</value></data>
+<data name="SongInfo" xml:space="preserve"><value>زانیاری گۆرانی</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>دەستکاریکەری زانیاری گۆرانی</value></data>
+<data name="Songs" xml:space="preserve"><value>گۆرانییەکان</value></data>
+<data name="SortBy" xml:space="preserve"><value>ڕیزکردن بەپێی</value></data>
+<data name="Speed" xml:space="preserve"><value>خێرایی</value></data>
+<data name="Stop" xml:space="preserve"><value>وەستاندن</value></data>
+<data name="Title" xml:space="preserve"><value>ناونیشان</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>زانیاری ڤیدیۆ</value></data>
+<data name="Videos" xml:space="preserve"><value>ڤیدیۆکان</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>نەتوانرا ئەمە بدۆزرێتەوە</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>سڕینەوەی {0}</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>چێژ لە Sinai Player وەردەگریت؟</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player بە تەواوی بەخششی ئەو دۆستانە بەڕێوە دەچێت کە پشتیوانیمان دەکەن. ئەگەر حەزت لە بەکارهێنانی ئەم ئەپەیە، تکایە بە بەخشینێکی بچووک پشتیوانیمان بکە. ئەمە یارمەتیمان دەدات تێچووی سێرڤەرەکانمان دابین بکەین، تایبەتمەندیی نوێ بەردەوام زیاد بکەین و ئەزموونێکی بێ ڕیکلامت پێشکەش بکەین.</value></data>
+<data name="Donate" xml:space="preserve"><value>بەخشین</value></data>
+<data name="RateUs" xml:space="preserve"><value>هەڵسەنگاندنمان بکە</value></data>
+<data name="Later" xml:space="preserve"><value>دواتر</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>پرۆفایلی پەرەپێدەر</value></data>
+<data name="Position" xml:space="preserve"><value>شوێن</value></data>
+<data name="Index" xml:space="preserve"><value>ژمارەی ڕیز</value></data>
+<data name="SongArtist" xml:space="preserve"><value>هونەرمەندی گۆرانی</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>هونەرمەندی ئەلبووم</value></data>
+<data name="Genre" xml:space="preserve"><value>جۆر</value></data>
+<data name="Composer" xml:space="preserve"><value>ئاوازدانەر</value></data>
+<data name="Genres" xml:space="preserve"><value>جۆرەکان</value></data>
+<data name="Composers" xml:space="preserve"><value>ئاوازدانەرەکان</value></data>
+<data name="Unknown" xml:space="preserve"><value>نەزانراو</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>جارێکی تر ئەمە پیشان مەدە</value></data>
+<data name="SongNumber" xml:space="preserve"><value>ژمارەی گۆرانی</value></data>
+<data name="Format" xml:space="preserve"><value>فۆرمات</value></data>
+<data name="FileSize" xml:space="preserve"><value>قەبارەی فایل</value></data>
+<data name="BitRate" xml:space="preserve"><value>ڕێژەی بیت</value></data>
+<data name="FileLocation" xml:space="preserve"><value>شوێنی فایل</value></data>
+<data name="File" xml:space="preserve"><value>فایل</value></data>
+<data name="Folder" xml:space="preserve"><value>بوخچە</value></data>
+<data name="Folders" xml:space="preserve"><value>بوخچەکان</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>پیشاندان لە بوخچەدا</value></data>
+<data name="Duration" xml:space="preserve"><value>ماوە</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>هونەرمەندی نەناسراو</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>ئەلبوومی نەناسراو</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>وەشان</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>پرۆفایلی پەرەپێدەر</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>مۆڵەتەکانی سەرچاوەکراوە</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>سیاسەتی تایبەتمەندی</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>ناردنی ڕاوبۆچوون</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. هەموو مافەکان پارێزراون.</value></data>
+<data name="About" xml:space="preserve"><value>دەربارە</value></data>
+<data name="General" xml:space="preserve"><value>گشتی</value></data>
+<data name="Metadata" xml:space="preserve"><value>زانیارییەکان</value></data>
+<data name="Light" xml:space="preserve"><value>ڕووناک</value></data>
+<data name="Dark" xml:space="preserve"><value>تاریک</value></data>
+<data name="System" xml:space="preserve"><value>سیستەم</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>پیشاندانی وێنەی جووڵاوەی هونەرمەند لە کاتی لێدانی گۆرانیدا</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>وەرگرتنی وێنەی ئەلبووم و زانیارییەکانی تر لە سەر ئینتەرنێت</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>شێوازی ڕووکار</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>بوخچەکانی میدیا</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>ئەو شوێنانە هەڵبژێرە کە بۆ دۆزینەوەی فایلەکانی مۆسیقا و ڤیدیۆیان تێدا بگەڕێین</value></data>
+<data name="AddFolder" xml:space="preserve"><value>زیادکردنی بوخچە</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>فایلی سڕاوە</value></data>
+<data name="UnTitled" xml:space="preserve"><value>بێ ناونیشان {0}</value></data>
+<data name="Item" xml:space="preserve"><value>بڕگە</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>هیچ گۆرانی یان ڤیدیۆیەک نییە</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>ئەم {0} ـە بە ناوی '{1}' بۆ هەمیشە لە ئامێرەکەت دەسڕدرێتەوە</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} بۆ هەمیشە لە ئامێرەکەت دەسڕدرێنەوە</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>ئەم فایلانە بۆ هەمیشە لە ئامێرەکەت دەسڕدرێنەوە</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>ئەنجامەکانی گەڕان بۆ "{0}"</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>سڕینەوەی لیستی گۆرانی</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>ئەم لیستی گۆرانییە بە ناوی '{0}' دەسڕدرێتەوە</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>دەستکاریکەری زانیاری لیستی گۆرانی</value></data>
+<data name="Modify" xml:space="preserve"><value>گۆڕانکاری</value></data>
+<data name="Video" xml:space="preserve"><value>ڤیدیۆ</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>'{0}' لەم لیستی گۆرانییە لادەبات</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>لابردن لە {0}</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>لابردنی بوخچە</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>"{0}" لە گەڕان بەدوای فایلەکانی میدیا لاببە</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>کۆمەڵەی ئۆفلاین</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>ئەو بوخچانە هەڵبژێرە کە میدیای تێدایە و کتێبخانەی تایبەتی خۆت دروست بکە</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>ئەزموونێکی قووڵ</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>زانیارییەکانی میدیای کڕدراوی دیجیتاڵی، سی‌دییە ڕیپکراوەکان یان میدیای داگیراوت پێشکەش دەکات</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>کوالێتی بێ لەدەستدانی داتا</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>پشتیوانی لە ژمارەیەکی زۆر لە فۆرماتەکانی دەنگ و ڤیدیۆ دەکات و بە نەرمی پەخشیان دەکات</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>بەخێربێیت بۆ Sinai Player</value></data>
+<data name="Continue" xml:space="preserve"><value>بەردەوامبوون</value></data>
+<data name="QueueList" xml:space="preserve"><value>لیستی ڕیزبەندی</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>هیچ شتێک نەدۆزرایەوە</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>وا دەردەکەوێت هیچ {0} ـێک لە بوخچە هەڵبژێردراوەکانتدا نەدۆزرایەوە. بوخچەیەکی تر هەڵبژێرە</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>هاوردەکردنی بوخچەکان</value></data>
+<data name="AddingItems" xml:space="preserve"><value>زیادکردنی بڕگەکان ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>لابردنی بڕگەکان ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>پشکنین بۆ بڕگەی نوێ</value></data>
+<data name="AddedItems" xml:space="preserve"><value>{0} بڕگەمان زیاد کردووە</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>هیچ لیستی گۆرانییەک نییە</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>ئەو لیستانەی گۆرانی کە دروستیان دەکەیت لێرە دەردەکەون</value></data>
+<data name="RemovedItems" xml:space="preserve"><value>{0} بڕگەمان لابردووە</value></data>
+</root>

@@ -26,7 +26,12 @@
         </Storyboard>
     </Page.Resources>
 
-    <Grid PointerMoved="Grid_PointerMoved">
+    <Grid PointerMoved="Grid_PointerMoved"
+          PointerPressed="Grid_PointerPressed"
+          PointerReleased="Grid_PointerReleased"
+          PointerCanceled="Grid_PointerCanceled"
+          PointerCaptureLost="Grid_PointerCaptureLost"
+          PointerWheelChanged="Grid_PointerWheelChanged">
 
         <!-- Background -->
         <ContentControl HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
@@ -47,14 +52,17 @@
             <!-- ========================================================= -->
 
             <Grid x:Name="TitleBar" Grid.Row="0">
-                <StackPanel Orientation="Horizontal">
-                    <Button x:Name="BackButton" Click="BackButton_Click" Background="Transparent" BorderBrush="Transparent" BorderThickness="0" Height="36" Width="38" Margin="4">
-                        <FontIcon FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Glyph="&#xE64E;" Foreground="White" FontSize="12"/>
-                    </Button>
-                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0">
-                        <Image Source="/Assets/Square44x44Logo.altform-unplated_targetsize-16.png" Height="16.7" Width="16.7" Stretch="Uniform" />
-                        <TextBlock x:Name="AppNameTextBlock" Style="{StaticResource CaptionTextBlockStyle}"  Margin="10,0,0,0" Foreground="White"/>
-                    </StackPanel>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Button Grid.Column="0" x:Name="BackButton" Click="BackButton_Click" Background="Transparent" BorderBrush="Transparent" BorderThickness="0" Height="36" Width="38" Margin="4">
+                    <FontIcon FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Glyph="&#xE64E;" Foreground="White" FontSize="12"/>
+                </Button>
+                <StackPanel x:Name="TitleBarDragableContent" Grid.Column="1"  MinHeight="36" Orientation="Horizontal" VerticalAlignment="Center"  Background="Transparent">
+                    <Image Source="/Assets/Square44x44Logo.altform-unplated_targetsize-16.png" Height="16.7" Width="16.7" Stretch="Uniform" Margin="12,0,0,0"/>
+                    <TextBlock x:Name="AppNameTextBlock" Style="{StaticResource CaptionTextBlockStyle}"  Margin="10,0,0,0" Foreground="White" VerticalAlignment="Center" />
                 </StackPanel>
             </Grid>
 

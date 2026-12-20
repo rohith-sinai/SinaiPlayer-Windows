@@ -1,14 +1,10 @@
-using Windows.UI.Xaml;
-using Windows.UI.Xaml.Controls;
-using Windows.UI.Xaml.Controls.Primitives;
-using Windows.UI.Xaml.Data;
-using Windows.UI.Xaml.Input;
-using Windows.UI.Xaml.Media;
-using Windows.UI.Xaml.Navigation;
+using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Helpers;
+using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Repos;
 using SinaiPlayer.Lib.UI.ViewModels;
 using SinaiPlayer.Lib.Utils;
+using SinaiPlayer.Lib.Utils.Groups;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -16,6 +12,13 @@ using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using Windows.UI.Xaml;
+using Windows.UI.Xaml.Controls;
+using Windows.UI.Xaml.Controls.Primitives;
+using Windows.UI.Xaml.Data;
+using Windows.UI.Xaml.Input;
+using Windows.UI.Xaml.Media;
+using Windows.UI.Xaml.Navigation;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -33,54 +36,36 @@ namespace SinaiPlayer.Lib.UI.Pages
         {
             InitializeComponent();
 
-            Loaded += ArtistsPage_Loaded;
-            //Init_GridView();
-            GridViewContainer.ContainerContentChanging += GridView_ContainerContentChanging;
+            Loaded += ArtistsPage_Loaded; 
         }
 
         private void ArtistsPage_Loaded(object sender, RoutedEventArgs e)
         {
             // The page can be constructed before the library finishes populating.
             // Rebuild the view when the cached page becomes visible.
-            Init_GridView();
+            ApplySortOrder(PreferenceUtils.GetArtistsSortOrder());
         }
 
-        public void Init_GridView()
+        public void ApplySortOrder(SortOption option)
         {
             var artists = LibraryRepository.ArtistItems.ToList();
 
             var groups = artists
                 .GroupBy(vm => SortGroupingHelper.GetLetterKey(vm.Item.Name))
-                .Select(g => new GroupInfoCollection<ArtistViewModel>(
-                    g.Key,
-                    g.OrderBy(vm => vm.Item.Name, StringComparer.OrdinalIgnoreCase)))
+                .Select(g => new ArtistGroup(g.Key, g.OrderBy(vm => vm.Title, StringComparer.OrdinalIgnoreCase)))
                 .ToList();
 
             groups.Sort((a, b) => SortGroupingHelper.CompareTextKeys((string)a.Key, (string)b.Key));
 
             _groupedSource.Source = groups;
 
-            GridViewContainer.ItemsSource = _groupedSource.View;
-            ZoomedOutListView.ItemsSource = _groupedSource.View.CollectionGroups;
+            GroupedGridView.Items = _groupedSource.View; 
+            GroupedGridView.ZoomedOutItems = _groupedSource.View.CollectionGroups;
         }
 
-        private async void GridView_ContainerContentChanging(ListViewBase sender, ContainerContentChangingEventArgs args)
+        private void GridView_ItemClickEvent(object sender, ArtistViewModel item)
         {
-            if (args.InRecycleQueue)
-                return;
-
-            if (args.Item is ArtistViewModel vm)
-            {
-                await vm.EnsureArtworkLoadedAsync();
-            }
-        }
-
-        private void GridView_ItemClick(object sender, ItemClickEventArgs e)
-        {
-            if (e.ClickedItem is ArtistViewModel vm)
-            {
-                NavigationUtils.Navigate_ArtistDetailsPage(vm.Id);
-            }
+            NavigationUtils.Navigate_ArtistDetailsPage(item.Id);
         }
     }
 }

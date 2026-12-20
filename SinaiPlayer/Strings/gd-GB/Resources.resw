@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+    <value>Cuir ris</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Cuir ris a’ chlàr-chluiche</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albam</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Deasaich fiosrachadh an albaim</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albaimean</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Neach-ealain</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Luchd-ealain</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Air ais</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Sguir dheth</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Dùin</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Cruthaich clàr-chluiche</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Ceann-là a chaidh a chur ris</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Sguab às</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Deiseil</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Deasaich</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Tha an {0} a tha thu a’ feuchainn ri fhosgladh a dhìth no air a sguabadh às gu buan.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Fiosrachadh</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Mu dheireadh</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Ceòl</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Clàr-chluiche ùr</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>An ath fhear</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>A-nis</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>A’ cluich an-dràsta</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Cuir stad greiseag</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Cluich</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Clàran-cluiche</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Am fear roimhe</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Bliadhna foillseachaidh</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Thoir air falbh</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Thoir air falbh bhon chlàr-chluiche</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Ath-chluich</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Gun ath-chluich</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Ath-chluich dheth</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Ath-chluich air</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Ath-chluich aon òrain</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Sàbhail</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Sàbhail an ciutha</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Lorg</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Tagh òrdugh</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Roghainnean</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Seall an t-albam</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Seall an neach-ealain</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Measgaich</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Measgaich na h-uile</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Òran</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Fiosrachadh mun òran</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Deasaich fiosrachadh an òrain</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Òrain</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Seòrsaich a rèir</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Astar</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stad</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Tiotal</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Fiosrachadh mun bhidio</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Bhideothan</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Chan eil an nì ri fhaighinn</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Sguab às {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Thoir dhuinn do bheachd</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Tha Sinai Player ag obrachadh gu tur le tabhartasan a gheibh sinn bhon luchd-taic againn. Ma tha an aplacaid seo a’ còrdadh riut, cuir taic rinn le tabhartas beag. Cuidichidh seo sinn le cosgaisean an fhrithealaiche a phàigheadh, feartan ùra a chur ris gu cunbhalach agus eòlas gun shanasan a thoirt dhut.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Thoir tabhartas</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Thoir rangachadh dhuinn</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Nas fhaide air adhart</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Pròifil an leasaiche</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Suidheachadh</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Clàr-amais</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Neach-ealain an òrain</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Neach-ealain an albaim</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Gnè</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Ùghdar a’ chiùil</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Gnèithean</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Ùghdaran a’ chiùil</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Neo-aithnichte</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Na seall seo a-rithist</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Àireamh an òrain</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Cruth</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Meud an fhaidhle</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Ìre bhiot</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Àite an fhaidhle</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Faidhle</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Pasgan</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Pasgain</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Seall sa phasgan</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Faid</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Neach-ealain neo-aithnichte</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Albam neo-aithnichte</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Tionndadh</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Pròifil an leasaiche</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Ceadan bathar-bog le còd fosgailte</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Poileasaidh prìobhaideachd</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Cuir beachd thugainn</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Gach còir glèidhte.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Mu dheidhinn</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Coitcheann</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Meata-dàta</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Soilleir</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Dorcha</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Siostam</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Taisbeanadh-shleamhnagan an neach-ealain</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Faigh meata-dàta</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Modh a’ chuspair</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Pasgain nam meadhanan</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Tagh na pasgain anns am bu chòir faidhlichean meadhanan a sganadh.</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Cuir pasgan ris</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Faidhle air a sguabadh às</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>{0} gun tiotal</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Nì</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Chan eil òrain sa chlàr-chluiche seo fhathast.</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Thèid an {0} seo '{1}' a sguabadh às bhon uidheam agad gu buan.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>Thèid {0} a sguabadh às bhon uidheam agad gu buan.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Thèid na faidhlichean seo a sguabadh às bhon uidheam agad gu buan.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Toraidhean airson "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Sguab às an clàr-chluiche</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Thèid an clàr-chluiche '{0}' seo a sguabadh às.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Deasaich fiosrachadh a’ chlàir-chluiche</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Atharraich</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Bhidio</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Thèid '{0}' a thoirt air falbh bhon chlàr-chluiche seo.</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Thoir air falbh à {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Thoir air falbh am pasgan</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Thoir air falbh "{0}" bho sganadh nam faidhlichean meadhanan.</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Èist ri ceòl</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Faigh tlachd às a’ cheòl as fheàrr leat.</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Stiùirich do cheòl</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Cruthaich, deasaich agus sàbhail clàran-cluiche.</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Dèan pearsanachadh air an aplacaid</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Gnàthaich an aplacaid a rèir do roghainnean.</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Fàilte gu Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Lean air adhart</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Ciutha-chluiche</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Cha deach dad a lorg</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Tha e coltach nach deach {0} a lorg anns na pasgain a thagh thu. Tagh pasgan eile.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Ion-phortaich pasgain</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>A’ cur nithean ris ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>A’ toirt nithean air falbh ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>A’ lorg nithean ùra</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Chuir sinn {0} nithean ris</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Tha an clàr-chluiche falamh</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Cuir òrain ris a’ chlàr-chluiche seo gus tòiseachadh.</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Thug sinn {0} nithean air falbh</value>
+  </data>
+</root>

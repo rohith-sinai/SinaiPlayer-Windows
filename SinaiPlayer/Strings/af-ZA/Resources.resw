@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+<data name="Add" xml:space="preserve">
+    <value>Voeg by</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Voeg by snitlys</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Albuminligting-redigeerder</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albums</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Kunstenaar</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Kunstenaars</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Kanselleer</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sluit</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Skep snitlys</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Datum bygevoeg</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Vee uit</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Klaar</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Wysig</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Die {0} wat jy probeer oopmaak, ontbreek of is permanent uitgevee.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Inligting</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Laaste</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Musiek</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Nuwe snitlys</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Nou</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Speel tans</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Laat wag</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Speel</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Snitlyste</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Vorige</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Vrystellingsjaar</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Verwyder</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Verwyder uit snitlys</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Herhaal</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Geen herhaling</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Herhaling af</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Herhaling aan</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Herhaal een</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Stoor</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Stoor tou</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Soek</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Kies volgorde</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Instellings</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Wys album</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Wys kunstenaar</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Skommel</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Skommel alles</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Liedjie</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Liedjie-inligting</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Liedjie-inligtingredigeerder</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Liedjies</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Sorteer volgens</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Spoed</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Video-inligting</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Video’s</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Kan dit nie vind nie</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Vee {0} uit</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Geniet jy Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player word geheel en al onderhou deur skenkings wat ons van ons aanhangers ontvang. As jy daarvan hou om hierdie toepassing te gebruik, ondersteun ons asseblief met ’n klein bydrae. Dit help ons om ons bedienerkoste te dek, voortdurend nuwe funksies te bou en ’n advertensievrye toepassingservaring te bied.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Skenk</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Gradeer ons</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Ontwikkelaarprofiel</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Posisie</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Liedjiekunstenaar</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Albumkunstenaar</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Komponis</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Genres</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Komponiste</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Moenie dit weer wys nie</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Liedjienommer</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formaat</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Lêergrootte</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Bisnelheid</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Lêerligging</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Lêer</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Vouers</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Vouers</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Wys in vouer</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Duur</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Onbekende kunstenaar</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Onbekende album</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Weergawe</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Ontwikkelaarprofiel</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Oopbronlisensies</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privaatheidsbeleid</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Stuur terugvoer</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Alle regte voorbehou.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Meer oor</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metadata</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Lig</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Donker</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Stelsel</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Wys geanimeerde kunstenaarbeelde terwyl ’n liedjie speel</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Laai musiekomslagprente en ander inligting van die internet af</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Temamodus</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Media-vouers</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Kies waar daar na musiek- en videolêers gesoek moet word</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Voeg vouer by</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Uitgevee lêer</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Naamloos {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Geen liedjies of video’s nie</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Hierdie {0} '{1}' sal permanent van jou toestel verwyder word</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} sal permanent van jou toestel verwyder word</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Hierdie lêers sal permanent van jou toestel verwyder word</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Resultate vir "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Vee snitlys uit</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Hierdie snitlys '{0}' sal uitgevee word</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Snitlysinligting-redigeerder</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Verander</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Verwyder '{0}' uit hierdie snitlys</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Verwyder uit {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Verwyder vouer</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Verwyder "{0}" uit die vouers wat vir medialêers geskandeer word</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Vanlyn versameling</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Kies die vouers wat jou media bevat en bou jou persoonlike biblioteek</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Meesleurende ervaring</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Verskaf metadata vir digitaal aangekoopte, vanaf CD-geripte of afgelaaide media</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Verlieslose gehalte</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Ondersteun ’n wye reeks oudio- en videoformate en speel dit glad af</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Welkom by Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Gaan voort</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Speel-toulys</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Niks gevind nie</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Dit lyk asof geen {0} in die geselekteerde vouers gevind is nie. Kies ’n ander vouer</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Voer vouers in</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Voeg items by ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Verwyder items ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Soek tans na nuwe items</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>{0} items is bygevoeg</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Geen snitlyste nie</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Snitlyste wat jy skep, sal hier verskyn</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>{0} items is verwyder</value>
+  </data>
+</root>

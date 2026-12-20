@@ -9,6 +9,26 @@
     mc:Ignorable="d">
 
     <Grid>
+        <ScrollViewer x:Name="MainContent" HorizontalScrollBarVisibility="Disabled" ZoomMode="Disabled" Visibility="Collapsed" Padding="12">
 
+            <StackPanel MaxWidth="380">
+                <Grid x:Name="ImagesContainer" MaxHeight="350" MaxWidth="380" Margin="0,0,0,20" Visibility="Collapsed">
+                    <FlipView x:Name="ImagesCarousel">
+                        <FlipView.ItemTemplate>
+                            <DataTemplate>
+                                <Image Source="{Binding}" Stretch="UniformToFill"/>
+                            </DataTemplate>
+                        </FlipView.ItemTemplate>
+                    </FlipView>
+                </Grid>
+
+                <TextBlock x:Name="TextBlock_Bio" Style="{StaticResource CaptionTextBlockStyle}" Opacity="0.7" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"/>
+
+            </StackPanel>
+
+        </ScrollViewer>
+
+        <ProgressRing x:Name="Placeholder" IsActive="True" Height="50" Width="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
     </Grid>
+    
 </UserControl>

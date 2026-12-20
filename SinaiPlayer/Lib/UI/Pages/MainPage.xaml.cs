@@ -58,15 +58,18 @@ namespace SinaiPlayer.Lib.UI.Pages
             NavItemPlayer.Content = LocalizationHelper.GetString("NowPlaying");
             NavItemPlaylists.Content = LocalizationHelper.GetString("Playlists");
             NavItemSettings.Content = LocalizationHelper.GetString("Settings");
-            
-
-            DrawUnderStatusBar();
-
+             
             Window.Current.SizeChanged += Current_SizeChanged;
             _miniPlayerViewModel.PropertyChanged += MiniPlayerViewModelPropertyChanged;
             SearchBox.ItemsSource = SearchSuggestions;
 
             LibraryRepository.MediaFiles.CollectionChanged += MediaFiles_CollectionChanged;
+        }
+
+        protected override void OnNavigatedTo(NavigationEventArgs e)
+        {
+            base.OnNavigatedTo(e);
+            DrawUnderStatusBar();
         }
 
         private void MediaFiles_CollectionChanged(object sender, NotifyCollectionChangedEventArgs e)
@@ -181,7 +184,7 @@ namespace SinaiPlayer.Lib.UI.Pages
                         break;
 
                     case "Settings":
-                        ContentFrame.Navigate(typeof(SettingsPage));
+                        ContentFrame.Navigate(typeof(SinaiPlayer.Lib.UI.Pages.SettingsPage));
                         break;
                 }
             }

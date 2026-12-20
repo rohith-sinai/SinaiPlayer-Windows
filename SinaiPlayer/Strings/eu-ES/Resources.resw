@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>Gehitu</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>Gehitu erreprodukzio-zerrendara</value></data>
+<data name="Album" xml:space="preserve"><value>Albuma</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>Albumaren informazio-editorea</value></data>
+<data name="Albums" xml:space="preserve"><value>Albumak</value></data>
+<data name="Artist" xml:space="preserve"><value>Artista</value></data>
+<data name="Artists" xml:space="preserve"><value>Artistak</value></data>
+<data name="Back" xml:space="preserve"><value>Atzera</value></data>
+<data name="Cancel" xml:space="preserve"><value>Utzi</value></data>
+<data name="Close" xml:space="preserve"><value>Itxi</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>Sortu erreprodukzio-zerrenda</value></data>
+<data name="DateAdded" xml:space="preserve"><value>Gehitze-data</value></data>
+<data name="Delete" xml:space="preserve"><value>Ezabatu</value></data>
+<data name="Done" xml:space="preserve"><value>Eginda</value></data>
+<data name="Edit" xml:space="preserve"><value>Editatu</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>Irekitzen saiatzen ari zaren {0} elementua falta da edo behin betiko ezabatu da.</value></data>
+<data name="Info" xml:space="preserve"><value>Informazioa</value></data>
+<data name="Last" xml:space="preserve"><value>Azkena</value></data>
+<data name="Music" xml:space="preserve"><value>Musika</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>Erreprodukzio-zerrenda berria</value></data>
+<data name="Next" xml:space="preserve"><value>Hurrengoa</value></data>
+<data name="Now" xml:space="preserve"><value>Orain</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>Une honetan erreproduzitzen</value></data>
+<data name="Pause" xml:space="preserve"><value>Pa un</value></data>
+<data name="Play" xml:space="preserve"><value>Erreproduzitu</value></data>
+<data name="Playlists" xml:space="preserve"><value>Erreprodukzio-zerrendak</value></data>
+<data name="Previous" xml:space="preserve"><value>Aurrekoa</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>Argitalpen-urtea</value></data>
+<data name="Remove" xml:space="preserve"><value>Kendu</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>Kendu erreprodukzio-zerrendatik</value></data>
+<data name="Repeat" xml:space="preserve"><value>Errepikatu</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>Errepikapenik ez</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>Errepikapena desaktibatuta</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>Errepikapena aktibatuta</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>Errepikatu bat</value></data>
+<data name="Save" xml:space="preserve"><value>Gorde</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>Gorde ilara</value></data>
+<data name="Search" xml:space="preserve"><value>Bilatu</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>Hautatu ordena</value></data>
+<data name="Settings" xml:space="preserve"><value>Ezarpenak</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>Erakutsi albuma</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>Erakutsi artista</value></data>
+<data name="Shuffle" xml:space="preserve"><value>Ausazko erreprodukzioa</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>Erreproduzitu guztiak ausaz</value></data>
+<data name="Song" xml:space="preserve"><value>Abestia</value></data>
+<data name="SongInfo" xml:space="preserve"><value>Abestiaren informazioa</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>Abestiaren informazio-editorea</value></data>
+<data name="Songs" xml:space="preserve"><value>Abestiak</value></data>
+<data name="SortBy" xml:space="preserve"><value>Ordenatu honen arabera</value></data>
+<data name="Speed" xml:space="preserve"><value>Abiadura</value></data>
+<data name="Stop" xml:space="preserve"><value>Gelditu</value></data>
+<data name="Title" xml:space="preserve"><value>Izenburua</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>Bideoaren informazioa</value></data>
+<data name="Videos" xml:space="preserve"><value>Bideoak</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Ezin da aurkitu</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>Ezabatu {0}</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Sinai Player gustatzen zaizu?</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player gure zaleen dohaintzei esker mantentzen da osorik. Aplikazio hau erabiltzea gustuko baduzu, lagundu iezaguzu dohaintza txiki batekin. Horrek zerbitzarien kostuak ordaintzen, etengabe eginbide berriak garatzen eta iragarkirik gabeko aplikazioa eskaintzen laguntzen digu.</value></data>
+<data name="Donate" xml:space="preserve"><value>Dohaintza egin</value></data>
+<data name="RateUs" xml:space="preserve"><value>Eman zure balorazioa</value></data>
+<data name="Later" xml:space="preserve"><value>Geroago</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Garatzailearen profila</value></data>
+<data name="Position" xml:space="preserve"><value>Posizioa</value></data>
+<data name="Index" xml:space="preserve"><value>Indizea</value></data>
+<data name="SongArtist" xml:space="preserve"><value>Abestiaren artista</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>Albumaren artista</value></data>
+<data name="Genre" xml:space="preserve"><value>Generoa</value></data>
+<data name="Composer" xml:space="preserve"><value>Konpositorea</value></data>
+<data name="Genres" xml:space="preserve"><value>Generoak</value></data>
+<data name="Composers" xml:space="preserve"><value>Konpositoreak</value></data>
+<data name="Unknown" xml:space="preserve"><value>Ezezaguna</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>Ez erakutsi hau berriro</value></data>
+<data name="SongNumber" xml:space="preserve"><value>Abesti-zenbakia</value></data>
+<data name="Format" xml:space="preserve"><value>Formatua</value></data>
+<data name="FileSize" xml:space="preserve"><value>Fitxategiaren tamaina</value></data>
+<data name="BitRate" xml:space="preserve"><value>Bit-emaria</value></data>
+<data name="FileLocation" xml:space="preserve"><value>Fitxategiaren kokapena</value></data>
+<data name="File" xml:space="preserve"><value>Fitxategia</value></data>
+<data name="Folder" xml:space="preserve"><value>Karpeta</value></data>
+<data name="Folders" xml:space="preserve"><value>Karpetak</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>Erakutsi karpetan</value></data>
+<data name="Duration" xml:space="preserve"><value>Iraupena</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>Artista ezezaguna</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>Album ezezaguna</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>Bertsioa</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>Garatzailearen profila</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>Kode irekiaren lizentziak</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>Pribatutasun-politika</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>Bidali iritzia</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Eskubide guztiak erreserbatuta.</value></data>
+<data name="About" xml:space="preserve"><value>Honi buruz</value></data>
+<data name="General" xml:space="preserve"><value>Orokorra</value></data>
+<data name="Metadata" xml:space="preserve"><value>Metadatuak</value></data>
+<data name="Light" xml:space="preserve"><value>Argia</value></data>
+<data name="Dark" xml:space="preserve"><value>Iluna</value></data>
+<data name="System" xml:space="preserve"><value>Sistema</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Erakutsi artistaren irudi animatuak abestia erreproduzitzean</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Kargatu musikaren azalak eta bestelako informazioa Internetetik</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Gaiaren modua</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Multimedia-karpetak</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Aukeratu non bilatu musika- eta bideo-fitxategiak</value></data>
+<data name="AddFolder" xml:space="preserve"><value>Gehitu karpeta</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>Ezabatutako fitxategia</value></data>
+<data name="UnTitled" xml:space="preserve"><value>Izenbururik gabe {0}</value></data>
+<data name="Item" xml:space="preserve"><value>Elementua</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Ez dago abestirik edo bideorik</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>{0} hau, '{1}', zure gailutik behin betiko ezabatuko da</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} elementuak zure gailutik behin betiko ezabatuko dira</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Fitxategi hauek zure gailutik behin betiko ezabatuko dira</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>Emaitzak: "{0}"</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Ezabatu erreprodukzio-zerrenda</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>'{0}' erreprodukzio-zerrenda hau ezabatu egingo da</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>Erreprodukzio-zerrendaren informazio-editorea</value></data>
+<data name="Modify" xml:space="preserve"><value>Aldatu</value></data>
+<data name="Video" xml:space="preserve"><value>Bideoa</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>'{0}' erreprodukzio-zerrenda honetatik kenduko da</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Kendu {0} zerrendatik</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Kendu karpeta</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Kendu "{0}" multimedia-fitxategien bilaketatik</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Lineaz kanpoko bilduma</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Aukeratu zure multimedia-fitxategiak dituzten karpetak eta sortu zure liburutegi pertsonala</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Esperientzia murgiltzailea</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Eman metadatuak digitalki erositako, CDetatik erauzitako edo deskargatutako multimedia-fitxategiei</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Galerarik gabeko kalitatea</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Audio- eta bideo-formatu ugari onartzen ditu, eta leunki erreproduzitzen ditu</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>Ongi etorri Sinai Player-era</value></data>
+<data name="Continue" xml:space="preserve"><value>Jarraitu</value></data>
+<data name="QueueList" xml:space="preserve"><value>Erreprodukzio-ilara</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>Ez da ezer aurkitu</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>Badirudi hautatutako karpetetan ez dela {0} elementurik aurkitu. Aukeratu beste karpeta bat</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>Inportatu karpetak</value></data>
+<data name="AddingItems" xml:space="preserve"><value>Elementuak gehitzen ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>Elementuak kentzen ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>Elementu berriak bilatzen</value></data>
+<data name="AddedItems" xml:space="preserve"><value>{0} elementu gehitu ditugu</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Ez dago erreprodukzio-zerrendarik</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Sortzen dituzun erreprodukzio-zerrendak hemen agertuko dira</value></data>
+<data name="RemovedItems" xml:space="preserve"><value>{0} elementu kendu ditugu</value></data>
+</root>

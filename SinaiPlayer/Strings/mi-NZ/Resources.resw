@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+    <value>Tāpiri</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Tāpiri ki te rārangipāpāho</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Pukaemi</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Whakatika i ngā taipitopito pukaemi</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Ngā pukaemi</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Kaitoi</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Ngā kaitoi</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Hoki</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Whakakore</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Katia</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Waihanga rārangipāpāho</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Te rā i tāpirihia ai</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Muku</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Kua oti</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Whakatika</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Kei te ngaro te {0} e hiahia ana koe ki te whakatuwhera, kua mukua rānei mō ake tonu atu.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Ngā pārongo</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Whakamutunga</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Puoro</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Rārangipāpāho hou</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Panuku</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Ināianei</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>E whakatangihia ana ināianei</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Tārewa</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Whakatangihia</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Ngā rārangipāpāho</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>O mua</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Te tau whakaputanga</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Tango atu i te rārangipāpāho</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Tukurua</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Kaua e tukurua</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Kua whakawetohia te tukurua</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Kua whakakāhia te tukurua</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Tukurua i te waiata kotahi</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Tiaki</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Tiaki i te rārangi tākaro</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Rapu</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Tīpakohia te raupapa</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Ngā tautuhinga</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Whakaatu pukaemi</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Whakaatu kaitoi</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Whakaranu</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Whakaranu katoa</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Waiata</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Ngā pārongo waiata</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Whakatika i ngā pārongo waiata</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Ngā waiata</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Kōmaka mā te</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Terenga</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Kāti</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Taitara</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Ngā pārongo ataata</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Ngā ataata</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Kāore i te wātea te tūemi</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Mukua {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Tukuna mai ō whakaaro</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Ka whakahaerehia katoatia a Sinai Player mā ngā koha ka whiwhi mātou i ō mātou kaitautoko. Mēnā e rata ana koe ki tēnei taupānga, tautokona mātou mā tētahi koha iti. Mā tēnei e āwhina ki te utu i ngā whakapaunga o ā mātou tūmau, ki te waihanga āhuatanga hou i ngā wā katoa, me te whakarato i tētahi wheako taupānga kāore he pānuitanga.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Tuku koha</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Whakatauria mātou</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Ā muri ake</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Kōtaha kaiwhakawhanake</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Tūranga</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Taupū</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Kaitoi waiata</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Kaitoi pukaemi</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Momo puoro</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Kaitito puoro</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Ngā momo puoro</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Ngā kaitito puoro</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Kaore i te mōhiotia</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Kaua e whakaatu anō i tēnei</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Tau waiata</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Hōputu</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Rahi kōnae</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Auau moka</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Wāhi kōnae</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Kōnae</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Kōpaki</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Ngā kōpaki</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Whakaatu ki te kōpaki</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Roa</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Kaitoi kāore i te mōhiotia</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Pukaemi kāore i te mōhiotia</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Putanga</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Kōtaha kaiwhakawhanake</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Ngā raihana pūmanawa pūtake tuwhera</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Kaupapahere tūmataitinga</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Tukuna mai he urupare</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Kua rāhuitia ngā motika katoa.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Mō tēnei taupānga</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Whānui</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Mōhiohio tāpiri</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Mārama</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Pōuri</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Pūnaha</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Whakaaturanga kiriata a te kaitoi</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Tiki mōhiohio tāpiri</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Aratau kaupapa</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Ngā kōpaki pāpāho</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Kōwhiria ngā kōpaki hei matawai mō ngā kōnae pāpāho.</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Tāpiri kōpaki</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Kōnae kua mukua</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>{0} kāore he taitara</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Tūemi</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Kāore anō kia whai waiata tēnei rārangipāpāho.</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Ka mukua pūmau tēnei {0} '{1}' i tō pūrere.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>Ka mukua pūmau a {0} i tō pūrere.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Ka mukua pūmau ēnei kōnae i tō pūrere.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Ngā hua mō "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Mukua te rārangipāpāho</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Ka mukua tēnei rārangipāpāho '{0}'.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Whakatika i ngā pārongo rārangipāpāho</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Whakarerekē</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Ataata</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Ka tangohia a '{0}' i tēnei rārangipāpāho.</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Tango atu i {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Tango kōpaki</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Tangohia "{0}" i te matawai kōnae pāpāho.</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Whakarongo ki te puoro</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Kia pārekareka ki ō waiata tino pai.</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Whakahaerehia ō waiata</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Waihangahia, whakatikahia, tiakina hoki ngā rārangipāpāho.</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Whakaritea kia rite ki ō hiahia</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Whakaritea te taupānga kia hāngai ki ō manakohanga.</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Nau mai ki Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Haere tonu</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Rārangi tākaro</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Kāore he mea i kitea</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Te āhua nei kāore he {0} i kitea i roto i ngā kōpaki i tīpakohia e koe. Kōwhiria tētahi atu kōpaki.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Kawemai kōpaki</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Kei te tāpiri tūemi ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Kei te tango tūemi ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Kei te rapu tūemi hou</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Kua tāpirihia e mātou ngā tūemi {0}</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Kei te wātea te rārangipāpāho</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Tāpiri waiata ki tēnei rārangipāpāho hei tīmata.</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Kua tangohia e mātou ngā tūemi {0}</value>
+  </data>
+</root>

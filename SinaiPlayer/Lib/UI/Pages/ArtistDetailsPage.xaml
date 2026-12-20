@@ -5,6 +5,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:local="using:SinaiPlayer.Lib.UI.Pages"
     xmlns:lists="using:SinaiPlayer.Lib.UI.Lists"
+    xmlns:adapters="using:SinaiPlayer.Lib.UI.Adapters"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
@@ -13,8 +14,43 @@
 
         <ScrollViewer x:Name="BodyScrollViewer" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" ZoomMode="Disabled" ViewChanged="BodyScrollViewer_ViewChanged" Padding="0">
             <StackPanel>
-                <Image x:Name="BackgroundArtImage" Stretch="UniformToFill" Height="300" />
-                <lists:AlbumsRegularGridView x:Name="Albums_GridView" ItemClickEvent="AlbumGridView_ItemClickEvent" ShowYear="True" Margin="0,20,0,0"/>
+                <Grid Height="300" HorizontalAlignment="Stretch">
+                    <Image x:Name="BackgroundArtImage" Stretch="UniformToFill" /> 
+                </Grid>
+
+                <Button x:Name="SectionButton_Songs" Margin="20,20,20,0" Click="SectionButton_Songs_Click"  Background="Transparent" BorderBrush="Transparent" BorderThickness="0">
+                    <StackPanel>
+                        <TextBlock x:Name="SectionHeaderTextBlock_Songs" Style="{ThemeResource SubtitleTextBlockStyle}"/>
+                    </StackPanel>
+                </Button>
+
+                <ListView x:Name="Songs_ListView" Padding="20,0,20,0">
+
+                    <ListView.ItemContainerTransitions>
+                        <TransitionCollection>
+                            <ContentThemeTransition />
+                        </TransitionCollection>
+                    </ListView.ItemContainerTransitions>
+
+                    <ListView.Resources>
+                        <x:Boolean x:Key="ListViewItemSelectionIndicatorVisualEnabled">False</x:Boolean>
+                    </ListView.Resources>
+
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <adapters:SongAdapter ItemClickEvent="SongAdapter_ItemClickEvent"/>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+
+                <Button x:Name="SectionButton_Albums" Margin="20,20,20,0" Click="SectionButton_Albums_Click" Background="Transparent" BorderBrush="Transparent" BorderThickness="0">
+                    <StackPanel>
+                        <TextBlock x:Name="SectionHeaderTextBlock_Albums" Style="{ThemeResource SubtitleTextBlockStyle}"/>
+                    </StackPanel>
+                </Button>
+
+                <lists:AlbumsHorizontalScrollGridView x:Name="Albums_GridView" ItemClickEvent="AlbumGridView_ItemClickEvent" ShowYear="True" Margin="0,20,0,0"/>
+
                 <Grid Height="85" />
             </StackPanel>
         </ScrollViewer>
@@ -22,8 +58,8 @@
         <Grid x:Name="AppBarHost" Height="300" VerticalAlignment="Top"  HorizontalAlignment="Stretch">
 
            
-            <Rectangle Fill="{ThemeResource AcrylicInAppFillColorDefaultBrush}" />
-            <Rectangle x:Name="PaletteView" Opacity="0.7"/>
+            <Rectangle x:Name="Backdrop" Fill="{ThemeResource AcrylicInAppFillColorDefaultBrush}"/>
+            <Rectangle x:Name="PaletteView" Opacity="0.7" />
             <Rectangle Fill="Black" Opacity="0.5" />
 
             <StackPanel>
@@ -62,33 +98,55 @@
                         </Grid.RowDefinitions>
 
                         <StackPanel Grid.Row="0" VerticalAlignment="Top">
-                            <TextBlock x:Name="Title_TextBlock" Text="Unknown artist" Style="{StaticResource TitleTextBlockStyle}"/>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                
+                                <TextBlock Grid.Column="0" x:Name="Title_TextBlock" Text="Unknown artist" Style="{StaticResource TitleTextBlockStyle}"/>
+                                <Grid Grid.Column="1" VerticalAlignment="Center" Margin="6,5,0,0" Opacity="0.8"> 
+                                    <Viewbox x:Name="VerifiedBadgeIcon" Width="16" Height="16" Visibility="Collapsed">
+                                        <Path Fill="{ThemeResource SystemControlForegroundBaseHighBrush}" Stretch="Uniform" Data="M-114.5,266c-1.8-2.8-3.6-5.5-5.4-8.3c-0.4-0.6-0.4-1,0-1.6c1.8-2.7,3.5-5.4,5.3-8.1 c2.1-3.2,1-6.3-2.6-7.6c-3-1.1-6-2.3-9-3.4c-0.6-0.2-0.9-0.6-0.9-1.3c-0.1-3.3-0.3-6.6-0.5-9.8c-0.2-3.5-2.9-5.5-6.3-4.6 c-3.2,0.8-6.4,1.7-9.5,2.6c-0.7,0.2-1.1,0-1.6-0.5c-2-2.6-4.1-5.1-6.1-7.6c-2.2-2.8-5.6-2.8-7.9,0c-2,2.5-4.1,5-6,7.5 c-0.5,0.7-1,0.8-1.8,0.6c-3.1-0.9-6.2-1.7-8.4-2.3c-4.3-1-6.9,0.7-7.1,4.3c-0.2,3.3-0.4,6.6-0.5,10c0,0.7-0.3,1-0.9,1.3 c-3.1,1.2-6.2,2.4-9.3,3.6c-3.2,1.3-4.2,4.4-2.3,7.3c1.8,2.8,3.6,5.5,5.4,8.3c0.4,0.6,0.4,1,0,1.7c-1.9,2.8-3.7,5.6-5.5,8.5 c-1.7,2.7-0.6,5.9,2.4,7.1c3.1,1.2,6.3,2.4,9.4,3.6c0.7,0.2,0.9,0.6,0.9,1.3c0.1,3.2,0.5,6.3,0.5,9.5c0,3.2,2.8,6.1,6.7,4.9 c3.1-1,6.2-1.7,9.3-2.6c0.6-0.2,1-0.1,1.4,0.5c2.1,2.6,4.1,5.1,6.2,7.7c2.3,2.8,5.6,2.8,7.8,0c2.1-2.6,4.1-5.1,6.2-7.7 c0.4-0.5,0.7-0.7,1.4-0.5c3.2,0.9,6.4,1.7,9.6,2.6c3.3,0.9,6.1-1.1,6.2-4.5c0.2-3.3,0.4-6.6,0.5-10c0-0.8,0.4-1.1,1-1.3 c3-1.1,6.1-2.3,9.1-3.5C-113.6,272.1-112.6,268.9-114.5,266z M-138.4,249.6l-20,20c-0.5,0.5-1.2,0.9-1.9,1c-0.2,0-0.5,0.1-0.7,0.1 c-0.9,0-1.9-0.4-2.6-1.1l-8.2-8.2c-1.4-1.4-1.4-3.7,0-5.1c1.4-1.4,3.7-1.4,5.1,0l5.6,5.6l17.4-17.4c1.4-1.4,3.7-1.4,5.1,0 C-137,245.9-137,248.2-138.4,249.6z" />
+                                    </Viewbox>
+                                </Grid>
 
-                            <TextBlock x:Name="SubTitle_TextBlock" Text="Unknown" Style="{StaticResource BodyStrongTextBlockStyle}" Opacity="0.7"/>
+                            </Grid>
+                            
+                           
+                            <Grid x:Name="InfoContainer" HorizontalAlignment="Stretch">
+                                <StackPanel HorizontalAlignment="Stretch">
+                                    <TextBlock x:Name="SubTitle_TextBlock" Style="{StaticResource BodyStrongTextBlockStyle}" Opacity="0.7"/>
+                                    <Button Background="Transparent" BorderBrush="Transparent" BorderThickness="0" HorizontalContentAlignment="Left" Margin="0,8,30,0" Click="BioButton_Click" Padding="0">
+                                        <TextBlock x:Name="TextBlock_Bio" Style="{StaticResource CaptionTextBlockStyle}" Opacity="0.7" MaxLines="3" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"/>
+                                    </Button> 
+                                </StackPanel>
+                            </Grid>
+
                         </StackPanel>
 
 
                         <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,12,0,0" Spacing="12" VerticalAlignment="Bottom">
-                            <Button x:Name="PlayButton" Click="PlayButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="PlayButton" Click="PlayButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2" Margin="4,0,8,0">
                                     <FontIcon Glyph="&#xE768;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="PlayButtonTextBlock"  />
                                 </StackPanel>
                             </Button>
-                            <Button x:Name="ShuffleButton" Click="ShuffleButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="ShuffleButton" Click="ShuffleButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2" Margin="4,0,8,0">
                                     <FontIcon Glyph="&#xE8B1;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="ShuffleButtonTextBlock" />
                                 </StackPanel>
                             </Button>
-                            <Button x:Name="AddToPlaylistButton" Click="AddToPlaylistButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="AddToPlaylistButton" Click="AddToPlaylistButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2" Margin="4,0,8,0">
                                     <FontIcon Glyph="&#xE710;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="AddToPlaylistButtonTextBlock" />
                                 </StackPanel>
                             </Button>
-                            <Button x:Name="DeleteButton" Click="DeleteButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="DeleteButton" Click="DeleteButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2" Margin="4,0,8,0">
                                     <FontIcon Glyph="&#xE74D;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="DeleteButtonTextBlock" />
                                 </StackPanel>

@@ -19,6 +19,7 @@ using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using SinaiPlayer.Lib.Utils.Groups;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -126,7 +127,7 @@ namespace SinaiPlayer.Lib.UI.Pages
             }
         }
 
-        private static List<GroupInfoCollection<VideoViewModel>> BuildGroups(List<VideoViewModel> videos, SortOption option)
+        private static List<VideoGroup> BuildGroups(List<VideoViewModel> videos, SortOption option)
         {
             Func<VideoViewModel, string> keySelector;
             Comparison<string> keyComparer;
@@ -142,13 +143,10 @@ namespace SinaiPlayer.Lib.UI.Pages
 
             var groups = videos
                 .GroupBy(keySelector)
-                .Select(g => new GroupInfoCollection<VideoViewModel>(
-                    g.Key,
-                    g.OrderBy(vm => vm.Title, StringComparer.OrdinalIgnoreCase)))
+                .Select(g => new VideoGroup(g.Key, g.OrderBy(vm => vm.Title,        StringComparer.OrdinalIgnoreCase)))
                 .ToList();
 
             groups.Sort((a, b) => keyComparer((string)a.Key, (string)b.Key));
-
             return groups;
         }
 

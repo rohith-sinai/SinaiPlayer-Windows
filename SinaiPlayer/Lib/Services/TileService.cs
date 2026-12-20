@@ -1,11 +1,12 @@
-﻿using Microsoft.Toolkit.Uwp.Notifications;
+﻿
 using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Models;
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Services.Requests;
 using SinaiPlayer.Lib.Utils;
 using System;
 using System.Threading;
 using System.Threading.Tasks;
+using Windows.Data.Xml.Dom;
 using Windows.Storage;
 using Windows.UI.Notifications;
 
@@ -13,8 +14,7 @@ namespace SinaiPlayer.Lib.Services
 {
     public static class TileService
     {
-        // Used to prevent an older, slower artwork request from overwriting
-        // a tile that has already been updated for a newer track.
+        // Prevent older artwork requests from updating newer tracks.
         private static int _updateVersion;
 
         public static async Task ShowLiveTile(MediaFile file)
@@ -26,53 +26,31 @@ namespace SinaiPlayer.Lib.Services
 
             try
             {
-                // Use the exact same artwork pipeline as MediaPlayerService/SMTC:
-                // 1. MediaCacheManager
-                // 2. SongThumbnailRequest / VideoThumbnailRequest on cache miss
-                //
-                // Load once and reuse the resulting local tile URI for all sizes.
-                var artworkUri = await PrepareTileArtworkAsync(file);
+                // Load artwork using the existing media artwork pipeline.
+                Uri artworkUri = await PrepareTileArtworkAsync(file);
 
-                // The user may have changed tracks while artwork was loading.
+                // Check whether another track was requested.
                 if (updateVersion != Volatile.Read(ref _updateVersion))
                     return;
 
-                var medium = await LoadAsync(file, artworkUri);
-                var wide = await LoadAsync(file, artworkUri);
-                var large = await LoadAsync(file, artworkUri);
+                // Generate native Windows 10 tile XML.
+                XmlDocument tileXml = CreateTileXml(file, artworkUri);
 
+                // Check again before updating the tile.
                 if (updateVersion != Volatile.Read(ref _updateVersion))
                     return;
 
-                var content = new TileContent
-                {
-                    Visual = new TileVisual
-                    {
-                        TileMedium = new TileBinding
-                        {
-                            Content = medium
-                        },
+                TileNotification notification =
+                    new TileNotification(tileXml);
 
-                        TileWide = new TileBinding
-                        {
-                            Content = wide
-                        },
-
-                        TileLarge = new TileBinding
-                        {
-                            Content = large
-                        }
-                    }
-                };
-
-                var notification = new TileNotification(content.GetXml());
-
-                TileUpdateManager.CreateTileUpdaterForApplication().Update(notification);
+                TileUpdateManager
+                    .CreateTileUpdaterForApplication()
+                    .Update(notification);
             }
             catch (Exception ex)
             {
                 System.Diagnostics.Debug.WriteLine(
-                    $"TileService.ShowLiveTile failed: {ex}");
+                    "TileService.ShowLiveTile failed: " + ex);
             }
         }
 
@@ -80,82 +58,128 @@ namespace SinaiPlayer.Lib.Services
         {
             Interlocked.Increment(ref _updateVersion);
 
-            TileUpdateManager
-                .CreateTileUpdaterForApplication()
-                .Clear();
+            try
+            {
+                TileUpdateManager
+                    .CreateTileUpdaterForApplication()
+                    .Clear();
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine(
+                    "TileService.StopLiveTile failed: " + ex);
+            }
         }
 
-        private static async Task<TileBindingContentAdaptive> LoadAsync(MediaFile file, Uri artworkUri)
+        // ---------------------------------------------------------
+        // Native Windows 10 Tile XML generation
+        // ---------------------------------------------------------
+
+        private static XmlDocument CreateTileXml(
+            MediaFile file,
+            Uri artworkUri)
         {
-            if (file == null)
-                return null;
+            XmlDocument xml = new XmlDocument();
 
-            var content = new TileBindingContentAdaptive();
+            XmlElement tile = xml.CreateElement("tile");
+            XmlElement visual = xml.CreateElement("visual");
 
-            var title = new AdaptiveText
-            {
-                Text = string.IsNullOrWhiteSpace(file.Title)
-                    ? file.FileName
-                    : file.Title
-            };
+            // Medium tile.
+            visual.AppendChild(
+                CreateTileBinding(xml, "TileMedium", file, artworkUri));
 
-            content.Children.Add(title);
+            // Wide tile.
+            visual.AppendChild(
+                CreateTileBinding(xml, "TileWide", file, artworkUri));
 
+            // Large tile.
+            visual.AppendChild(
+                CreateTileBinding(xml, "TileLarge", file, artworkUri));
+
+            tile.AppendChild(visual);
+
+            xml.AppendChild(tile);
+
+            return xml;
+        }
+
+        private static XmlElement CreateTileBinding(
+            XmlDocument xml,
+            string template,
+            MediaFile file,
+            Uri artworkUri)
+        {
+            XmlElement binding = xml.CreateElement("binding");
+
+            binding.SetAttribute("template", template);
+
+            // Media title.
+            string title = !string.IsNullOrWhiteSpace(file.Title)
+                ? file.Title
+                : file.FileName;
+
+            AddText(xml, binding, title);
+
+            // Audio information.
             if (file.Type == MediaType.Audio)
             {
-                content.Children.Add(new AdaptiveText
-                {
-                    Text = $"{file.Artist} • {file.Album}"
-                });
+                string artistAlbum =
+                    (file.Artist ?? string.Empty) +
+                    " \u2022 " +
+                    (file.Album ?? string.Empty);
 
-                content.Children.Add(new AdaptiveText
-                {
-                    Text = "Song"
-                });
+                AddText(xml, binding, artistAlbum);
+                AddText(xml, binding, "Song");
             }
+            // Video information.
             else if (file.Type == MediaType.Video)
             {
-                content.Children.Add(new AdaptiveText
-                {
-                    Text = "Video"
-                });
-            }
-            else
-            {
-                return content;
+                AddText(xml, binding, "Video");
             }
 
-            // Tile images must be addressable through a supported tile URI.
-            // The MediaCacheManager uses LocalCacheFolder, while ms-appdata:///local/
-            // addresses LocalFolder. Therefore we copy the artwork bytes to a small
-            // LocalFolder tile-artwork cache after using the same artwork pipeline.
+            // Artwork.
             if (artworkUri != null)
             {
-                content.PeekImage =
-                    new TilePeekImage
-                    {
-                        Source = artworkUri.ToString(),
-                        AlternateText = file.Title
-                    };
+                XmlElement image = xml.CreateElement("image");
+
+                image.SetAttribute("placement", "peek");
+                image.SetAttribute("src", artworkUri.ToString());
+                image.SetAttribute("alt", title);
+
+                binding.AppendChild(image);
             }
 
-            return content;
+            return binding;
         }
 
+        private static void AddText(
+            XmlDocument xml,
+            XmlElement binding,
+            string text)
+        {
+            XmlElement adaptiveText = xml.CreateElement("text");
+
+            adaptiveText.InnerText = text ?? string.Empty;
+
+            binding.AppendChild(adaptiveText);
+        }
+
+        // ---------------------------------------------------------
+        // Artwork preparation
+        // ---------------------------------------------------------
+
         /// <summary>
-        /// Loads artwork exactly like the SMTC pipeline:
-        /// cache first, then the normal thumbnail request on a cache miss.
-        ///
-        /// The resulting bytes are copied to LocalFolder because UWP tile image
-        /// sources support ms-appdata:///local/ but not LocalCacheFolder directly.
+        /// Loads artwork using the same cache and thumbnail pipeline
+        /// used by the media player and SMTC.
         /// </summary>
-        private static async Task<Uri> PrepareTileArtworkAsync(MediaFile file)
+        private static async Task<Uri> PrepareTileArtworkAsync(
+            MediaFile file)
         {
             if (file == null)
                 return null;
 
             MediaArtwork artwork = null;
-            string cacheKey;
+            string cacheKey = null;
 
             if (file.Type == MediaType.Audio)
             {
@@ -165,12 +189,16 @@ namespace SinaiPlayer.Lib.Services
 
                 if (!string.IsNullOrWhiteSpace(cacheKey))
                 {
-                    artwork = await MediaCacheManager.Instance.LoadAlbumArtworkAsync(cacheKey);
+                    // Try cached album artwork first.
+                    artwork = await MediaCacheManager.Instance
+                        .LoadAlbumArtworkAsync(cacheKey);
 
+                    // Generate artwork if it is not cached.
                     if (artwork == null)
                     {
-                        // Same fallback used by the SMTC implementation.
-                        var request = new SongThumbnailRequest(cacheKey, file.Path);
+                        var request = new SongThumbnailRequest(
+                            cacheKey,
+                            file.Path);
 
                         artwork = await request.LoadAsync();
                     }
@@ -182,12 +210,16 @@ namespace SinaiPlayer.Lib.Services
 
                 if (!string.IsNullOrWhiteSpace(cacheKey))
                 {
-                    artwork = await MediaCacheManager.Instance.LoadVideoArtworkAsync(cacheKey);
+                    // Try cached video thumbnail first.
+                    artwork = await MediaCacheManager.Instance
+                        .LoadVideoArtworkAsync(cacheKey);
 
+                    // Generate thumbnail if it is not cached.
                     if (artwork == null)
                     {
-                        // Same fallback used by the SMTC implementation.
-                        var request = new VideoThumbnailRequest(cacheKey, file.Path);
+                        var request = new VideoThumbnailRequest(
+                            cacheKey,
+                            file.Path);
 
                         artwork = await request.LoadAsync();
                     }
@@ -208,14 +240,24 @@ namespace SinaiPlayer.Lib.Services
                 return null;
             }
 
-            return await SaveTileArtworkAsync(file, cacheKey, artwork.ImageBytes);
+            return await SaveTileArtworkAsync(
+                file,
+                cacheKey,
+                artwork.ImageBytes);
         }
 
+        // ---------------------------------------------------------
+        // Save artwork in LocalFolder
+        // ---------------------------------------------------------
+
         /// <summary>
-        /// Copies the artwork into LocalFolder so Windows tile notifications can
-        /// reference it with ms-appdata:///local/.
+        /// Saves artwork in LocalFolder because Windows tile
+        /// notifications support ms-appdata:///local/ URIs.
         /// </summary>
-        private static async Task<Uri> SaveTileArtworkAsync(MediaFile file, string cacheKey, byte[] imageBytes)
+        private static async Task<Uri> SaveTileArtworkAsync(
+            MediaFile file,
+            string cacheKey,
+            byte[] imageBytes)
         {
             if (imageBytes == null || imageBytes.Length == 0)
                 return null;
@@ -226,22 +268,30 @@ namespace SinaiPlayer.Lib.Services
             if (string.IsNullOrWhiteSpace(cacheKey))
                 return null;
 
-            var root = ApplicationData.Current.LocalFolder;
+            StorageFolder root = ApplicationData.Current.LocalFolder;
 
-            var tileFolder = await root.CreateFolderAsync("TileArtwork", CreationCollisionOption.OpenIfExists);
+            StorageFolder tileFolder =
+                await root.CreateFolderAsync(
+                    "TileArtwork",
+                    CreationCollisionOption.OpenIfExists);
 
-            // Escape the logical cache key so it becomes a safe URI/file name.
-            var safeName = Uri.EscapeDataString(cacheKey);
+            // Generate a safe filename.
+            string safeName = Uri.EscapeDataString(cacheKey);
 
-            // Keep the extension stable because the artwork bytes are JPEGs in
-            // MediaCacheManager's cover/thumbnail storage pipeline.
-            var fileName = safeName + ".jpg";
+            // Artwork is stored as JPEG by the existing cache pipeline.
+            string fileName = safeName + ".jpg";
 
-            var imageFile = await tileFolder.CreateFileAsync(fileName, CreationCollisionOption.ReplaceExisting);
+            StorageFile imageFile =
+                await tileFolder.CreateFileAsync(
+                    fileName,
+                    CreationCollisionOption.ReplaceExisting);
 
             await FileIO.WriteBytesAsync(imageFile, imageBytes);
 
-            return new Uri("ms-appdata:///local/TileArtwork/" + safeName + ".jpg");
+            return new Uri(
+                "ms-appdata:///local/TileArtwork/" +
+                safeName +
+                ".jpg");
         }
     }
 }

@@ -5,6 +5,8 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:local="using:SinaiPlayer.Lib.UI.Lists"
     xmlns:adapters="using:SinaiPlayer.Lib.UI.Adapters"
+    xmlns:utils="using:SinaiPlayer.Lib.Utils"
+    xmlns:data="using:Windows.UI.Xaml.Data"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
@@ -36,8 +38,9 @@
                 <GridView.GroupStyle>
                     <GroupStyle>
                         <GroupStyle.HeaderTemplate>
-                            <DataTemplate>
-                                <TextBlock Text="{Binding Key}" FontSize="18" FontWeight="Medium" Foreground="{ThemeResource AccentTextFillColorTertiaryBrush}"/>
+                            <DataTemplate x:DataType="utils:IGroupInfo">
+                                <TextBlock Text="{x:Bind KeyText}" FontSize="18" FontWeight="Medium"
+Foreground="{ThemeResource AccentTextFillColorTertiaryBrush}"/>
                             </DataTemplate>
                         </GroupStyle.HeaderTemplate>
                     </GroupStyle>
@@ -54,8 +57,8 @@
         <SemanticZoom.ZoomedOutView>
             <ListView ItemsSource="{x:Bind ZoomedOutItems, Mode=OneWay}">
                 <ListView.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Text="{Binding Group.Key}" FontSize="18" Margin="8"/>
+                    <DataTemplate x:DataType="data:ICollectionViewGroup">
+                        <TextBlock Text="{x:Bind ((utils:IGroupInfo)Group).KeyText}" FontSize="18" Margin="8"/>
                     </DataTemplate>
                 </ListView.ItemTemplate>
             </ListView>

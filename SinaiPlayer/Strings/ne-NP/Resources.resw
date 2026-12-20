@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add">
+    <value>थप्नुहोस्</value>
+</data>
+<data name="AddToPlaylist">
+    <value>प्लेलिस्टमा थप्नुहोस्</value>
+</data>
+<data name="Album">
+    <value>एल्बम</value>
+</data>
+<data name="AlbumInfoEditor">
+    <value>एल्बमको जानकारी सम्पादन गर्नुहोस्</value>
+</data>
+<data name="Albums">
+    <value>एल्बमहरू</value>
+</data>
+<data name="Artist">
+    <value>कलाकार</value>
+</data>
+<data name="Artists">
+    <value>कलाकारहरू</value>
+</data>
+<data name="Back">
+    <value>पछाडि</value>
+</data>
+<data name="Cancel">
+    <value>रद्द गर्नुहोस्</value>
+</data>
+<data name="Close">
+    <value>बन्द गर्नुहोस्</value>
+</data>
+<data name="CreatePlaylist">
+    <value>प्लेलिस्ट सिर्जना गर्नुहोस्</value>
+</data>
+<data name="DateAdded">
+    <value>थपिएको मिति</value>
+</data>
+<data name="Delete">
+    <value>मेटाउनुहोस्</value>
+</data>
+<data name="Done">
+    <value>सम्पन्न</value>
+</data>
+<data name="Edit">
+    <value>सम्पादन गर्नुहोस्</value>
+</data>
+<data name="ItemMissingDialogMessage">
+    <value>तपाईंले खोल्न खोज्नुभएको {0} उपलब्ध छैन वा स्थायी रूपमा मेटाइएको छ।</value>
+</data>
+<data name="Info">
+    <value>जानकारी</value>
+</data>
+<data name="Last">
+    <value>अन्तिम</value>
+</data>
+<data name="Music">
+    <value>सङ्गीत</value>
+</data>
+<data name="NewPlaylist">
+    <value>नयाँ प्लेलिस्ट</value>
+</data>
+<data name="Next">
+    <value>अर्को</value>
+</data>
+<data name="Now">
+    <value>अहिले</value>
+</data>
+<data name="NowPlaying">
+    <value>अहिले बजिरहेको</value>
+</data>
+<data name="Pause">
+    <value>रोक्नुहोस्</value>
+</data>
+<data name="Play">
+    <value>बजाउनुहोस्</value>
+</data>
+<data name="Playlists">
+    <value>प्लेलिस्टहरू</value>
+</data>
+<data name="Previous">
+    <value>अघिल्लो</value>
+</data>
+<data name="ReleaseYear">
+    <value>प्रकाशन वर्ष</value>
+</data>
+<data name="Remove">
+    <value>हटाउनुहोस्</value>
+</data>
+<data name="RemoveFromPlaylist">
+    <value>प्लेलिस्टबाट हटाउनुहोस्</value>
+</data>
+<data name="Repeat">
+    <value>दोहोर्‍याउनुहोस्</value>
+</data>
+<data name="RepeatNone">
+    <value>नदोहोर्‍याउनुहोस्</value>
+</data>
+<data name="RepeatOff">
+    <value>दोहोर्‍याउने बन्द</value>
+</data>
+<data name="RepeatOn">
+    <value>दोहोर्‍याउने चालु</value>
+</data>
+<data name="RepeatOne">
+    <value>एउटै गीत दोहोर्‍याउनुहोस्</value>
+</data>
+<data name="Save">
+    <value>सुरक्षित गर्नुहोस्</value>
+</data>
+<data name="SaveQueue">
+    <value>पङ्क्ति सुरक्षित गर्नुहोस्</value>
+</data>
+<data name="Search">
+    <value>खोज्नुहोस्</value>
+</data>
+<data name="SelectOrder">
+    <value>क्रम चयन गर्नुहोस्</value>
+</data>
+<data name="Settings">
+    <value>सेटिङहरू</value>
+</data>
+<data name="ShowAlbum">
+    <value>एल्बम देखाउनुहोस्</value>
+</data>
+<data name="ShowArtist">
+    <value>कलाकार देखाउनुहोस्</value>
+</data>
+<data name="Shuffle">
+    <value>अनियमित रूपमा बजाउनुहोस्</value>
+</data>
+<data name="ShuffleAll">
+    <value>सबै अनियमित रूपमा बजाउनुहोस्</value>
+</data>
+<data name="Song">
+    <value>गीत</value>
+</data>
+<data name="SongInfo">
+    <value>गीतको जानकारी</value>
+</data>
+<data name="SongInfoEditor">
+    <value>गीतको जानकारी सम्पादन गर्नुहोस्</value>
+</data>
+<data name="Songs">
+    <value>गीतहरू</value>
+</data>
+<data name="SortBy">
+    <value>यसअनुसार क्रमबद्ध गर्नुहोस्</value>
+</data>
+<data name="Speed">
+    <value>गति</value>
+</data>
+<data name="Stop">
+    <value>रोक्नुहोस्</value>
+</data>
+<data name="Title">
+    <value>शीर्षक</value>
+</data>
+<data name="VideoInfo">
+    <value>भिडियोको जानकारी</value>
+</data>
+<data name="Videos">
+    <value>भिडियोहरू</value>
+</data>
+<data name="ItemMissingDialogTitle">
+    <value>वस्तु उपलब्ध छैन</value>
+</data>
+<data name="DeleteDialogTitle">
+    <value>{0} मेटाउनुहोस्</value>
+</data>
+<data name="FeedbackPromptDialogTitle">
+    <value>हामीलाई सहयोग गर्नुहोस्</value>
+</data>
+<data name="FeedbackPromptDialogMessage">
+    <value>Sinai Player पूर्ण रूपमा हाम्रा प्रशंसकहरूबाट प्राप्त हुने दानमा निर्भर छ। तपाईंलाई यो एप प्रयोग गर्न मन पर्छ भने, कृपया सानो रकम दान गरेर हामीलाई सहयोग गर्नुहोस्। यसले हामीलाई सर्भरको खर्च व्यवस्थापन गर्न, निरन्तर नयाँ सुविधाहरू विकास गर्न र तपाईंलाई विज्ञापनरहित एप अनुभव प्रदान गर्न मद्दत गर्छ।</value>
+</data>
+<data name="Donate">
+    <value>दान गर्नुहोस्</value>
+</data>
+<data name="RateUs">
+    <value>हामीलाई मूल्याङ्कन गर्नुहोस्</value>
+</data>
+<data name="Later">
+    <value>पछि</value>
+</data>
+<data name="DeveloperProfileDialogTitle">
+    <value>विकासकर्ताको प्रोफाइल</value>
+</data>
+<data name="Position">
+    <value>स्थान</value>
+</data>
+<data name="Index">
+    <value>अनुक्रमणिका</value>
+</data>
+<data name="SongArtist">
+    <value>गीतका कलाकार</value>
+</data>
+<data name="AlbumArtist">
+    <value>एल्बमका कलाकार</value>
+</data>
+<data name="Genre">
+    <value>विधा</value>
+</data>
+<data name="Composer">
+    <value>सङ्गीतकार</value>
+</data>
+<data name="Genres">
+    <value>विधाहरू</value>
+</data>
+<data name="Composers">
+    <value>सङ्गीतकारहरू</value>
+</data>
+<data name="Unknown">
+    <value>अज्ञात</value>
+</data>
+<data name="DontShowThisAgain">
+    <value>यो फेरि नदेखाउनुहोस्</value>
+</data>
+<data name="SongNumber">
+    <value>गीत नम्बर</value>
+</data>
+<data name="Format">
+    <value>ढाँचा</value>
+</data>
+<data name="FileSize">
+    <value>फाइलको आकार</value>
+</data>
+<data name="BitRate">
+    <value>बिट दर</value>
+</data>
+<data name="FileLocation">
+    <value>फाइलको स्थान</value>
+</data>
+<data name="File">
+    <value>फाइल</value>
+</data>
+<data name="Folder">
+    <value>फोल्डर</value>
+</data>
+<data name="Folders">
+    <value>फोल्डरहरू</value>
+</data>
+<data name="ShowInFolder">
+    <value>फोल्डरमा देखाउनुहोस्</value>
+</data>
+<data name="Duration">
+    <value>अवधि</value>
+</data>
+<data name="UnknownArtist">
+    <value>अज्ञात कलाकार</value>
+</data>
+<data name="UnknownAlbum">
+    <value>अज्ञात एल्बम</value>
+</data>
+<data name="AppName">
+    <value>Sinai Player</value>
+</data>
+<data name="DeveloperName">
+    <value>Rohith Sinai</value>
+</data>
+<data name="Version">
+    <value>संस्करण</value>
+</data>
+<data name="DeveloperProfile">
+    <value>विकासकर्ताको प्रोफाइल</value>
+</data>
+<data name="OpenSourceLicenses">
+    <value>ओपन सोर्स इजाजतपत्रहरू</value>
+</data>
+<data name="PrivacyPolicy">
+    <value>गोपनीयता नीति</value>
+</data>
+<data name="SendFeedback">
+    <value>प्रतिक्रिया पठाउनुहोस्</value>
+</data>
+<data name="SettingsExpanderAboutDescription">
+    <value>© 2026. सर्वाधिकार सुरक्षित।</value>
+</data>
+<data name="About">
+    <value>बारेमा</value>
+</data>
+<data name="General">
+    <value>सामान्य</value>
+</data>
+<data name="Metadata">
+    <value>मेटाडेटा</value>
+</data>
+<data name="Light">
+    <value>हल्का</value>
+</data>
+<data name="Dark">
+    <value>गाढा</value>
+</data>
+<data name="System">
+    <value>प्रणाली</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader">
+    <value>कलाकारका तस्बिरहरूको स्लाइड शो</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader">
+    <value>मेटाडेटा प्राप्त गर्नुहोस्</value>
+</data>
+<data name="SettingsCardThemeModeHeader">
+    <value>थिम मोड</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader">
+    <value>मिडिया फोल्डरहरू</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription">
+    <value>मिडिया फाइलहरू स्क्यान गर्नका लागि फोल्डरहरू चयन गर्नुहोस्।</value>
+</data>
+<data name="AddFolder">
+    <value>फोल्डर थप्नुहोस्</value>
+</data>
+<data name="DeletedFile">
+    <value>मेटाइएको फाइल</value>
+</data>
+<data name="UnTitled">
+    <value>शीर्षकविहीन {0}</value>
+</data>
+<data name="Item">
+    <value>वस्तु</value>
+</data>
+<data name="EmptyPlaylistSubTitle">
+    <value>यो प्लेलिस्टमा अहिलेसम्म कुनै वस्तु थपिएको छैन।</value>
+</data>
+<data name="DeleteDialogMessageSingular">
+    <value>यो {0} '{1}' तपाईंको उपकरणबाट स्थायी रूपमा मेटाइनेछ।</value>
+</data>
+<data name="DeleteDialogMessagePlural">
+    <value>{0} तपाईंको उपकरणबाट स्थायी रूपमा मेटाइनेछन्।</value>
+</data>
+<data name="DeleteDialogMessageDefault">
+    <value>यी फाइलहरू तपाईंको उपकरणबाट स्थायी रूपमा मेटाइनेछन्।</value>
+</data>
+<data name="SearchResultsHeader">
+    <value>"{0}" का लागि नतिजाहरू</value>
+</data>
+<data name="DeletePlaylistDialogTitle">
+    <value>प्लेलिस्ट मेटाउनुहोस्</value>
+</data>
+<data name="DeletePlaylistDialogMessage">
+    <value>यो प्लेलिस्ट '{0}' मेटाइनेछ।</value>
+</data>
+<data name="PlaylistInfoEditor">
+    <value>प्लेलिस्टको जानकारी सम्पादन गर्नुहोस्</value>
+</data>
+<data name="Modify">
+    <value>परिमार्जन गर्नुहोस्</value>
+</data>
+<data name="Video">
+    <value>भिडियो</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage">
+    <value>'{0}' लाई यो प्लेलिस्टबाट हटाइनेछ।</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle">
+    <value>{0} बाट हटाउनुहोस्</value>
+</data>
+<data name="RemoveFolderDialogTitle">
+    <value>फोल्डर हटाउनुहोस्</value>
+</data>
+<data name="RemoveFolderDialogMessage">
+    <value>मिडिया फाइलहरू स्क्यान गर्ने सूचीबाट "{0}" हटाउनुहोस्।</value>
+</data>
+<data name="IntroPageFeatureOneTitle">
+    <value>तपाईंको सङ्गीत, तपाईंको तरिकाले</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle">
+    <value>आफ्नो सङ्गीत सजिलै सुन्नुहोस् र व्यवस्थापन गर्नुहोस्।</value>
+</data>
+<data name="IntroPageFeatureTwoTitle">
+    <value>सुन्दर र सरल इन्टरफेस</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle">
+    <value>सफा र प्रयोग गर्न सजिलो डिजाइनको आनन्द लिनुहोस्।</value>
+</data>
+<data name="IntroPageFeatureThreeTitle">
+    <value>तपाईंको सङ्गीतमा पूर्ण नियन्त्रण</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle">
+    <value>आफ्ना प्लेलिस्ट र प्लेब्याकलाई आफूले चाहेअनुसार नियन्त्रण गर्नुहोस्।</value>
+</data>
+<data name="IntroPageHeading">
+    <value>Sinai Player मा स्वागत छ</value>
+</data>
+<data name="Continue">
+    <value>जारी राख्नुहोस्</value>
+</data>
+<data name="QueueList">
+    <value>बजाउने सूची</value>
+</data>
+<data name="EmptyViewTitle">
+    <value>कुनै वस्तु फेला परेन</value>
+</data>
+<data name="EmptyViewSubTitle">
+    <value>तपाईंले चयन गर्नुभएका फोल्डरहरूमा कुनै {0} फेला परेन। कृपया अर्को फोल्डर चयन गर्नुहोस्।</value>
+</data>
+<data name="ImportFolders">
+    <value>फोल्डरहरू आयात गर्नुहोस्</value>
+</data>
+<data name="AddingItems">
+    <value>वस्तुहरू थपिँदै छन् ({0}/{1})</value>
+</data>
+<data name="RemovingItems">
+    <value>वस्तुहरू हटाइँदै छन् ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems">
+    <value>नयाँ वस्तुहरू खोजिँदै छन्</value>
+</data>
+<data name="AddedItems">
+    <value>{0} वटा वस्तु थपिएका छन्</value>
+</data>
+<data name="EmptyPlaylistViewTitle">
+    <value>प्लेलिस्ट खाली छ</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle">
+    <value>सुरु गर्न यो प्लेलिस्टमा गीतहरू थप्नुहोस्।</value>
+</data>
+<data name="RemovedItems">
+    <value>{0} वटा वस्तु हटाइएका छन्</value>
+</data>
+</root>

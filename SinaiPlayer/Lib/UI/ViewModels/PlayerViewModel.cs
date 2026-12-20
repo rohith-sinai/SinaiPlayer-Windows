@@ -1,8 +1,7 @@
 ﻿using SinaiPlayer.Lib.Helpers;
-using SinaiPlayer.Lib.LastFM;
 using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Services;
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Services.Requests;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Diagnostics;
@@ -20,6 +19,8 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
         private bool isLoading;
         private int currentIndex;
+        private int slideshowLoadVersion;
+        private AudioDbArtist artistDetails;
 
         private PlayerViewModel() { }
 
@@ -29,6 +30,18 @@ namespace SinaiPlayer.Lib.UI.ViewModels
             private set
             {
                 isLoading = value;
+                Notify();
+            }
+        }
+
+        // TheAudioDB details (genre, style, mood, country, years, bio ...) for the artist of the
+        // track whose slideshow was loaded last. Null while loading or if nothing was found.
+        public AudioDbArtist ArtistDetails
+        {
+            get => artistDetails;
+            private set
+            {
+                artistDetails = value;
                 Notify();
             }
         }
@@ -86,18 +99,31 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
         public async Task LoadSlideshowArtworksAsync(string artistId, string artistName)
         {
+            // If the track changes while this is still loading, only the newest call may publish.
+            int version = ++slideshowLoadVersion;
+
             Artworks = new ObservableCollection<MediaArtwork>();
+            ArtistDetails = null;
             IsLoading = true;
 
             try
             {
-                var results = await LastFmService.Instance.FetchArtistMediaArtworksAsync(artistId, artistName);
+                var details = await new ArtistDetailsRequest(artistId, artistName).LoadAsync();
+
+                if (version != slideshowLoadVersion)
+                    return;
+
+                ArtistDetails = details;
+
+                // details.Artworks is this caller's own copy, so shuffling never touches the cache.
+                var results = details?.Artworks ?? new List<MediaArtwork>();
                 results.Shuffle();
                 Artworks = new ObservableCollection<MediaArtwork>(results);
             }
             finally
             {
-                IsLoading = false;
+                if (version == slideshowLoadVersion)
+                    IsLoading = false;
             }
         }
 

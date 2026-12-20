@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader> 
+  <data name="Add"><value>Fi kun</value></data>
+  <data name="AddToPlaylist"><value>Fi kun akojọ orin</value></data>
+  <data name="Album"><value>Àwo-orin</value></data>
+  <data name="AlbumInfoEditor"><value>Olóòtú ìwífún àwo-orin</value></data>
+  <data name="Albums"><value>Àwọn àwo-orin</value></data>
+  <data name="Artist"><value>Olorin</value></data>
+  <data name="Artists"><value>Àwọn olórin</value></data>
+  <data name="Back"><value>Padà</value></data>
+  <data name="Cancel"><value fag=""/>Fagilé</data>
+  <data name="Close"><value>Pàdé</value></data>
+  <data name="CreatePlaylist"><value>Ṣẹ̀dá akojọ orin</value></data>
+  <data name="DateAdded"><value>Ọjọ́ tí a fi kún un</value></data>
+  <data name="Delete"><value>Pa rẹ́</value></data>
+  <data name="Done"><value>Parí</value></data>
+  <data name="Edit"><value>Ṣàtúnṣe</value></data>
+  <data name="ItemMissingDialogMessage"><value>{0} tí o ń gbìyànjú láti ṣí kò sí mọ́ tàbí a ti pa á rẹ́ títí láé.</value></data>
+  <data name="Info"><value>Ìwífún</value></data>
+  <data name="Last"><value>Èyí tó kẹ́yìn</value></data>
+  <data name="Music"><value>Orin</value></data>
+  <data name="NewPlaylist"><value>Akojọ orin tuntun</value></data>
+  <data name="Next"><value>Èyí tó tẹ̀lé</value></data>
+  <data name="Now"><value>Nísinsìnyí</value></data>
+  <data name="NowPlaying"><value>Ó ń ṣiṣẹ́ báyìí</value></data>
+  <data name="Pause"><value>Dá dúró fún ìgbà díẹ̀</value></data>
+  <data name="Play"><value>Ṣeré</value></data>
+  <data name="Playlists"><value>Àwọn àkójọ orin</value></data>
+  <data name="Previous"><value>Èyí tó ṣáájú</value></data>
+  <data name="ReleaseYear"><value>Ọdún ìtújáde</value></data>
+  <data name="Remove"><value>Yọ kúrò</value></data>
+  <data name="RemoveFromPlaylist"><value>Yọ kúrò nínú akojọ orin</value></data>
+  <data name="Repeat"><value>Tún ṣe</value></data>
+  <data name="RepeatNone"><value>Má tún ṣe</value></data>
+  <data name="RepeatOff"><value>Ìtúnṣe ti wa ni pipa</value></data>
+  <data name="RepeatOn"><value>Ìtúnṣe ti wa ni tan</value></data>
+  <data name="RepeatOne"><value>Tún orin kan ṣe</value></data>
+  <data name="Save"><value>Fi pamọ́</value></data>
+  <data name="SaveQueue"><value>Fi àkójọ ìṣeré pamọ́</value></data>
+  <data name="Search"><value>Wá</value></data>
+  <data name="SelectOrder"><value>Yan ìtòlẹ́sẹẹsẹ</value></data>
+  <data name="Settings"><value>Ètò</value></data>
+  <data name="ShowAlbum"><value>Fi àwo-orin hàn</value></data>
+  <data name="ShowArtist"><value>Fi olórin hàn</value></data>
+  <data name="Shuffle"><value>Ṣeré ní ìtòlẹ́sẹẹsẹ àìròtẹ́lẹ̀</value></data>
+  <data name="ShuffleAll"><value>Ṣeré gbogbo wọn ní ìtòlẹ́sẹẹsẹ àìròtẹ́lẹ̀</value></data>
+  <data name="Song"><value>Orin</value></data>
+  <data name="SongInfo"><value>Ìwífún orin</value></data>
+  <data name="SongInfoEditor"><value>Olóòtú ìwífún orin</value></data>
+  <data name="Songs"><value>Àwọn orin</value></data>
+  <data name="SortBy"><value>To lẹ́sẹẹsẹ nípa</value></data>
+  <data name="Speed"><value>Iyára</value></data>
+  <data name="Stop"><value>Dáwọ́ dúró</value></data>
+  <data name="Title"><value>Àkọlé</value></data>
+  <data name="VideoInfo"><value>Ìwífún fídíò</value></data>
+  <data name="Videos"><value>Àwọn fídíò</value></data>
+  <data name="ItemMissingDialogTitle"><value>Kò rí èyí</value></data>
+  <data name="DeleteDialogTitle"><value>Pa {0} rẹ́</value></data>
+  <data name="FeedbackPromptDialogTitle"><value>Ṣé o ń gbádùn Sinai Player?</value></data>
+  <data name="FeedbackPromptDialogMessage"><value>Sinai Player ń ṣiṣẹ́ pátápátá lórí àwọn ẹ̀bùn tí àwọn olólùfẹ́ wa ń fún wa. Bí o bá fẹ́ràn lílo ìṣàfilọ́lẹ̀ yìí, jọ̀wọ́ ṣe àtìlẹ́yìn fún wa pẹ̀lú ẹ̀bùn kékeré kan. Èyí yóò ràn wá lọ́wọ́ láti san owó àwọn olupin wa, láti ṣe àwọn ẹ̀yà tuntun nígbà gbogbo, àti láti máa pèsè ìrírí láìsí ìpolówó.</value></data>
+  <data name="Donate"><value>Ṣe ẹ̀bùn</value></data>
+  <data name="RateUs"><value>Fún wa ní ìwọ̀n ìṣírí</value></data>
+  <data name="Later"><value>Lẹ́yìn náà</value></data>
+  <data name="DeveloperProfileDialogTitle"><value>Àkọsílẹ̀ olùgbékalẹ̀</value></data>
+  <data name="Position"><value>Ipò</value></data>
+  <data name="Index"><value>Nọ́mbà atọ́ka</value></data>
+  <data name="SongArtist"><value>Olórin orin</value></data>
+  <data name="AlbumArtist"><value>Olórin àwo-orin</value></data>
+  <data name="Genre"><value>Irú orin</value></data>
+  <data name="Composer"><value>Olùkọ orin</value></data>
+  <data name="Genres"><value>Àwọn irú orin</value></data>
+  <data name="Composers"><value>Àwọn olùkọ orin</value></data>
+  <data name="Unknown"><value>Àìmọ̀</value></data>
+  <data name="DontShowThisAgain"><value>Má ṣe tún fi èyí hàn</value></data>
+  <data name="SongNumber"><value>Nọ́mbà orin</value></data>
+  <data name="Format"><value>Ọ̀nà ìṣètò fáìlì</value></data>
+  <data name="FileSize"><value>Ìwọ̀n fáìlì</value></data>
+  <data name="BitRate"><value>Oṣùwọ̀n bit</value></data>
+  <data name="FileLocation"><value>Ibùdó fáìlì</value></data>
+  <data name="File"><value>Fáìlì</value></data>
+  <data name="Folder"><value>Fódà</value></data>
+  <data name="Folders"><value>Àwọn fódà</value></data>
+  <data name="ShowInFolder"><value>Fi hàn nínú fódà</value></data>
+  <data name="Duration"><value>Àkókò gígùn</value></data>
+  <data name="UnknownArtist"><value>Olórin tí a kò mọ̀</value></data>
+  <data name="UnknownAlbum"><value>Àwo-orin tí a kò mọ̀</value></data>
+  <data name="AppName"><value>Sinai Player</value></data>
+  <data name="DeveloperName"><value>Rohith Sinai</value></data>
+  <data name="Version"><value>Ẹ̀dà</value></data>
+  <data name="DeveloperProfile"><value>Àkọsílẹ̀ olùgbékalẹ̀</value></data>
+  <data name="OpenSourceLicenses"><value>Àwọn ìwé-àṣẹ sọ́fítíwè orísun-ṣíṣí</value></data>
+  <data name="PrivacyPolicy"><value>Ìlànà ìpamọ́</value></data>
+  <data name="SendFeedback"><value>Fi ìdáhùn ránṣẹ́</value></data>
+  <data name="SettingsExpanderAboutDescription"><value>© 2026. Gbogbo ẹ̀tọ́ wà ní ìpamọ́.</value></data>
+  <data name="About"><value>Nípa</value></data>
+  <data name="General"><value>Gbogbogbò</value></data>
+  <data name="Metadata"><value>Àlàyé fáìlì</value></data>
+  <data name="Light"><value>Ìmọ́lẹ̀</value></data>
+  <data name="Dark"><value>Dúdú</value></data>
+  <data name="System"><value>Ètò ẹ̀rọ</value></data>
+  <data name="SettingsCardArtistSlideshowHeader"><value>Fi àwọn àwòrán olórin tó ń yí padà hàn nígbà tí orin bá ń ṣiṣẹ́</value></data>
+  <data name="SettingsCardFetchMetadataHeader"><value>Gba àwọn àwòrán orin àti àwọn ìwífún mìíràn láti orí ayélujára</value></data>
+  <data name="SettingsCardThemeModeHeader"><value>Irú àwọ̀ ìfihàn</value></data>
+  <data name="SettingsExpandedMediaFoldersHeader"><value>Àwọn fódà media</value></data>
+  <data name="SettingsExpandedMediaFoldersDescription"><value>Yan ibi tí a ó ti wá àwọn fáìlì orin àti fídíò</value></data>
+  <data name="AddFolder"><value>Fi fódà kún un</value></data>
+  <data name="DeletedFile"><value>Fáìlì tí a ti pa rẹ́</value></data>
+  <data name="UnTitled"><value>Àìní àkọlé {0}</value></data>
+  <data name="Item"><value>Nǹkan</value></data>
+  <data name="EmptyPlaylistSubTitle"><value>Kò sí orin tàbí fídíò</value></data>
+  <data name="DeleteDialogMessageSingular"><value>A ó pa {0} '{1}' rẹ́ títí láé kúrò lórí ẹ̀rọ rẹ.</value></data>
+  <data name="DeleteDialogMessagePlural"><value>A ó pa {0} rẹ́ títí láé kúrò lórí ẹ̀rọ rẹ.</value></data>
+  <data name="DeleteDialogMessageDefault"><value>A ó pa àwọn fáìlì wọ̀nyí rẹ́ títí láé kúrò lórí ẹ̀rọ rẹ.</value></data>
+  <data name="SearchResultsHeader"><value>Àwọn àbájáde fún "{0}"</value></data>
+  <data name="DeletePlaylistDialogTitle"><value>Pa akojọ orin rẹ́</value></data>
+  <data name="DeletePlaylistDialogMessage"><value>A ó pa akojọ orin yìí '{0}' rẹ́</value></data>
+  <data name="PlaylistInfoEditor"><value>Olóòtú ìwífún akojọ orin</value></data>
+  <data name="Modify"><value>Yí padà</value></data>
+  <data name="Video"><value>Fídíò</value></data>
+  <data name="RemoveItemFromPlaylistDialogMessage"><value>Yọ '{0}' kúrò nínú akojọ orin yìí</value></data>
+  <data name="RemoveItemFromPlaylistDialogTitle"><value>Yọ kúrò nínú {0}</value></data>
+  <data name="RemoveFolderDialogTitle"><value>Yọ fódà kúrò</value></data>
+  <data name="RemoveFolderDialogMessage"><value>Yọ "{0}" kúrò nínú àwọn fódà tí a ń ṣàyẹ̀wò fún àwọn fáìlì media</value></data>
+  <data name="IntroPageFeatureOneTitle"><value>Àkójọpọ̀ láìsí ayélujára</value></data>
+  <data name="IntroPageFeatureOneSubTitle"><value>Yan àwọn fódà tí ó ní àwọn fáìlì media rẹ kí o sì kọ́ ibi ìkàwé ti ara rẹ</value></data>
+  <data name="IntroPageFeatureTwoTitle"><value>Ìrírí tó jinlẹ̀</value></data>
+  <data name="IntroPageFeatureTwoSubTitle"><value>Ó pèsè àlàyé nípa àwọn media tí o rà ní ọ̀nà oní-nọ́ńbà, tí o yọ láti CD, tàbí tí o gbà láti ayélujára</value></data>
+  <data name="IntroPageFeatureThreeTitle"><value>Didára tí kò pàdánù</value></data>
+  <data name="IntroPageFeatureThreeSubTitle"><value>Ó ṣe àtìlẹ́yìn fún onírúurú ọ̀nà fáìlì ohùn àti fídíò, ó sì ń ṣiṣẹ́ wọn láìsí ìṣòro</value></data>
+  <data name="IntroPageHeading"><value>Káàbọ̀ sí Sinai Player</value></data>
+  <data name="Continue"><value> Tẹ̀síwájú</value></data>
+  <data name="QueueList"><value>Àkójọ àwọn orin tó tẹ̀ lé ara wọn</value></data>
+  <data name="EmptyViewTitle"><value>Kò sí ohun tí a rí</value></data>
+  <data name="EmptyViewSubTitle"><value>Ó dà bíi pé kò sí {0} nínú àwọn fódà tí o yàn. Yan fódà mìíràn.</value></data>
+  <data name="ImportFolders"><value>Gbé àwọn fódà wọlé</value></data>
+  <data name="AddingItems"><value>Ń fi àwọn nǹkan kún un ({0}/{1})</value></data>
+  <data name="RemovingItems"><value>Ń yọ àwọn nǹkan kúrò ({0}/{1})</value></data>
+  <data name="CheckingForNewItems"><value>Ń ṣàyẹ̀wò àwọn nǹkan tuntun</value></data>
+  <data name="AddedItems"><value>A ti fi àwọn nǹkan {0} kún un</value></data>
+  <data name="EmptyPlaylistViewTitle"><value>Kò sí àkójọ orin</value></data>
+  <data name="EmptyPlaylistViewSubTitle"><value>Àwọn àkójọ orin tí o ṣẹ̀dá yóò farahàn níbí</value></data>
+  <data name="RemovedItems"><value>A ti yọ àwọn nǹkan {0} kúrò</value></data>
+</root>

@@ -1,5 +1,5 @@
-﻿using SinaiPlayer.Lib.LastFM;
-using SinaiPlayer.Lib.Models;
+﻿using SinaiPlayer.Lib.Models;
+using SinaiPlayer.Lib.Services.Requests;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -42,9 +42,9 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
             try
             {
-                var results = await LastFmService.Instance.FetchArtistMediaArtworksAsync(artistId, artistName);
-                 
-                Items = new ObservableCollection<MediaArtwork>(results);
+                var details = await new ArtistDetailsRequest(artistId, artistName).LoadAsync();
+
+                Items = new ObservableCollection<MediaArtwork>(details?.Artworks ?? new List<MediaArtwork>());
             }
             finally
             {

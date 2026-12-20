@@ -10,11 +10,20 @@ using System;
 using System.Diagnostics;
 using Windows.System;
 using SinaiPlayer.Lib.Helpers;
+using Windows.UI.ViewManagement;
+using Windows.ApplicationModel.Core;
+using Windows.UI;
+using Windows.UI.Xaml.Navigation;
+using SinaiPlayer.Lib.Services;
 
 namespace SinaiPlayer.Lib.UI.Pages.Player
 {
     public sealed partial class NowPlayingPage : Page
     {
+        private MediaPlayerService Player => MediaPlayerService.Instance;
+
+        private Frame RootFrame => Window.Current?.Content as Frame;
+
         // ============================================================
         // INACTIVITY
         // ============================================================
@@ -113,6 +122,7 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
         public NowPlayingPage()
         {
             InitializeComponent();
+            DrawUnderStatusBar();
             AppNameTextBlock.Text = LocalizationHelper.GetString("AppName");
             _windowManager = new WindowManager();
             _windowManager.FullScreenChanged += WindowManager_FullScreenChanged;
@@ -153,14 +163,23 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
 
 
             // --------------------------------------------------------
+            // Video zoom (flyout <-> background)
+            // --------------------------------------------------------
+
+            PlayerControls_UserControl.ZoomRequested +=
+                (s, zoom) => PlayerBackground_UserControl.SetZoom(zoom);
+
+            PlayerBackground_UserControl.ZoomChanged +=
+                (s, zoom) => PlayerControls_UserControl.UpdateZoomDisplay(zoom);
+
+
+            // --------------------------------------------------------
             // Page lifetime
             // --------------------------------------------------------
 
-            Loaded +=
-                NowPlayingPage_Loaded;
+            Loaded += NowPlayingPage_Loaded;
 
-            Unloaded +=
-                NowPlayingPage_Unloaded;
+            Unloaded += NowPlayingPage_Unloaded;
         }
 
 
@@ -211,6 +230,8 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
 
         private void Grid_PointerMoved(object sender, PointerRoutedEventArgs e)
         {
+            PlayerBackground_UserControl.UpdatePan(e);
+
             PlayerBackground_UserControl.ResetState();
             PlayerControls_UserControl.ResetState();
             NowPlayingPagerAdapter.ResetState();
@@ -219,6 +240,41 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             _inactivityTimer.Stop();
             _inactivityTimer.Start();
         }
+
+
+        // ============================================================
+        // VIDEO ZOOM (Ctrl + wheel) AND DRAG-TO-PAN
+        // ============================================================
+
+        private void Grid_PointerWheelChanged(object sender, PointerRoutedEventArgs e)
+        {
+            if (PlayerBackground_UserControl.HandlePointerWheel(e))
+                e.Handled = true;
+        }
+
+        private void Grid_PointerPressed(object sender, PointerRoutedEventArgs e)
+        {
+            if (PlayerBackground_UserControl.TryBeginPan(e))
+            {
+                ((UIElement)sender).CapturePointer(e.Pointer);
+                e.Handled = true;
+            }
+        }
+
+        private void Grid_PointerReleased(object sender, PointerRoutedEventArgs e)
+        {
+            if (PlayerBackground_UserControl.EndPan())
+            {
+                ((UIElement)sender).ReleasePointerCapture(e.Pointer);
+                e.Handled = true;
+            }
+        }
+
+        private void Grid_PointerCanceled(object sender, PointerRoutedEventArgs e)
+            => PlayerBackground_UserControl.EndPan();
+
+        private void Grid_PointerCaptureLost(object sender, PointerRoutedEventArgs e)
+            => PlayerBackground_UserControl.EndPan();
 
 
         // ============================================================
@@ -956,6 +1012,139 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             }
 
             NavigationUtils.GoBack();
+        }
+
+        private void DrawUnderStatusBar()
+        {
+            // 1. Extend view into the title bar
+            var coreTitleBar = CoreApplication.GetCurrentView().TitleBar;
+            coreTitleBar.ExtendViewIntoTitleBar = true;
+
+            // 2. Set up transparent system caption buttons
+            var appTitleBar = ApplicationView.GetForCurrentView().TitleBar;
+            appTitleBar.ButtonBackgroundColor = Colors.Transparent;
+            appTitleBar.ButtonInactiveBackgroundColor = Colors.Transparent;
+
+            // 3. Set the custom XAML element as the draggable title bar
+            Window.Current.SetTitleBar(TitleBarDragableContent);
+        }
+
+        protected override void OnNavigatedTo(NavigationEventArgs e)
+        {
+            base.OnNavigatedTo(e);
+
+            if (e.Parameter is string prms)
+            {
+                if (prms.Contains("hide-back-button"))
+                {
+                    BackButton.Visibility = Visibility.Collapsed;
+                }
+            }
+
+            Window.Current.CoreWindow.KeyDown += CoreWindow_KeyDown;
+        }
+
+
+        protected override void OnNavigatedFrom(NavigationEventArgs e)
+        {
+            base.OnNavigatedFrom(e);
+            Window.Current.CoreWindow.KeyDown -= CoreWindow_KeyDown;
+        }
+
+        private void CoreWindow_KeyDown(CoreWindow sender, KeyEventArgs args)
+        {
+            var focusedElement = FocusManager.GetFocusedElement();
+
+            // Ignore media shortcuts if the user is typing in a text field
+            if (focusedElement is TextBox || focusedElement is PasswordBox || focusedElement is RichEditBox)
+            {
+                return;
+            }
+
+            // Ctrl + / Ctrl - / Ctrl 0  ->  video zoom in / out / reset
+            bool ctrlDown = sender.GetKeyState(VirtualKey.Control).HasFlag(CoreVirtualKeyStates.Down);
+
+            if (ctrlDown && PlayerBackground_UserControl.CanZoom)
+            {
+                int key = (int)args.VirtualKey;
+
+                // 187 = "=/+" key, 189 = "-" key (main keyboard row); Add/Subtract = numpad.
+                if (args.VirtualKey == VirtualKey.Add || key == 187)
+                {
+                    args.Handled = true;
+                    PlayerBackground_UserControl.ZoomBy(PlayerBackgroundContainer.KeyboardZoomStep);
+                    return;
+                }
+
+                if (args.VirtualKey == VirtualKey.Subtract || key == 189)
+                {
+                    args.Handled = true;
+                    PlayerBackground_UserControl.ZoomBy(1.0 / PlayerBackgroundContainer.KeyboardZoomStep);
+                    return;
+                }
+
+                if (args.VirtualKey == VirtualKey.Number0 || args.VirtualKey == VirtualKey.NumberPad0)
+                {
+                    args.Handled = true;
+                    PlayerBackground_UserControl.ResetZoom();
+                    return;
+                }
+            }
+
+            switch (args.VirtualKey)
+            {
+                case VirtualKey.Space:
+                    if (focusedElement is Button)
+                    {
+                        args.Handled = true;
+                    }
+                    Player.TogglePlayPause();
+                    break;
+
+                case VirtualKey.Left:
+                    args.Handled = true;
+                    Player.FastSeek(TimeSpan.FromSeconds(-10));
+                    break;
+
+                case VirtualKey.Right:
+                    args.Handled = true;
+                    Player.FastSeek(TimeSpan.FromSeconds(10));
+                    break;
+
+                case VirtualKey.Up:
+                    args.Handled = true;
+                    ChangeVolume(5);
+                    break;
+
+                case VirtualKey.Down:
+                    args.Handled = true;
+                    ChangeVolume(-5);
+                    break;
+
+                case VirtualKey.F:
+                    args.Handled = true;
+                    _windowManager.ToggleFullScreen();
+                    break;
+
+                case VirtualKey.Escape:
+                    args.Handled = true;
+                    _windowManager.ExitFullScreen();
+                    break;
+            }
+        }
+
+        private void ChangeVolume(double delta)
+        {
+            var _currentVolume = PreferenceUtils.GetVolume();
+
+            _currentVolume += delta;
+
+            // Clamp between 0 and 100
+            if (_currentVolume > 100) _currentVolume = 100;
+            if (_currentVolume < 0) _currentVolume = 0;
+
+            // Pass the updated value to your existing function
+            Player.SetVolume(_currentVolume);
         }
     }
 }

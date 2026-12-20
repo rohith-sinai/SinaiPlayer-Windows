@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+    <value>சேர்</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டில் சேர்</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>ஆல்பம்</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>ஆல்பம் விவரங்களைத் திருத்து</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>ஆல்பங்கள்</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>கலைஞர்</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>கலைஞர்கள்</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>பின்னால்</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ரத்துசெய்</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>மூடு</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>புதிய பிளேலிஸ்ட்டை உருவாக்கு</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>சேர்க்கப்பட்ட தேதி</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>நீக்கு</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>முடிந்தது</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>திருத்து</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>நீங்கள் திறக்க முயற்சிக்கும் {0} காணவில்லை அல்லது நிரந்தரமாக நீக்கப்பட்டுள்ளது.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>தகவல்</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>கடைசி</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>இசை</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>புதிய பிளேலிஸ்ட்</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>அடுத்து</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>இப்போது</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>தற்போது இயங்குகிறது</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>இடைநிறுத்து</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>இயக்கு</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>பிளேலிஸ்ட்கள்</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>முந்தையது</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>வெளியிடப்பட்ட ஆண்டு</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>அகற்று</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டிலிருந்து அகற்று</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>மீண்டும் இயக்கு</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>மீண்டும் இயக்க வேண்டாம்</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>மீண்டும் இயக்குவது முடக்கப்பட்டுள்ளது</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>மீண்டும் இயக்குவது இயக்கப்பட்டுள்ளது</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>ஒரு பாடலை மீண்டும் இயக்கு</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>சேமி</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>வரிசையைச் சேமி</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>தேடு</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>வரிசையைத் தேர்ந்தெடு</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>ஆல்பத்தைக் காட்டு</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>கலைஞரைக் காட்டு</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>கலக்கி இயக்கு</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>அனைத்தையும் கலக்கி இயக்கு</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>பாடல்</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>பாடல் விவரங்கள்</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>பாடல் விவரங்களைத் திருத்து</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>பாடல்கள்</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>வரிசைப்படுத்து</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>வேகம்</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>நிறுத்து</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>தலைப்பு</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>வீடியோ விவரங்கள்</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>வீடியோக்கள்</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>உருப்படி காணவில்லை</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>{0} ஐ நீக்கு</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Sinai Player-ஐ ஆதரிக்கவும்</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player எங்கள் ரசிகர்களிடமிருந்து கிடைக்கும் நன்கொடைகளின் மூலமே முழுமையாக இயங்குகிறது. இந்தப் பயன்பாட்டைப் பயன்படுத்துவது உங்களுக்குப் பிடித்திருந்தால், சிறிய தொகையை நன்கொடையாக வழங்கி எங்களுக்கு ஆதரவளிக்கவும். இது எங்கள் சேவையகச் செலவுகளைப் பராமரிக்கவும், தொடர்ந்து புதிய அம்சங்களை உருவாக்கவும், விளம்பரமில்லாத பயன்பாட்டு அனுபவத்தை உங்களுக்கு வழங்கவும் உதவுகிறது.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>நன்கொடை வழங்கு</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>எங்களை மதிப்பிடுங்கள்</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>பிறகு</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>உருவாக்குநர் சுயவிவரம்</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>இடம்</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>குறியீடு</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>பாடல் கலைஞர்</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>ஆல்பம் கலைஞர்</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>இசை வகை</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>இசையமைப்பாளர்</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>இசை வகைகள்</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>இசையமைப்பாளர்கள்</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>தெரியாதது</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>இதை மீண்டும் காட்ட வேண்டாம்</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>பாடல் எண்</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>வடிவம்</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>கோப்பு அளவு</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>பிட் விகிதம்</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>கோப்பு இருப்பிடம்</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>கோப்பு</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>கோப்புறை</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>கோப்புறைகள்</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>கோப்புறையில் காட்டு</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>கால அளவு</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>தெரியாத கலைஞர்</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>தெரியாத ஆல்பம்</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>பதிப்பு</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>உருவாக்குநர் சுயவிவரம்</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>திறந்த மூல உரிமங்கள்</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>தனியுரிமைக் கொள்கை</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>கருத்தை அனுப்பு</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>பற்றி</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>பொது</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>மீத்தரவு</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>ஒளி</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>இருள்</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>கணினி</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>கலைஞர் படங்களின் ஸ்லைடுஷோ</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>மீத்தரவைப் பெறுதல்</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>தீம் பயன்முறை</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>ஊடகக் கோப்புறைகள்</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>ஊடகக் கோப்புகளைத் தேடுவதற்காக ஸ்கேன் செய்ய வேண்டிய கோப்புறைகளைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>கோப்புறையைச் சேர்</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>நீக்கப்பட்ட கோப்பு</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>தலைப்பிடப்படாத {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>உருப்படி</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>இந்தப் பிளேலிஸ்ட் காலியாக உள்ளது</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>இந்த {0} '{1}' உங்கள் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} உங்கள் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>இந்தக் கோப்புகள் உங்கள் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>"{0}" க்கான முடிவுகள்</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டை நீக்கு</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>இந்த '{0}' பிளேலிஸ்ட் நீக்கப்படும்.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>பிளேலிஸ்ட் விவரங்களைத் திருத்து</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>மாற்றியமை</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>வீடியோ</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>'{0}' இந்தப் பிளேலிஸ்ட்டிலிருந்து அகற்றப்படும்.</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>{0} இலிருந்து அகற்று</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>கோப்புறையை அகற்று</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>ஊடகக் கோப்புகளை ஸ்கேன் செய்வதிலிருந்து "{0}" ஐ அகற்று.</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>உங்கள் இசை, உங்கள் விருப்பப்படி</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>எளிமையான மற்றும் அழகான இசை இயக்கி மூலம் உங்கள் இசைத் தொகுப்பை மகிழ்ச்சியுடன் கேளுங்கள்.</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>உங்கள் நூலகத்தை ஒழுங்கமைக்கவும்</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>உங்கள் பாடல்கள், ஆல்பங்கள் மற்றும் கலைஞர்களை எளிதாக உலாவி நிர்வகிக்கவும்.</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>உங்கள் அனுபவத்தைத் தனிப்பயனாக்குங்கள்</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>உங்கள் விருப்பங்களுக்கு ஏற்ப தோற்றத்தையும் அமைப்புகளையும் மாற்றியமைக்கவும்.</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Sinai Player-க்கு வரவேற்கிறோம்</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>தொடர்க</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>இயக்க வரிசை</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>உருப்படிகள் இல்லை</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>நீங்கள் தேர்ந்தெடுத்த கோப்புறைகளில் {0} எதுவும் காணப்படவில்லை. வேறு கோப்புறையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>கோப்புறைகளை இறக்குமதி செய்</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>உருப்படிகள் சேர்க்கப்படுகின்றன ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>உருப்படிகள் அகற்றப்படுகின்றன ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>புதிய உருப்படிகள் சரிபார்க்கப்படுகின்றன</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>{0} உருப்படிகள் சேர்க்கப்பட்டன</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>பிளேலிஸ்ட் காலியாக உள்ளது</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>இங்கே காண்பதற்கு இந்தப் பிளேலிஸ்ட்டில் பாடல்களைச் சேர்க்கவும்.</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>{0} உருப்படிகள் அகற்றப்பட்டன</value>
+  </data>
+</root>

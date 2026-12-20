@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+    <value>Oketša</value>
+</data>
+<data name="AddToPlaylist" xml:space="preserve">
+    <value>Oketša lenaneong la go bapala</value>
+</data>
+<data name="Album" xml:space="preserve">
+    <value>Alebamo</value>
+</data>
+<data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Rulaganya tshedimošo ya alebamo</value>
+</data>
+<data name="Albums" xml:space="preserve">
+    <value>Dialebamo</value>
+</data>
+<data name="Artist" xml:space="preserve">
+    <value>Rammino</value>
+</data>
+<data name="Artists" xml:space="preserve">
+    <value>Barammino</value>
+</data>
+<data name="Back" xml:space="preserve">
+    <value>Morago</value>
+</data>
+<data name="Cancel" xml:space="preserve">
+    <value>Khansela</value>
+</data>
+<data name="Close" xml:space="preserve">
+    <value>Tswalela</value>
+</data>
+<data name="CreatePlaylist" xml:space="preserve">
+    <value>Hlama lenaneo la go bapala</value>
+</data>
+<data name="DateAdded" xml:space="preserve">
+    <value>Letšatšikgwedi leo e okeditšwego ka lona</value>
+</data>
+<data name="Delete" xml:space="preserve">
+    <value>Phumola</value>
+</data>
+<data name="Done" xml:space="preserve">
+    <value>Feditše</value>
+</data>
+<data name="Edit" xml:space="preserve">
+    <value>Rulaganya</value>
+</data>
+<data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0} yeo o lekago go e bula ga e gona goba e phumutšwe sa ruri.</value>
+</data>
+<data name="Info" xml:space="preserve">
+    <value>Tshedimošo</value>
+</data>
+<data name="Last" xml:space="preserve">
+    <value>Ya mafelelo</value>
+</data>
+<data name="Music" xml:space="preserve">
+    <value>Mmino</value>
+</data>
+<data name="NewPlaylist" xml:space="preserve">
+    <value>Lenaneo le leswa la go bapala</value>
+</data>
+<data name="Next" xml:space="preserve">
+    <value>Ye e latelago</value>
+</data>
+<data name="Now" xml:space="preserve">
+    <value>Bjale</value>
+</data>
+<data name="NowPlaying" xml:space="preserve">
+    <value>Ye e bapalwago bjale</value>
+</data>
+<data name="Pause" xml:space="preserve">
+    <value>Khutšiša</value>
+</data>
+<data name="Play" xml:space="preserve">
+    <value>Bapala</value>
+</data>
+<data name="Playlists" xml:space="preserve">
+    <value>Mananeo a go bapala</value>
+</data>
+<data name="Previous" xml:space="preserve">
+    <value>Ye e fetilego</value>
+</data>
+<data name="ReleaseYear" xml:space="preserve">
+    <value>Ngwaga wa go lokollwa</value>
+</data>
+<data name="Remove" xml:space="preserve">
+    <value>Tloša</value>
+</data>
+<data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Tloša lenaneong la go bapala</value>
+</data>
+<data name="Repeat" xml:space="preserve">
+    <value>Bapala gape</value>
+</data>
+<data name="RepeatNone" xml:space="preserve">
+    <value>O se ke wa boeletša</value>
+</data>
+<data name="RepeatOff" xml:space="preserve">
+    <value>Go boeletša go timile</value>
+</data>
+<data name="RepeatOn" xml:space="preserve">
+    <value>Go boeletša go timile</value>
+</data>
+<data name="RepeatOne" xml:space="preserve">
+    <value>Boeletša koša e tee</value>
+</data>
+<data name="Save" xml:space="preserve">
+    <value>Boloka</value>
+</data>
+<data name="SaveQueue" xml:space="preserve">
+    <value>Boloka lenaneo la go bapala</value>
+</data>
+<data name="Search" xml:space="preserve">
+    <value>Nyaka</value>
+</data>
+<data name="SelectOrder" xml:space="preserve">
+    <value>Kgetha tatelano</value>
+</data>
+<data name="Settings" xml:space="preserve">
+    <value>Dipeakanyo</value>
+</data>
+<data name="ShowAlbum" xml:space="preserve">
+    <value>Bontšha alebamo</value>
+</data>
+<data name="ShowArtist" xml:space="preserve">
+    <value>Bontšha rammino</value>
+</data>
+<data name="Shuffle" xml:space="preserve">
+    <value>Bapala ka tatelano ya go se beakanywa</value>
+</data>
+<data name="ShuffleAll" xml:space="preserve">
+    <value>Bapala tšohle ka tatelano ya go se beakanywa</value>
+</data>
+<data name="Song" xml:space="preserve">
+    <value>Koša</value>
+</data>
+<data name="SongInfo" xml:space="preserve">
+    <value>Tshedimošo ya koša</value>
+</data>
+<data name="SongInfoEditor" xml:space="preserve">
+    <value>Rulaganya tshedimošo ya koša</value>
+</data>
+<data name="Songs" xml:space="preserve">
+    <value>Dikoša</value>
+</data>
+<data name="SortBy" xml:space="preserve">
+    <value>Rulaganya ka</value>
+</data>
+<data name="Speed" xml:space="preserve">
+    <value>Lebelo</value>
+</data>
+<data name="Stop" xml:space="preserve">
+    <value>Emiša</value>
+</data>
+<data name="Title" xml:space="preserve">
+    <value>Thaetlele</value>
+</data>
+<data name="VideoInfo" xml:space="preserve">
+    <value>Tshedimošo ya bidio</value>
+</data>
+<data name="Videos" xml:space="preserve">
+    <value>Dibidio</value>
+</data>
+<data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Selo ga se gona</value>
+</data>
+<data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Phumola {0}</value>
+</data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Thekga rena</value>
+</data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player e šoma ka botlalo ka meneelo ye re e amogelago go tšwa go balatedi ba rena. Ge o rata go diriša tirišo ye, hle re thekge ka moneelo wo monyenyane. O re thuša go lefelela ditshenyegelo tša di-server, go tšweletša dikarolo tše mpsha ka mehla le go go nea tirišo yeo e se nago dipapatšo.</value>
+</data>
+<data name="Donate" xml:space="preserve">
+    <value>Efa moneelo</value>
+</data>
+<data name="RateUs" xml:space="preserve">
+    <value>Re lekanyetše</value>
+</data>
+<data name="Later" xml:space="preserve">
+    <value>Moragonyana</value>
+</data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Tshedimošo ya mohlami</value>
+</data>
+<data name="Position" xml:space="preserve">
+    <value>Maemo</value>
+</data>
+<data name="Index" xml:space="preserve">
+    <value>Tšhupane</value>
+</data>
+<data name="SongArtist" xml:space="preserve">
+    <value>Rammino wa koša</value>
+</data>
+<data name="AlbumArtist" xml:space="preserve">
+    <value>Rammino wa alebamo</value>
+</data>
+<data name="Genre" xml:space="preserve">
+    <value>Mohuta wa mmino</value>
+</data>
+<data name="Composer" xml:space="preserve">
+    <value>Mohlami wa mmino</value>
+</data>
+<data name="Genres" xml:space="preserve">
+    <value>Mehuta ya mmino</value>
+</data>
+<data name="Composers" xml:space="preserve">
+    <value>Bahlami ba mmino</value>
+</data>
+<data name="Unknown" xml:space="preserve">
+    <value>Ga go tsebje</value>
+</data>
+<data name="DontShowThisAgain" xml:space="preserve">
+    <value>O se ke wa bontšha se gape</value>
+</data>
+<data name="SongNumber" xml:space="preserve">
+    <value>Nomoro ya koša</value>
+</data>
+<data name="Format" xml:space="preserve">
+    <value>Fomete</value>
+</data>
+<data name="FileSize" xml:space="preserve">
+    <value>Bogolo bja faele</value>
+</data>
+<data name="BitRate" xml:space="preserve">
+    <value>Bit rate</value>
+</data>
+<data name="FileLocation" xml:space="preserve">
+    <value>Lefelo la faele</value>
+</data>
+<data name="File" xml:space="preserve">
+    <value>Faele</value>
+</data>
+<data name="Folder" xml:space="preserve">
+    <value>Sephuthedi</value>
+</data>
+<data name="Folders" xml:space="preserve">
+    <value>Diphuthedi</value>
+</data>
+<data name="ShowInFolder" xml:space="preserve">
+    <value>Bontšha ka gare ga sephuthedi</value>
+</data>
+<data name="Duration" xml:space="preserve">
+    <value>Lebaka</value>
+</data>
+<data name="UnknownArtist" xml:space="preserve">
+    <value>Rammino yo a sa tsebjego</value>
+</data>
+<data name="UnknownAlbum" xml:space="preserve">
+    <value>Alebamo ye e sa tsebjego</value>
+</data>
+<data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+</data>
+<data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+</data>
+<data name="Version" xml:space="preserve">
+    <value>Kgatišo</value>
+</data>
+<data name="DeveloperProfile" xml:space="preserve">
+    <value>Tshedimošo ya mohlami</value>
+</data>
+<data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Dilaesense tša open source</value>
+</data>
+<data name="PrivacyPolicy" xml:space="preserve">
+    <value>Pholisi ya sephiri</value>
+</data>
+<data name="SendFeedback" xml:space="preserve">
+    <value>Romela maikutlo</value>
+</data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Ditokelo ka moka di šireleditšwe.</value>
+</data>
+<data name="About" xml:space="preserve">
+    <value>Mabapi le</value>
+</data>
+<data name="General" xml:space="preserve">
+    <value>Kakaretšo</value>
+</data>
+<data name="Metadata" xml:space="preserve">
+    <value>Tshedimošo ya tlaleletšo</value>
+</data>
+<data name="Light" xml:space="preserve">
+    <value>Seetša</value>
+</data>
+<data name="Dark" xml:space="preserve">
+    <value>Leswiswi</value>
+</data>
+<data name="System" xml:space="preserve">
+    <value>Sisteme</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Pontšho ya diswantšho tša barammino</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Hwetša tshedimošo ya tlaleletšo</value>
+</data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Mokgwa wa sehlogo</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Diphuthedi tša media</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Kgetha diphuthedi tšeo di swanetšego go sekasekwa bakeng sa mmino le dibidio.</value>
+</data>
+<data name="AddFolder" xml:space="preserve">
+    <value>Oketša sephuthedi</value>
+</data>
+<data name="DeletedFile" xml:space="preserve">
+    <value>Faele ye e phumutšwego</value>
+</data>
+<data name="UnTitled" xml:space="preserve">
+    <value>Ga e na thaetlele {0}</value>
+</data>
+<data name="Item" xml:space="preserve">
+    <value>Selo</value>
+</data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Lenaneo le ga le na dikoša</value>
+</data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>{0} ye ya '{1}' e tla phumulwa sa ruri go tšwa sedirišweng sa gago</value>
+</data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} di tla phumulwa sa ruri go tšwa sedirišweng sa gago</value>
+</data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Difaele tše di tla phumulwa sa ruri go tšwa sedirišweng sa gago</value>
+</data>
+<data name="SearchResultsHeader" xml:space="preserve">
+    <value>Dipoelo tša go nyaka "{0}"</value>
+</data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Phumola lenaneo la go bapala</value>
+</data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Lenaneo le la go bapala '{0}' le tla phumulwa</value>
+</data>
+<data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Rulaganya tshedimošo ya lenaneo la go bapala</value>
+</data>
+<data name="Modify" xml:space="preserve">
+    <value>Fetola</value>
+</data>
+<data name="Video" xml:space="preserve">
+    <value>Bidio</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Tloša '{0}' lenaneong le la go bapala</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Tloša go tšwa go {0}</value>
+</data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Tloša sephuthedi</value>
+</data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Tloša "{0}" go tšwa go tshekatsheko ya difaele tša media</value>
+</data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Laola mmino wa gago</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Rulaganya le go bapala pokello ya gago ya mmino gabonolo.</value>
+</data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Moralo wo mobotse le wo bonolo</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Ipshine ka phihlelo ya go bapala mmino ye bonolo le ye kwešišegago.</value>
+</data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>E thekga go bapala dibidio</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Ipshine ka dibidio tša gago ka gare ga tirišo e tee.</value>
+</data>
+<data name="IntroPageHeading" xml:space="preserve">
+    <value>O amogetšwe go Sinai Player</value>
+</data>
+<data name="Continue" xml:space="preserve">
+    <value>Tšwela pele</value>
+</data>
+<data name="QueueList" xml:space="preserve">
+    <value>Lenaneo la go bapala</value>
+</data>
+<data name="EmptyViewTitle" xml:space="preserve">
+    <value>Ga go na dilo tše di hweditšwego</value>
+</data>
+<data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Go bonagala go se na {0} tše di hweditšwego ka diphutheding tšeo o di kgethilego. Kgetha sephuthedi se sengwe.</value>
+</data>
+<data name="ImportFolders" xml:space="preserve">
+    <value>Tsena ka diphuthedi</value>
+</data>
+<data name="AddingItems" xml:space="preserve">
+    <value>Go oketšwa dilo ({0}/{1})</value>
+</data>
+<data name="RemovingItems" xml:space="preserve">
+    <value>Go tlošwa dilo ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems" xml:space="preserve">
+    <value>Go nyakwa dilo tše diswa</value>
+</data>
+<data name="AddedItems" xml:space="preserve">
+    <value>Re okeditše dilo tše {0}</value>
+</data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Lenaneo la go bapala ga le na selo</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Oketša dikoša lenaneong la gago la go bapala gore di tšwelele mo.</value>
+</data>
+<data name="RemovedItems" xml:space="preserve">
+    <value>Re tlošitše dilo tše {0}</value>
+</data>
+</root>

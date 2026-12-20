@@ -3,14 +3,14 @@ using Windows.UI.Xaml.Media.Imaging;
 using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Helpers;
 using SinaiPlayer.Lib.Models;
-using SinaiPlayer.Lib.Repos;
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Repos; 
 using SinaiPlayer.Lib.Services;
 using System;
 using System.Diagnostics;
 using System.Linq;
 using System.Threading.Tasks;
 using Windows.UI;
+using SinaiPlayer.Lib.Services.Requests;
 
 namespace SinaiPlayer.Lib.UI.ViewModels
 {
@@ -158,6 +158,10 @@ namespace SinaiPlayer.Lib.UI.ViewModels
         public string Duration => FormatHelper.FormatTimeToDisplayMillis(Item.Duration);
 
         public bool IsVideo => Item != null && Item.Type == MediaType.Video;
+
+
+        public Visibility NowPlayingPagerArtworkVisibility => IsVideo ? Visibility.Collapsed : Visibility.Visible;
+         
 
         // Visibilities of Grid Columns
 

@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+<data name="Add" xml:space="preserve">
+    <value>Pridėti</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Pridėti prie grojaraščio</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albumas</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Albumo informacijos redaktorius</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albumai</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Atlikėjas</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Atlikėjai</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Atgal</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Atšaukti</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Uždaryti</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Sukurti grojaraštį</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Pridėjimo data</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Ištrinti</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Atlikta</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Redaguoti</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Elemento „{0}“, kurį bandote atidaryti, nėra arba jis buvo visam laikui ištrintas.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informacija</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Paskutinis</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Muzika</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Naujas grojaraštis</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Kitas</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Dabar</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Dabar atkuriama</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pristabdyti</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Leisti</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Grojaraščiai</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Ankstesnis</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Išleidimo metai</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Pašalinti</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Pašalinti iš grojaraščio</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Kartoti</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Nekartoti</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Kartojimas išjungtas</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Kartojimas įjungtas</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Kartoti vieną</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Įrašyti</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Įrašyti eilę</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Ieškoti</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Pasirinkti tvarką</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Parametrai</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Rodyti albumą</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Rodyti atlikėją</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Maišyti</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Maišyti viską</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Daina</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Dainos informacija</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Dainos informacijos redaktorius</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Dainos</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Rūšiuoti pagal</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Greitis</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stabdyti</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Pavadinimas</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Vaizdo įrašo informacija</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Vaizdo įrašai</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Nepavyko rasti</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Ištrinti {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Ar jums patinka „Sinai Player“?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>„Sinai Player“ veiklą visiškai palaiko mūsų gerbėjų aukos. Jei jums patinka naudoti šią programėlę, paremkite mus nedidele auka. Tai padeda padengti serverių išlaidas, nuolat kurti naujas funkcijas ir užtikrinti, kad programėlėje nebūtų reklamų.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Aukoti</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Įvertinkite mus</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Vėliau</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Kūrėjo profilis</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Pozicija</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Indeksas</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Dainos atlikėjas</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Albumo atlikėjas</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Žanras</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Kompozitorius</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Žanrai</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Kompozitoriai</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Nežinoma</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Daugiau neberodyti</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Dainos numeris</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formatas</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Failo dydis</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Bitų sparta</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Failo vieta</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Failas</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Aplankas</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Aplankai</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Rodyti aplanke</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Trukmė</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Nežinomas atlikėjas</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Nežinomas albumas</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versija</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Kūrėjo profilis</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Atvirojo kodo licencijos</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privatumo politika</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Siųsti atsiliepimą</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Visos teisės saugomos.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Apie</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Bendrieji</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metaduomenys</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Šviesus</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Tamsus</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Rodyti atlikėjo skaidres atkuriant dainą</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Atsisiųsti albumų viršelius ir kitą informaciją iš interneto</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Temos režimas</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Medijos aplankai</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Pasirinkite aplankus, kuriuose ieškoti muzikos ir vaizdo failų</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Pridėti aplanką</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Ištrintas failas</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Be pavadinimo {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Elementas</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Nėra dainų ar vaizdo įrašų</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Šis {0} „{1}“ bus visam laikui ištrintas iš jūsų įrenginio</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} bus visam laikui ištrinti iš jūsų įrenginio</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Šie failai bus visam laikui ištrinti iš jūsų įrenginio</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Užklausos „{0}“ rezultatai</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Ištrinti grojaraštį</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Šis grojaraštis „{0}“ bus ištrintas</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Grojaraščio informacijos redaktorius</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Keisti</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Vaizdo įrašas</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Pašalinti „{0}“ iš šio grojaraščio</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Pašalinti iš {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Pašalinti aplanką</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Pašalinti „{0}“ iš aplankų, kuriuose ieškoma medijos failų</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Neprisijungus pasiekiama kolekcija</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Pasirinkite aplankus, kuriuose saugoma jūsų medija, ir susikurkite asmeninę biblioteką</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Įspūdinga patirtis</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Pateikia metaduomenis skaitmeniniu būdu įsigytai, iš kompaktinių diskų nukopijuotai ar atsisiųstai medijai</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Be nuostolių kokybė</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Palaiko daugybę garso ir vaizdo formatų bei užtikrina sklandų jų atkūrimą</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Sveiki atvykę į „Sinai Player“</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Tęsti</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Atkūrimo eilė</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Nieko nerasta</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Panašu, kad pasirinktuose aplankuose nerasta jokių {0}. Pasirinkite kitą aplanką</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Importuoti aplankus</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Pridedami elementai ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Šalinami elementai ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Ieškoma naujų elementų</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Pridėta elementų: {0}</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Grojaraščių nėra</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Čia bus rodomi jūsų sukurti grojaraščiai</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Pašalinta elementų: {0}</value>
+  </data>
+</root>

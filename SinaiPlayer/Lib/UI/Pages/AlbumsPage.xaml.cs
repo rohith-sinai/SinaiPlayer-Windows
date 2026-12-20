@@ -1,14 +1,9 @@
-using Windows.UI.Xaml;
-using Windows.UI.Xaml.Controls;
-using Windows.UI.Xaml.Controls.Primitives;
-using Windows.UI.Xaml.Data;
-using Windows.UI.Xaml.Input;
-using Windows.UI.Xaml.Media;
-using Windows.UI.Xaml.Navigation;
+using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Helpers;
 using SinaiPlayer.Lib.Repos;
 using SinaiPlayer.Lib.UI.ViewModels;
 using SinaiPlayer.Lib.Utils;
+using SinaiPlayer.Lib.Utils.Groups;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -16,7 +11,13 @@ using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
-using SinaiPlayer.Lib.Enums;
+using Windows.UI.Xaml;
+using Windows.UI.Xaml.Controls;
+using Windows.UI.Xaml.Controls.Primitives;
+using Windows.UI.Xaml.Data;
+using Windows.UI.Xaml.Input;
+using Windows.UI.Xaml.Media;
+using Windows.UI.Xaml.Navigation;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -90,7 +91,7 @@ namespace SinaiPlayer.Lib.UI.Pages
 
         }
 
-        private static List<GroupInfoCollection<AlbumViewModel>> BuildGroups(List<AlbumViewModel> albums, SortOption option)
+        private static List<AlbumGroup> BuildGroups(List<AlbumViewModel> albums, SortOption option)
         {
             Func<AlbumViewModel, string> keySelector;
             Comparison<string> keyComparer;
@@ -116,13 +117,10 @@ namespace SinaiPlayer.Lib.UI.Pages
 
             var groups = albums
                 .GroupBy(keySelector)
-                .Select(g => new GroupInfoCollection<AlbumViewModel>(
-                    g.Key,
-                    g.OrderBy(vm => vm.Item.Name, StringComparer.OrdinalIgnoreCase)))
+                .Select(g => new AlbumGroup(g.Key, g.OrderBy(vm => vm.Title, StringComparer.OrdinalIgnoreCase)))
                 .ToList();
 
             groups.Sort((a, b) => keyComparer((string)a.Key, (string)b.Key));
-
             return groups;
         }
 

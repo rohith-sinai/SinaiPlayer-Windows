@@ -3,65 +3,37 @@ using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Repos;
 using SinaiPlayer.Lib.Services;
 using SinaiPlayer.Lib.UI.Pages;
+using SinaiPlayer.Lib.UI.Pages.Player;
 using SinaiPlayer.Lib.Utils;
 using System;
-using System.Collections.Generic; 
+using System.Collections.Generic;
 using System.Threading.Tasks;
 using Windows.ApplicationModel;
 using Windows.ApplicationModel.Activation;
-using Windows.Foundation; 
 using Windows.Storage;
-using Windows.UI.ViewManagement;
 using Windows.UI.Xaml;
-using Windows.UI.Xaml.Controls; 
+using Windows.UI.Xaml.Controls;
 using Windows.UI.Xaml.Navigation;
 
 namespace SinaiPlayer
 {
     /// <summary>
-    /// Provides application-specific behavior to supplement the default Application class.
+    /// Provides application-specific behavior to supplement the default <see cref="Application"/> class.
     /// </summary>
-    sealed partial class App : Application
+    public sealed partial class App : Application
     {
         /// <summary>
-        /// Initializes the singleton application object.  This is the first line of authored code
+        /// Initializes the singleton application object. This is the first line of authored code
         /// executed, and as such is the logical equivalent of main() or WinMain().
         /// </summary>
         public App()
         {
-            this.InitializeComponent();
-            this.Suspending += OnSuspending;
+            InitializeComponent();
+
+            Suspending += OnSuspending;
         }
 
-        // Inside App.xaml.cs 
-        protected override void OnWindowCreated(WindowCreatedEventArgs args)
-        {
-            args.Window.CoreWindow.SizeChanged += CoreWindow_SizeChanged;
-            base.OnWindowCreated(args);
-        }
-
-        private void CoreWindow_SizeChanged(Windows.UI.Core.CoreWindow sender, Windows.UI.Core.WindowSizeChangedEventArgs args)
-        {
-            double minWidth = 800;
-            double minHeight = 600;
-
-            if (args.Size.Width < minWidth || args.Size.Height < minHeight)
-            {
-                var targetSize = new Size(
-                    Math.Max(args.Size.Width, minWidth),
-                    Math.Max(args.Size.Height, minHeight)
-                );
-                // Force the window to stay above your custom limits
-                ApplicationView.GetForCurrentView().TryResizeView(targetSize);
-            }
-        }
-
-
-        /// <summary>
-        /// Invoked when the application is launched normally by the end user.  Other entry points
-        /// will be used such as when the application is launched to open a specific file.
-        /// </summary>
-        /// <param name="e">Details about the launch request and process.</param>
+        /// <inheritdoc/>
         protected async override void OnLaunched(LaunchActivatedEventArgs e)
         {
             try
@@ -92,8 +64,10 @@ namespace SinaiPlayer
             }
         }
 
+
         private async Task<Frame> InitializeApplicationAsync()
         {
+
             // Initialize MediaPlayerService before anything tries to use it.
             MediaPlayerService.Initialize(Window.Current.Dispatcher);
 
@@ -145,9 +119,8 @@ namespace SinaiPlayer
             SuspendingDeferral deferral = e.SuspendingOperation.GetDeferral();
 
             try
-            {
-                // TODO:
-                // Save application state and stop background activity.
+            { 
+
             }
             finally
             {
@@ -190,29 +163,32 @@ namespace SinaiPlayer
                             System.Diagnostics.Debug.WriteLine(
                                 $"Failed to load file '{file.Name}': {ex}");
                         }
-                    }                    
+                    }
                 }
 
                 if (queue.Count == 0)
                     return;
 
+                _ = MediaPlayerService.Instance.SetQueueAsync(queue);
+
                 // If the application doesn't currently have a page,
                 // create the normal MainPage first.
                 if (rootFrame.Content == null)
                 {
-                    rootFrame.Navigate(typeof(MainPage));
+                    rootFrame.Navigate(typeof(NowPlayingPage), "hide-back-button");
                 }
+
+
+                // Navigate to the Now Playing page.
+                //NavigationUtils.Navigate_NowPlayingPage();
 
                 // Give navigation a chance to complete before trying
                 // to navigate to the player.
-                await Task.Yield();
+                //await Task.Yield();
 
                 // Replace the current queue with the files supplied by
                 // Windows File Explorer.
-                await MediaPlayerService.Instance.SetQueueAsync(queue);
 
-                // Navigate to the Now Playing page.
-                NavigationUtils.Navigate_NowPlayingPage();
             }
             catch (Exception ex)
             {

@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+  <value>ಸೇರಿಸಿ</value>
+</data>
+<data name="AddToPlaylist" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿಗೆ ಸೇರಿಸಿ</value>
+</data>
+<data name="Album" xml:space="preserve">
+  <value>ಆಲ್ಬಮ್</value>
+</data>
+<data name="AlbumInfoEditor" xml:space="preserve">
+  <value>ಆಲ್ಬಮ್ ಮಾಹಿತಿ ಸಂಪಾದಕ</value>
+</data>
+<data name="Albums" xml:space="preserve">
+  <value>ಆಲ್ಬಮ್‌ಗಳು</value>
+</data>
+<data name="Artist" xml:space="preserve">
+  <value>ಕಲಾವಿದ</value>
+</data>
+<data name="Artists" xml:space="preserve">
+  <value>ಕಲಾವಿದರು</value>
+</data>
+<data name="Back" xml:space="preserve">
+  <value>ಹಿಂದೆ</value>
+</data>
+<data name="Cancel" xml:space="preserve">
+  <value>ರದ್ದುಮಾಡಿ</value>
+</data>
+<data name="Close" xml:space="preserve">
+  <value>ಮುಚ್ಚಿ</value>
+</data>
+<data name="CreatePlaylist" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿ ರಚಿಸಿ</value>
+</data>
+<data name="DateAdded" xml:space="preserve">
+  <value>ಸೇರಿಸಿದ ದಿನಾಂಕ</value>
+</data>
+<data name="Delete" xml:space="preserve">
+  <value>ಅಳಿಸಿ</value>
+</data>
+<data name="Done" xml:space="preserve">
+  <value>ಮುಗಿದಿದೆ</value>
+</data>
+<data name="Edit" xml:space="preserve">
+  <value>ಸಂಪಾದಿಸಿ</value>
+</data>
+<data name="ItemMissingDialogMessage" xml:space="preserve">
+  <value>ನೀವು ತೆರೆಯಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ {0} ಕಾಣೆಯಾಗಿದೆ ಅಥವಾ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗಿದೆ.</value>
+</data>
+<data name="Info" xml:space="preserve">
+  <value>ಮಾಹಿತಿ</value>
+</data>
+<data name="Last" xml:space="preserve">
+  <value>ಕೊನೆಯದು</value>
+</data>
+<data name="Music" xml:space="preserve">
+  <value>ಸಂಗೀತ</value>
+</data>
+<data name="NewPlaylist" xml:space="preserve">
+  <value>ಹೊಸ ಪ್ಲೇಪಟ್ಟಿ</value>
+</data>
+<data name="Next" xml:space="preserve">
+  <value>ಮುಂದೆ</value>
+</data>
+<data name="Now" xml:space="preserve">
+  <value>ಈಗ</value>
+</data>
+<data name="NowPlaying" xml:space="preserve">
+  <value>ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ</value>
+</data>
+<data name="Pause" xml:space="preserve">
+  <value>ವಿರಾಮ</value>
+</data>
+<data name="Play" xml:space="preserve">
+  <value>ಪ್ಲೇ ಮಾಡಿ</value>
+</data>
+<data name="Playlists" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿಗಳು</value>
+</data>
+<data name="Previous" xml:space="preserve">
+  <value>ಹಿಂದಿನದು</value>
+</data>
+<data name="ReleaseYear" xml:space="preserve">
+  <value>ಬಿಡುಗಡೆಯ ವರ್ಷ</value>
+</data>
+<data name="Remove" xml:space="preserve">
+  <value>ತೆಗೆದುಹಾಕಿ</value>
+</data>
+<data name="RemoveFromPlaylist" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ</value>
+</data>
+<data name="Repeat" xml:space="preserve">
+  <value>ಪುನರಾವರ್ತನೆ</value>
+</data>
+<data name="RepeatNone" xml:space="preserve">
+  <value>ಪುನರಾವರ್ತನೆ ಇಲ್ಲ</value>
+</data>
+<data name="RepeatOff" xml:space="preserve">
+  <value>ಪುನರಾವರ್ತನೆ ಆಫ್</value>
+</data>
+<data name="RepeatOn" xml:space="preserve">
+  <value>ಪುನರಾವರ್ತನೆ ಆನ್</value>
+</data>
+<data name="RepeatOne" xml:space="preserve">
+  <value>ಒಂದನ್ನು ಪುನರಾವರ್ತಿಸಿ</value>
+</data>
+<data name="Save" xml:space="preserve">
+  <value>ಉಳಿಸಿ</value>
+</data>
+<data name="SaveQueue" xml:space="preserve">
+  <value>ಸರದಿಯನ್ನು ಉಳಿಸಿ</value>
+</data>
+<data name="Search" xml:space="preserve">
+  <value>ಹುಡುಕಿ</value>
+</data>
+<data name="SelectOrder" xml:space="preserve">
+  <value>ಕ್ರಮವನ್ನು ಆಯ್ಕೆಮಾಡಿ</value>
+</data>
+<data name="Settings" xml:space="preserve">
+  <value>ಸೆಟ್ಟಿಂಗ್‌ಗಳು</value>
+</data>
+<data name="ShowAlbum" xml:space="preserve">
+  <value>ಆಲ್ಬಮ್ ತೋರಿಸಿ</value>
+</data>
+<data name="ShowArtist" xml:space="preserve">
+  <value>ಕಲಾವಿದರನ್ನು ತೋರಿಸಿ</value>
+</data>
+<data name="Shuffle" xml:space="preserve">
+  <value>ಯಾದೃಚ್ಛಿಕವಾಗಿ ಪ್ಲೇ ಮಾಡಿ</value>
+</data>
+<data name="ShuffleAll" xml:space="preserve">
+  <value>ಎಲ್ಲವನ್ನೂ ಯಾದೃಚ್ಛಿಕವಾಗಿ ಪ್ಲೇ ಮಾಡಿ</value>
+</data>
+<data name="Song" xml:space="preserve">
+  <value>ಹಾಡು</value>
+</data>
+<data name="SongInfo" xml:space="preserve">
+  <value>ಹಾಡಿನ ಮಾಹಿತಿ</value>
+</data>
+<data name="SongInfoEditor" xml:space="preserve">
+  <value>ಹಾಡಿನ ಮಾಹಿತಿ ಸಂಪಾದಕ</value>
+</data>
+<data name="Songs" xml:space="preserve">
+  <value>ಹಾಡುಗಳು</value>
+</data>
+<data name="SortBy" xml:space="preserve">
+  <value>ಇದರ ಪ್ರಕಾರ ವಿಂಗಡಿಸಿ</value>
+</data>
+<data name="Speed" xml:space="preserve">
+  <value>ವೇಗ</value>
+</data>
+<data name="Stop" xml:space="preserve">
+  <value>ನಿಲ್ಲಿಸಿ</value>
+</data>
+<data name="Title" xml:space="preserve">
+  <value>ಶೀರ್ಷಿಕೆ</value>
+</data>
+<data name="VideoInfo" xml:space="preserve">
+  <value>ವೀಡಿಯೊ ಮಾಹಿತಿ</value>
+</data>
+<data name="Videos" xml:space="preserve">
+  <value>ವೀಡಿಯೊಗಳು</value>
+</data>
+<data name="ItemMissingDialogTitle" xml:space="preserve">
+  <value>ಐಟಂ ಕಂಡುಬಂದಿಲ್ಲ</value>
+</data>
+<data name="DeleteDialogTitle" xml:space="preserve">
+  <value>{0} ಅಳಿಸಿ</value>
+</data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve">
+  <value>ನಿಮ್ಮ ಬೆಂಬಲ ನಮಗೆ ಅಗತ್ಯವಿದೆ</value>
+</data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve">
+  <value>Sinai Player ಸಂಪೂರ್ಣವಾಗಿ ನಮ್ಮ ಅಭಿಮಾನಿಗಳಿಂದ ದೊರೆಯುವ ದೇಣಿಗೆಗಳ ಆಧಾರದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಈ ಆ್ಯಪ್ ಬಳಸುವುದು ನಿಮಗೆ ಇಷ್ಟವಾಗಿದ್ದರೆ, ದಯವಿಟ್ಟು ಸಣ್ಣ ಮೊತ್ತದ ದೇಣಿಗೆ ನೀಡಿ ನಮ್ಮನ್ನು ಬೆಂಬಲಿಸಿ. ಇದು ನಮ್ಮ ಸರ್ವರ್ ವೆಚ್ಚಗಳನ್ನು ನಿರ್ವಹಿಸಲು, ನಿರಂತರವಾಗಿ ಹೊಸ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ನಿರ್ಮಿಸಲು ಮತ್ತು ನಿಮಗೆ ಜಾಹೀರಾತುಗಳಿಲ್ಲದ ಆ್ಯಪ್ ಅನುಭವವನ್ನು ಒದಗಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</value>
+</data>
+<data name="Donate" xml:space="preserve">
+  <value>ದೇಣಿಗೆ ನೀಡಿ</value>
+</data>
+<data name="RateUs" xml:space="preserve">
+  <value>ನಮಗೆ ರೇಟಿಂಗ್ ನೀಡಿ</value>
+</data>
+<data name="Later" xml:space="preserve">
+  <value>ನಂತರ</value>
+</data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve">
+  <value>ಡೆವಲಪರ್ ಪ್ರೊಫೈಲ್</value>
+</data>
+<data name="Position" xml:space="preserve">
+  <value>ಸ್ಥಾನ</value>
+</data>
+<data name="Index" xml:space="preserve">
+  <value>ಸೂಚ್ಯಂಕ</value>
+</data>
+<data name="SongArtist" xml:space="preserve">
+  <value>ಹಾಡಿನ ಕಲಾವಿದ</value>
+</data>
+<data name="AlbumArtist" xml:space="preserve">
+  <value>ಆಲ್ಬಮ್ ಕಲಾವಿದ</value>
+</data>
+<data name="Genre" xml:space="preserve">
+  <value>ಪ್ರಕಾರ</value>
+</data>
+<data name="Composer" xml:space="preserve">
+  <value>ಸಂಗೀತ ಸಂಯೋಜಕ</value>
+</data>
+<data name="Genres" xml:space="preserve">
+  <value>ಪ್ರಕಾರಗಳು</value>
+</data>
+<data name="Composers" xml:space="preserve">
+  <value>ಸಂಗೀತ ಸಂಯೋಜಕರು</value>
+</data>
+<data name="Unknown" xml:space="preserve">
+  <value>ಅಜ್ಞಾತ</value>
+</data>
+<data name="DontShowThisAgain" xml:space="preserve">
+  <value>ಇದನ್ನು ಮತ್ತೆ ತೋರಿಸಬೇಡಿ</value>
+</data>
+<data name="SongNumber" xml:space="preserve">
+  <value>ಹಾಡಿನ ಸಂಖ್ಯೆ</value>
+</data>
+<data name="Format" xml:space="preserve">
+  <value>ಸ್ವರೂಪ</value>
+</data>
+<data name="FileSize" xml:space="preserve">
+  <value>ಫೈಲ್ ಗಾತ್ರ</value>
+</data>
+<data name="BitRate" xml:space="preserve">
+  <value>ಬಿಟ್ ದರ</value>
+</data>
+<data name="FileLocation" xml:space="preserve">
+  <value>ಫೈಲ್ ಸ್ಥಳ</value>
+</data>
+<data name="File" xml:space="preserve">
+  <value>ಫೈಲ್</value>
+</data>
+<data name="Folder" xml:space="preserve">
+  <value>ಫೋಲ್ಡರ್</value>
+</data>
+<data name="Folders" xml:space="preserve">
+  <value>ಫೋಲ್ಡರ್‌ಗಳು</value>
+</data>
+<data name="ShowInFolder" xml:space="preserve">
+  <value>ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ತೋರಿಸಿ</value>
+</data>
+<data name="Duration" xml:space="preserve">
+  <value>ಅವಧಿ</value>
+</data>
+<data name="UnknownArtist" xml:space="preserve">
+  <value>ಅಜ್ಞಾತ ಕಲಾವಿದ</value>
+</data>
+<data name="UnknownAlbum" xml:space="preserve">
+  <value>ಅಜ್ಞಾತ ಆಲ್ಬಮ್</value>
+</data>
+<data name="AppName" xml:space="preserve">
+  <value>Sinai Player</value>
+</data>
+<data name="DeveloperName" xml:space="preserve">
+  <value>Rohith Sinai</value>
+</data>
+<data name="Version" xml:space="preserve">
+  <value>ಆವೃತ್ತಿ</value>
+</data>
+<data name="DeveloperProfile" xml:space="preserve">
+  <value>ಡೆವಲಪರ್ ಪ್ರೊಫೈಲ್</value>
+</data>
+<data name="OpenSourceLicenses" xml:space="preserve">
+  <value>ಮುಕ್ತ ಮೂಲ ಪರವಾನಗಿಗಳು</value>
+</data>
+<data name="PrivacyPolicy" xml:space="preserve">
+  <value>ಗೌಪ್ಯತಾ ನೀತಿ</value>
+</data>
+<data name="SendFeedback" xml:space="preserve">
+  <value>ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಿ</value>
+</data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve">
+  <value>© 2026. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</value>
+</data>
+<data name="About" xml:space="preserve">
+  <value>ಬಗ್ಗೆ</value>
+</data>
+<data name="General" xml:space="preserve">
+  <value>ಸಾಮಾನ್ಯ</value>
+</data>
+<data name="Metadata" xml:space="preserve">
+  <value>ಮೆಟಾಡೇಟಾ</value>
+</data>
+<data name="Light" xml:space="preserve">
+  <value>ಬೆಳಕು</value>
+</data>
+<data name="Dark" xml:space="preserve">
+  <value>ಗಾಢ</value>
+</data>
+<data name="System" xml:space="preserve">
+  <value>ಸಿಸ್ಟಮ್</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+  <value>ಕಲಾವಿದರ ಸ್ಲೈಡ್‌ಶೋ</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+  <value>ಮೆಟಾಡೇಟಾ ಪಡೆಯಿರಿ</value>
+</data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve">
+  <value>ಥೀಮ್ ಮೋಡ್</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+  <value>ಮಾಧ್ಯಮ ಫೋಲ್ಡರ್‌ಗಳು</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+  <value>ಮಾಧ್ಯಮ ಫೈಲ್‌ಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಲು ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</value>
+</data>
+<data name="AddFolder" xml:space="preserve">
+  <value>ಫೋಲ್ಡರ್ ಸೇರಿಸಿ</value>
+</data>
+<data name="DeletedFile" xml:space="preserve">
+  <value>ಅಳಿಸಲಾದ ಫೈಲ್</value>
+</data>
+<data name="UnTitled" xml:space="preserve">
+  <value>ಶೀರ್ಷಿಕೆಯಿಲ್ಲದ {0}</value>
+</data>
+<data name="Item" xml:space="preserve">
+  <value>ಐಟಂ</value>
+</data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve">
+  <value>ಈ ಪ್ಲೇಪಟ್ಟಿಯಲ್ಲಿ ಯಾವುದೇ ಹಾಡುಗಳಿಲ್ಲ</value>
+</data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve">
+  <value>ಈ {0} '{1}' ಅನ್ನು ನಿಮ್ಮ ಸಾಧನದಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ</value>
+</data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve">
+  <value>{0} ಅನ್ನು ನಿಮ್ಮ ಸಾಧನದಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ</value>
+</data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve">
+  <value>ಈ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಸಾಧನದಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ</value>
+</data>
+<data name="SearchResultsHeader" xml:space="preserve">
+  <value>"{0}" ಗಾಗಿ ಫಲಿತಾಂಶಗಳು</value>
+</data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿ ಅಳಿಸಿ</value>
+</data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve">
+  <value>ಈ ಪ್ಲೇಪಟ್ಟಿ '{0}' ಅನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ</value>
+</data>
+<data name="PlaylistInfoEditor" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿ ಮಾಹಿತಿ ಸಂಪಾದಕ</value>
+</data>
+<data name="Modify" xml:space="preserve">
+  <value>ಮಾರ್ಪಡಿಸಿ</value>
+</data>
+<data name="Video" xml:space="preserve">
+  <value>ವೀಡಿಯೊ</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+  <value>'{0}' ಅನ್ನು ಈ ಪ್ಲೇಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+  <value>{0} ಇಂದ ತೆಗೆದುಹಾಕಿ</value>
+</data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve">
+  <value>ಫೋಲ್ಡರ್ ತೆಗೆದುಹಾಕಿ</value>
+</data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve">
+  <value>ಮಾಧ್ಯಮ ಫೈಲ್‌ಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡುವುದರಿಂದ "{0}" ಅನ್ನು ತೆಗೆದುಹಾಕಿ</value>
+</data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve">
+  <value>ನಿಮ್ಮ ಸಂಗೀತವನ್ನು ಆನಂದಿಸಿ</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+  <value>ನಿಮ್ಮ ಎಲ್ಲಾ ಸಂಗೀತವನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಆಲಿಸಿ</value>
+</data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+  <value>ನಿಮ್ಮ ಮಾಧ್ಯಮವನ್ನು ನಿರ್ವಹಿಸಿ</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+  <value>ನಿಮ್ಮ ಹಾಡುಗಳು ಮತ್ತು ಪ್ಲೇಪಟ್ಟಿಗಳನ್ನು ಸುಲಭವಾಗಿ ನಿರ್ವಹಿಸಿ</value>
+</data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+  <value>ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಅನುಭವ</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+  <value>ನಿಮ್ಮ ಇಷ್ಟಕ್ಕೆ ತಕ್ಕಂತೆ ಆ್ಯಪ್ ಅನ್ನು ಹೊಂದಿಸಿ</value>
+</data>
+<data name="IntroPageHeading" xml:space="preserve">
+  <value>Sinai Player ಗೆ ಸುಸ್ವಾಗತ</value>
+</data>
+<data name="Continue" xml:space="preserve">
+  <value>ಮುಂದುವರಿಸಿ</value>
+</data>
+<data name="QueueList" xml:space="preserve">
+  <value>ಪ್ಲೇ ಸರದಿ</value>
+</data>
+<data name="EmptyViewTitle" xml:space="preserve">
+  <value>ಯಾವುದೇ ಐಟಂಗಳು ಕಂಡುಬಂದಿಲ್ಲ</value>
+</data>
+<data name="EmptyViewSubTitle" xml:space="preserve">
+  <value>ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಫೋಲ್ಡರ್‌ಗಳಲ್ಲಿ ಯಾವುದೇ {0} ಕಂಡುಬಂದಿಲ್ಲ. ಬೇರೆ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ.</value>
+</data>
+<data name="ImportFolders" xml:space="preserve">
+  <value>ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಆಮದುಮಾಡಿ</value>
+</data>
+<data name="AddingItems" xml:space="preserve">
+  <value>ಐಟಂಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತಿದೆ ({0}/{1})</value>
+</data>
+<data name="RemovingItems" xml:space="preserve">
+  <value>ಐಟಂಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತಿದೆ ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems" xml:space="preserve">
+  <value>ಹೊಸ ಐಟಂಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ</value>
+</data>
+<data name="AddedItems" xml:space="preserve">
+  <value>{0} ಐಟಂಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ</value>
+</data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve">
+  <value>ಪ್ಲೇಪಟ್ಟಿ ಖಾಲಿಯಾಗಿದೆ</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+  <value>ಪ್ರಾರಂಭಿಸಲು ಈ ಪ್ಲೇಪಟ್ಟಿಗೆ ಹಾಡುಗಳನ್ನು ಸೇರಿಸಿ</value>
+</data>
+<data name="RemovedItems" xml:space="preserve">
+  <value>{0} ಐಟಂಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ</value>
+</data>
+</root>

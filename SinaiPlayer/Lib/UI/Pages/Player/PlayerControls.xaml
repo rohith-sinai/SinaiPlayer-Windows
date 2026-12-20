@@ -24,9 +24,9 @@
             <SolidColorBrush x:Key="ToggleButtonForegroundCheckedPressed" Color="Black"/>
         </ResourceDictionary>
     </UserControl.Resources>
-    
+
     <Grid>
-        <Grid.Resources> 
+        <Grid.Resources>
             <Storyboard x:Name="SlideOutStoryboard" Completed="SlideOutStoryboard_Completed">
                 <DoubleAnimationUsingKeyFrames Storyboard.TargetName="ControlTransform" Storyboard.TargetProperty="TranslateY" EnableDependentAnimation="True">
                     <SplineDoubleKeyFrame KeyTime="0:0:0.35" Value="40.0" KeySpline="0.1,0.9,0.2,1"/>
@@ -78,9 +78,9 @@
                         </Slider.Resources>
                     </Slider>
                     <!--Progress Bar-->
-                    <muxc:ProgressBar x:Name="LoadingIndicator" Visibility="Collapsed" IsIndeterminate="True" ShowPaused="False" ShowError="False" Foreground="White" /> 
+                    <muxc:ProgressBar x:Name="LoadingIndicator" Visibility="Collapsed" IsIndeterminate="True" ShowPaused="False" ShowError="False" Foreground="White" />
                 </Grid>
-                
+
                 <TextBlock x:Name="TotalTime" FontSize="12" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="LightGray"/>
 
             </Grid>
@@ -150,7 +150,7 @@
                 <StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" CornerRadius="20">
                     <StackPanel.Background>
                         <AcrylicBrush TintColor="LightGray" FallbackColor="DimGray" TintOpacity="0.15" TintLuminosityOpacity="0.3"/>
-                    </StackPanel.Background> 
+                    </StackPanel.Background>
                     <!--Add to Playlist Button-->
                     <Button x:Name="AddToPlaylist_Button" Click="AddToPlaylist_Button_Click" Height="32" Width="32" CornerRadius="16" Padding="0" Background="Transparent" BorderThickness="0" Margin="4" RequestedTheme="Dark">
                         <FontIcon Glyph="&#xECC8;" FontSize="18" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Foreground="White"/>
@@ -172,10 +172,10 @@
                     <Button x:Name="ToggleFullScreen_Button" Click="ToggleFullScreen_Button_Click"  Height="32" Width="32" CornerRadius="16" Padding="0" Background="Transparent" BorderThickness="0" Margin="4" RequestedTheme="Dark">
                         <FontIcon x:Name="ToggleFullScreenButton_Icon" Glyph="&#xE740;" FontSize="14" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Foreground="White"/>
                     </Button>
-                    <!--More Options Button--> 
+                    <!--More Options Button-->
                     <Button Height="32" Width="32" CornerRadius="16" Padding="0" Background="Transparent" BorderThickness="0" Margin="4" RequestedTheme="Dark">
                         <Button.Flyout>
-                            <MenuFlyout>
+                            <MenuFlyout Opening="MoreMenuFlyout_Opening">
                                 <MenuFlyoutItem x:Name="SaveQueueMenuFlyoutItem" Click="SaveQueue_MenuFlyoutItem_Click">
                                     <MenuFlyoutItem.Icon>
                                         <FontIcon Glyph="&#xE74E;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
@@ -196,6 +196,29 @@
                                     <MenuFlyoutItem Text="1.25x" Click="PlaybackSpeed1Point25xFlyoutItem_Click"/>
                                     <MenuFlyoutItem Text="1.5x" Click="PlaybackSpeed1Point5xFlyoutItem_Click"/>
                                     <MenuFlyoutItem Text="2.0x" Click="PlaybackSpeed2PointOxFlyoutItem_Click"/>
+                                </MenuFlyoutSubItem>
+                                <!-- Video zoom (also: Ctrl + mouse wheel, Ctrl +, Ctrl -, Ctrl 0) -->
+                                <MenuFlyoutSubItem x:Name="ZoomMenuFlyoutItem">
+                                    <MenuFlyoutSubItem.Icon>
+                                        <FontIcon Glyph="&#xE71E;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
+                                    </MenuFlyoutSubItem.Icon>
+                                    <MenuFlyoutItem x:Name="ZoomInMenuFlyoutItem" Click="ZoomIn_MenuFlyoutItem_Click">
+                                        <MenuFlyoutItem.Icon>
+                                            <FontIcon Glyph="&#xE71E;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
+                                        </MenuFlyoutItem.Icon>
+                                    </MenuFlyoutItem>
+                                    <MenuFlyoutItem x:Name="ZoomOutMenuFlyoutItem" Click="ZoomOut_MenuFlyoutItem_Click">
+                                        <MenuFlyoutItem.Icon>
+                                            <FontIcon Glyph="&#xE71F;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
+                                        </MenuFlyoutItem.Icon>
+                                    </MenuFlyoutItem>
+                                    <MenuFlyoutSeparator/>
+                                    <MenuFlyoutItem Text="100%" Tag="1.0" Click="ZoomPreset_MenuFlyoutItem_Click"/>
+                                    <MenuFlyoutItem Text="150%" Tag="1.5" Click="ZoomPreset_MenuFlyoutItem_Click"/>
+                                    <MenuFlyoutItem Text="200%" Tag="2.0" Click="ZoomPreset_MenuFlyoutItem_Click"/>
+                                    <MenuFlyoutItem Text="300%" Tag="3.0" Click="ZoomPreset_MenuFlyoutItem_Click"/>
+                                    <MenuFlyoutSeparator/>
+                                    <MenuFlyoutItem x:Name="ResetZoomMenuFlyoutItem" Tag="1.0" Click="ZoomPreset_MenuFlyoutItem_Click"/>
                                 </MenuFlyoutSubItem>
                                 <MenuFlyoutItem x:Name="StopMenuFlyoutItem" Click="Stop_MenuFlyoutItem_Click">
                                     <MenuFlyoutItem.Icon>

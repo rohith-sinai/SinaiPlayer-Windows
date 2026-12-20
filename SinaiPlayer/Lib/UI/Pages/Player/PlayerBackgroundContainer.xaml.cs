@@ -1,7 +1,8 @@
-using SinaiPlayer.Lib.Helpers;
-using SinaiPlayer.Lib.LastFM;
+using SinaiPlayer.Lib.Helpers; 
 using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Services;
+using SinaiPlayer.Lib.Services.Requests;
+using SinaiPlayer.Lib.Services.Rest;
 using SinaiPlayer.Lib.UI.ViewModels;
 using SinaiPlayer.Lib.Utils;
 using System;
@@ -85,6 +86,9 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             if (Current == null)
                 return;
 
+            // New track -> start un-zoomed.
+            ResetZoom();
+
             await Current.EnsureArtworkLoadedAsync();
 
             if (Current.IsVideo)
@@ -104,7 +108,7 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
         {
             VideoPlayerView.Opacity = 0.0;
             VideoPlayerView.IsHitTestVisible = false;
-            VideoPlayerView.MediaPlayer = null;
+            VideoPlayerView.SetMediaPlayer(null);
             Overlay.Opacity = 0.3;
 
             var Current = VM.CurrentItem;
@@ -150,9 +154,10 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
 
             try
             {
-                var swapChainOptions = VideoPlayerView.SwapChainOptions;
-                var mediaPlayer = Player.AttachVideoSurface(swapChainOptions);
-                VideoPlayerView.MediaPlayer = mediaPlayer;
+                // The service owns the single MediaPlayer (FFmpegInteropX feeds it); the element
+                // only renders its video frames.
+                if (!ReferenceEquals(VideoPlayerView.MediaPlayer, Player.MediaPlayerInstance))
+                    VideoPlayerView.SetMediaPlayer(Player.MediaPlayerInstance);
             }
             catch (Exception ex)
             {
@@ -170,19 +175,8 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
         {
             try
             {
-                // Detach only this XAML surface. Do NOT stop LibVLC playback.
-                VideoPlayerView.MediaPlayer = null;
-            }
-            catch
-            {
-            }
-
-            // A future NowPlayingPage instance will have a different UWP swap chain,
-            // so the service must rebuild LibVLC for that new surface while preserving
-            // the current playback position.
-            try
-            {
-                Player.ReleaseVideoSurface();
+                // Detach only this element. Playback keeps running in the service's MediaPlayer.
+                VideoPlayerView.SetMediaPlayer(null);
             }
             catch
             {
@@ -206,7 +200,15 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
 
             try
             {
-                var results = await LastFmService.Instance.FetchArtistMediaArtworksAsync(Current.Item.ArtistId, Current.Item.Artist);
+                // Only the slideshow pictures are needed here (fanart + wide thumb).
+                var details = await TheAudioDbService.Instance.GetArtistAsync(
+                    Current.Item.ArtistId, Current.Item.Artist, AudioDbImages.Slideshow);
+
+                // The track may have changed while we were waiting.
+                if (VM.CurrentItem != Current)
+                    return;
+
+                var results = details?.Artworks ?? new List<MediaArtwork>();
                 results.Shuffle();
                 ArtistArtworks = new ObservableCollection<MediaArtwork>(results);
 
@@ -216,6 +218,162 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             {
                 SlideshowContainer.Visibility = ArtistArtworks.Count == 0 ? Visibility.Collapsed : Visibility.Visible;
             }
+        }
+
+        //////////////////////////////
+        // VIDEO ZOOM / PAN
+        //
+        // MediaPlayerElement renders through the XAML composition pipeline (not a SwapChainPanel),
+        // so a plain CompositeTransform scales the picture. VideoZoomHost clips it to the container.
+        /////////////////////////////
+
+        private const double MinZoom = 1.0;
+        private const double MaxZoom = 5.0;
+
+        // Each mouse-wheel notch (delta 120) multiplies the zoom by this.
+        private const double WheelZoomPerNotch = 1.1;
+
+        // Step used by Ctrl +/- (and the flyout's Zoom in / Zoom out items).
+        public const double KeyboardZoomStep = 1.25;
+
+        private double _zoom = 1.0;
+        private bool _isPanning;
+        private Point _lastPanPoint;
+
+        /// <summary>Raised whenever the zoom factor changes (1.0 = no zoom).</summary>
+        public event EventHandler<double> ZoomChanged;
+
+        public double ZoomFactor => _zoom;
+
+        /// <summary>Zoom only makes sense for video; album-art / slideshow backgrounds ignore it.</summary>
+        public bool CanZoom => VM.CurrentItem?.IsVideo == true;
+
+        /// <summary>
+        /// Sets the zoom factor. <paramref name="anchor"/> is a point in VideoZoomHost coordinates
+        /// that stays visually fixed while zooming (e.g. the mouse cursor); defaults to the center.
+        /// </summary>
+        public void SetZoom(double zoom, Point? anchor = null)
+        {
+            if (!CanZoom)
+                zoom = MinZoom;
+
+            zoom = Math.Clamp(zoom, MinZoom, MaxZoom);
+
+            if (Math.Abs(zoom - _zoom) < 0.0001)
+                return;
+
+            double w = VideoZoomHost.ActualWidth;
+            double h = VideoZoomHost.ActualHeight;
+            var a = anchor ?? new Point(w / 2, h / 2);
+
+            // screen = scale * content + translate. Keep the content under the anchor stationary:
+            //   t' = a - (s'/s) * (a - t)
+            double ratio = zoom / _zoom;
+            double tx = a.X - ratio * (a.X - VideoZoomTransform.TranslateX);
+            double ty = a.Y - ratio * (a.Y - VideoZoomTransform.TranslateY);
+
+            _zoom = zoom;
+            ApplyZoomTransform(tx, ty);
+
+            ZoomChanged?.Invoke(this, _zoom);
+        }
+
+        public void ZoomBy(double factor, Point? anchor = null) => SetZoom(_zoom * factor, anchor);
+
+        public void ResetZoom()
+        {
+            bool changed = Math.Abs(_zoom - MinZoom) > 0.0001;
+
+            _zoom = MinZoom;
+            ApplyZoomTransform(0, 0);
+
+            if (changed)
+                ZoomChanged?.Invoke(this, _zoom);
+        }
+
+        /// <summary>Ctrl + mouse wheel. Returns true if the event was consumed.</summary>
+        public bool HandlePointerWheel(PointerRoutedEventArgs e)
+        {
+            if (!CanZoom)
+                return false;
+
+            if (!e.KeyModifiers.HasFlag(Windows.System.VirtualKeyModifiers.Control))
+                return false;
+
+            var point = e.GetCurrentPoint(VideoZoomHost);
+            int delta = point.Properties.MouseWheelDelta;
+
+            if (delta == 0)
+                return false;
+
+            ZoomBy(Math.Pow(WheelZoomPerNotch, delta / 120.0), point.Position);
+            return true;
+        }
+
+        /// <summary>Starts a drag-to-pan gesture (only while zoomed in). Returns true if it started.</summary>
+        public bool TryBeginPan(PointerRoutedEventArgs e)
+        {
+            if (!CanZoom || _zoom <= MinZoom || IsExpanded)
+                return false;
+
+            var point = e.GetCurrentPoint(VideoZoomHost);
+
+            if (point.PointerDevice.PointerDeviceType == Windows.Devices.Input.PointerDeviceType.Mouse &&
+                !point.Properties.IsLeftButtonPressed)
+                return false;
+
+            _isPanning = true;
+            _lastPanPoint = point.Position;
+            return true;
+        }
+
+        public void UpdatePan(PointerRoutedEventArgs e)
+        {
+            if (!_isPanning)
+                return;
+
+            var pos = e.GetCurrentPoint(VideoZoomHost).Position;
+
+            ApplyZoomTransform(
+                VideoZoomTransform.TranslateX + (pos.X - _lastPanPoint.X),
+                VideoZoomTransform.TranslateY + (pos.Y - _lastPanPoint.Y));
+
+            _lastPanPoint = pos;
+        }
+
+        /// <summary>Ends a pan gesture. Returns true if one was in progress.</summary>
+        public bool EndPan()
+        {
+            bool was = _isPanning;
+            _isPanning = false;
+            return was;
+        }
+
+        // Applies the current zoom plus a translation, clamped so the video always covers the viewport
+        // (no black gaps appear at the edges when zoomed in).
+        private void ApplyZoomTransform(double tx, double ty)
+        {
+            double w = VideoZoomHost.ActualWidth;
+            double h = VideoZoomHost.ActualHeight;
+
+            double minX = Math.Min(0, w - w * _zoom);
+            double minY = Math.Min(0, h - h * _zoom);
+
+            VideoZoomTransform.ScaleX = _zoom;
+            VideoZoomTransform.ScaleY = _zoom;
+            VideoZoomTransform.TranslateX = _zoom <= MinZoom ? 0 : Math.Clamp(tx, minX, 0);
+            VideoZoomTransform.TranslateY = _zoom <= MinZoom ? 0 : Math.Clamp(ty, minY, 0);
+        }
+
+        private void VideoZoomHost_SizeChanged(object sender, SizeChangedEventArgs e)
+        {
+            VideoZoomHost.Clip = new RectangleGeometry
+            {
+                Rect = new Rect(0, 0, e.NewSize.Width, e.NewSize.Height)
+            };
+
+            // Re-clamp the translation for the new size (window resize / full-screen toggle).
+            ApplyZoomTransform(VideoZoomTransform.TranslateX, VideoZoomTransform.TranslateY);
         }
 
         public void TriggerInactivityAnimation()

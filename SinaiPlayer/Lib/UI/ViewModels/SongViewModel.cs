@@ -3,6 +3,9 @@ using SinaiPlayer.Lib.Helpers;
 using SinaiPlayer.Lib.Models;
 using System;
 using System.Linq;
+using Windows.UI.Xaml.Media.Imaging;
+using System.Threading.Tasks;
+using SinaiPlayer.Lib.Services.Requests;
 
 namespace SinaiPlayer.Lib.UI.ViewModels
 {
@@ -30,6 +33,60 @@ namespace SinaiPlayer.Lib.UI.ViewModels
             Notify(nameof(GridColumnDefination4Width));
             Notify(nameof(GridColumnDefination5Width));
         }
+
+        private MediaArtwork artwork;
+
+        private BitmapImage image;
+
+        public MediaArtwork Artwork
+        {
+            get => artwork;
+
+            private set
+            {
+                artwork = value;
+                Notify();
+            }
+        }
+
+        public BitmapImage Image
+        {
+            get => image;
+
+            private set
+            {
+                image = value;
+                Notify();
+            }
+        }
+
+        public async Task LoadArtworkAsync()
+        {
+            if (isArtworkLoaded)
+                return;
+
+            isArtworkLoaded = true;
+
+
+            if (Item == null)
+                return;
+
+            var request = new SongThumbnailRequest(Item.AlbumId, Item.Path);
+
+            var mediaArtwork = await request.LoadAsync();
+
+            if (mediaArtwork == null)
+                return;
+
+            //Artwork = mediaArtwork;
+
+            Image = mediaArtwork.Image;
+
+            //if (mediaArtwork.Image != null)
+            //    PaletteColor = mediaArtwork.Palette;
+        }
+
+        private bool isArtworkLoaded;
 
         public string Id => Item.Id;
 

@@ -48,7 +48,7 @@ namespace SinaiPlayer.Lib.UI.Adapters
 
             if (DataContext is ArtistViewModel vm)
             {
-                await vm.EnsureArtworkLoadedAsync();
+                await vm.LoadArtworkAsync();
             }
         }
 

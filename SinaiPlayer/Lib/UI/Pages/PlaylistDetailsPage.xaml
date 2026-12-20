@@ -89,26 +89,26 @@
 
 
                         <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,12,0,0" Spacing="12" VerticalAlignment="Bottom">
-                            <Button x:Name="PlayButton" Click="PlayButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="PlayButton" Click="PlayButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2">
                                     <FontIcon Glyph="&#xE768;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="PlayButtonTextBlock"  />
                                 </StackPanel>
                             </Button>
-                            <Button x:Name="ShuffleButton" Click="ShuffleButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="ShuffleButton" Click="ShuffleButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2">
                                     <FontIcon Glyph="&#xE8B1;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="ShuffleButtonTextBlock" />
                                 </StackPanel>
                             </Button>
-                            <Button x:Name="EditButton" Click="EditButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="EditButton" Click="EditButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2">
                                     <FontIcon Glyph="&#xE70F;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="EditButtonTextBlock" />
                                 </StackPanel>
                             </Button>
-                            <Button x:Name="DeleteButton" Click="DeleteButton_Click">
-                                <StackPanel Orientation="Horizontal" Spacing="12">
+                            <Button x:Name="DeleteButton" Click="DeleteButton_Click" CornerRadius="20">
+                                <StackPanel Orientation="Horizontal" Spacing="12" Padding="2">
                                     <FontIcon Glyph="&#xE74D;" FontSize="16" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"/>
                                     <TextBlock x:Name="DeleteButtonTextBlock" />
                                 </StackPanel>

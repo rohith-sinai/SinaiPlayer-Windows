@@ -72,7 +72,7 @@
                 NowPlayingPage's ExpandedView (Queue/Lyrics) is open, by animating its own
                 Width/Height - the Grid inside keeps its natural 120x120 layout untouched.
             -->
-            <Viewbox x:Name="CurrentMediaImageView_Left_Viewbox" Stretch="Uniform" Width="120" Height="120" Margin="0,0,16,0">
+            <Viewbox x:Name="CurrentMediaImageView_Left_Viewbox" Stretch="Uniform" Width="120" Height="120" Margin="0,0,16,0" Visibility="{x:Bind ((vm:QueueViewModel)DataContext).NowPlayingPagerArtworkVisibility, Mode=OneWay}">
                 <Grid x:Name="CurrentMediaImageView_Left" Height="120" Width="120" CornerRadius="8">
                     <Rectangle Fill="White" />
                     <FontIcon Glyph="&#xE91B;" FontSize="40" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Foreground="LightGray"/>

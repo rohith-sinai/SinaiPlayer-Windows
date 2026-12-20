@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add">
+    <value>شامل ڪريو</value>
+</data>
+<data name="AddToPlaylist">
+    <value>پلي لسٽ ۾ شامل ڪريو</value>
+</data>
+<data name="Album">
+    <value>البم</value>
+</data>
+<data name="AlbumInfoEditor">
+    <value>البم جي معلومات ۾ ترميم ڪريو</value>
+</data>
+<data name="Albums">
+    <value>البم</value>
+</data>
+<data name="Artist">
+    <value>فنڪار</value>
+</data>
+<data name="Artists">
+    <value>فنڪار</value>
+</data>
+<data name="Back">
+    <value>واپس</value>
+</data>
+<data name="Cancel">
+    <value>رد ڪريو</value>
+</data>
+<data name="Close">
+    <value>بند ڪريو</value>
+</data>
+<data name="CreatePlaylist">
+    <value>پلي لسٽ ٺاهيو</value>
+</data>
+<data name="DateAdded">
+    <value>شامل ڪرڻ جي تاريخ</value>
+</data>
+<data name="Delete">
+    <value>حذف ڪريو</value>
+</data>
+<data name="Done">
+    <value>مڪمل</value>
+</data>
+<data name="Edit">
+    <value>ترميم ڪريو</value>
+</data>
+<data name="ItemMissingDialogMessage">
+    <value>توهان جنهن {0} کي کولڻ جي ڪوشش ڪري رهيا آهيو، اهو موجود ناهي يا مستقل طور حذف ٿي چڪو آهي.</value>
+</data>
+<data name="Info">
+    <value>معلومات</value>
+</data>
+<data name="Last">
+    <value>آخري</value>
+</data>
+<data name="Music">
+    <value>موسيقي</value>
+</data>
+<data name="NewPlaylist">
+    <value>نئين پلي لسٽ</value>
+</data>
+<data name="Next">
+    <value>اڳيون</value>
+</data>
+<data name="Now">
+    <value>هاڻي</value>
+</data>
+<data name="NowPlaying">
+    <value>هاڻي هلي رهيو آهي</value>
+</data>
+<data name="Pause">
+    <value>روڪيو</value>
+</data>
+<data name="Play">
+    <value>هلائيو</value>
+</data>
+<data name="Playlists">
+    <value>پلي لسٽون</value>
+</data>
+<data name="Previous">
+    <value>اڳيون کان اڳ</value>
+</data>
+<data name="ReleaseYear">
+    <value>جاري ٿيڻ جو سال</value>
+</data>
+<data name="Remove">
+    <value>هٽايو</value>
+</data>
+<data name="RemoveFromPlaylist">
+    <value>پلي لسٽ مان هٽايو</value>
+</data>
+<data name="Repeat">
+    <value>ورجاءُ</value>
+</data>
+<data name="RepeatNone">
+    <value>ورجاءُ نه</value>
+</data>
+<data name="RepeatOff">
+    <value>ورجاءُ بند</value>
+</data>
+<data name="RepeatOn">
+    <value>ورجاءُ هلندڙ</value>
+</data>
+<data name="RepeatOne">
+    <value>هڪ ڀيرو ورجايو</value>
+</data>
+<data name="Save">
+    <value>محفوظ ڪريو</value>
+</data>
+<data name="SaveQueue">
+    <value>قطار محفوظ ڪريو</value>
+</data>
+<data name="Search">
+    <value>ڳولا</value>
+</data>
+<data name="SelectOrder">
+    <value>ترتيب چونڊيو</value>
+</data>
+<data name="Settings">
+    <value>سيٽنگون</value>
+</data>
+<data name="ShowAlbum">
+    <value>البم ڏيکاريو</value>
+</data>
+<data name="ShowArtist">
+    <value>فنڪار ڏيکاريو</value>
+</data>
+<data name="Shuffle">
+    <value>بي ترتيب</value>
+</data>
+<data name="ShuffleAll">
+    <value>سڀ بي ترتيب هلائيو</value>
+</data>
+<data name="Song">
+    <value>گيت</value>
+</data>
+<data name="SongInfo">
+    <value>گيت جي معلومات</value>
+</data>
+<data name="SongInfoEditor">
+    <value>گيت جي معلومات ۾ ترميم ڪريو</value>
+</data>
+<data name="Songs">
+    <value>گيت</value>
+</data>
+<data name="SortBy">
+    <value>ترتيب ڏيو</value>
+</data>
+<data name="Speed">
+    <value>رفتار</value>
+</data>
+<data name="Stop">
+    <value>بند ڪريو</value>
+</data>
+<data name="Title">
+    <value>عنوان</value>
+</data>
+<data name="VideoInfo">
+    <value>وڊيو جي معلومات</value>
+</data>
+<data name="Videos">
+    <value>وڊيوز</value>
+</data>
+<data name="ItemMissingDialogTitle">
+    <value>شيءِ موجود ناهي</value>
+</data>
+<data name="DeleteDialogTitle">
+    <value>{0} حذف ڪريو</value>
+</data>
+<data name="FeedbackPromptDialogTitle">
+    <value>اسان جي مدد ڪريو</value>
+</data>
+<data name="FeedbackPromptDialogMessage">
+    <value>Sinai Player مڪمل طور تي اسان جي مداحن جي عطين تي هلندو آهي. جيڪڏهن توهان کي هي ايپ پسند آهي ته مهرباني ڪري ٿوري رقم عطيو ڪري اسان جي مدد ڪريو. اهو اسان کي سرور جا خرچ پورا ڪرڻ، مسلسل نيون سهولتون ٺاهڻ ۽ توهان کي اشتهارن کان پاڪ ايپ جو تجربو ڏيڻ ۾ مدد ڪري ٿو.</value>
+</data>
+<data name="Donate">
+    <value>عطيو ڏيو</value>
+</data>
+<data name="RateUs">
+    <value>اسان کي ريٽ ڪريو</value>
+</data>
+<data name="Later">
+    <value>بعد ۾</value>
+</data>
+<data name="DeveloperProfileDialogTitle">
+    <value>ڊولپر جو پروفائل</value>
+</data>
+<data name="Position">
+    <value>پوزيشن</value>
+</data>
+<data name="Index">
+    <value>فهرست</value>
+</data>
+<data name="SongArtist">
+    <value>گيت جو فنڪار</value>
+</data>
+<data name="AlbumArtist">
+    <value>البم جو فنڪار</value>
+</data>
+<data name="Genre">
+    <value>صنف</value>
+</data>
+<data name="Composer">
+    <value>موسيقار</value>
+</data>
+<data name="Genres">
+    <value>صنفون</value>
+</data>
+<data name="Composers">
+    <value>موسيقار</value>
+</data>
+<data name="Unknown">
+    <value>اڻڄاتل</value>
+</data>
+<data name="DontShowThisAgain">
+    <value>ٻيهر نه ڏيکاريو</value>
+</data>
+<data name="SongNumber">
+    <value>گيت جو نمبر</value>
+</data>
+<data name="Format">
+    <value>فارميٽ</value>
+</data>
+<data name="FileSize">
+    <value>فائل جي ماپ</value>
+</data>
+<data name="BitRate">
+    <value>بٽ ريٽ</value>
+</data>
+<data name="FileLocation">
+    <value>فائل جو هنڌ</value>
+</data>
+<data name="File">
+    <value>فائل</value>
+</data>
+<data name="Folder">
+    <value>فولڊر</value>
+</data>
+<data name="Folders">
+    <value>فولڊر</value>
+</data>
+<data name="ShowInFolder">
+    <value>فولڊر ۾ ڏيکاريو</value>
+</data>
+<data name="Duration">
+    <value>مدت</value>
+</data>
+<data name="UnknownArtist">
+    <value>اڻڄاتل فنڪار</value>
+</data>
+<data name="UnknownAlbum">
+    <value>اڻڄاتل البم</value>
+</data>
+<data name="AppName">
+    <value>Sinai Player</value>
+</data>
+<data name="DeveloperName">
+    <value>Rohith Sinai</value>
+</data>
+<data name="Version">
+    <value>ورزن</value>
+</data>
+<data name="DeveloperProfile">
+    <value>ڊولپر جو پروفائل</value>
+</data>
+<data name="OpenSourceLicenses">
+    <value>اوپن سورس لائسنس</value>
+</data>
+<data name="PrivacyPolicy">
+    <value>رازداري جي پاليسي</value>
+</data>
+<data name="SendFeedback">
+    <value>راءِ موڪليو</value>
+</data>
+<data name="SettingsExpanderAboutDescription">
+    <value>© 2026. سڀ حق محفوظ آهن.</value>
+</data>
+<data name="About">
+    <value>بابت</value>
+</data>
+<data name="General">
+    <value>عام</value>
+</data>
+<data name="Metadata">
+    <value>ميٽا ڊيٽا</value>
+</data>
+<data name="Light">
+    <value>هلڪو</value>
+</data>
+<data name="Dark">
+    <value>اونداهو</value>
+</data>
+<data name="System">
+    <value>سسٽم</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader">
+    <value>فنڪار جون تصويرون</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader">
+    <value>ميٽا ڊيٽا حاصل ڪريو</value>
+</data>
+<data name="SettingsCardThemeModeHeader">
+    <value>ٿيم جو انداز</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader">
+    <value>ميڊيا فولڊر</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription">
+    <value>اهي فولڊر چونڊيو جن مان ميڊيا فائلون اسڪين ڪيون وڃن.</value>
+</data>
+<data name="AddFolder">
+    <value>فولڊر شامل ڪريو</value>
+</data>
+<data name="DeletedFile">
+    <value>حذف ٿيل فائل</value>
+</data>
+<data name="UnTitled">
+    <value>بغير عنوان {0}</value>
+</data>
+<data name="Item">
+    <value>شيءِ</value>
+</data>
+<data name="EmptyPlaylistSubTitle">
+    <value>هن پلي لسٽ ۾ اڃا ڪا شيءِ شامل ناهي.</value>
+</data>
+<data name="DeleteDialogMessageSingular">
+    <value>هي {0} '{1}' توهان جي ڊوائيس مان مستقل طور حذف ٿي ويندو.</value>
+</data>
+<data name="DeleteDialogMessagePlural">
+    <value>{0} توهان جي ڊوائيس مان مستقل طور حذف ٿي ويندا.</value>
+</data>
+<data name="DeleteDialogMessageDefault">
+    <value>هي فائلون توهان جي ڊوائيس مان مستقل طور حذف ٿي وينديون.</value>
+</data>
+<data name="SearchResultsHeader">
+    <value>"{0}" لاءِ نتيجا</value>
+</data>
+<data name="DeletePlaylistDialogTitle">
+    <value>پلي لسٽ حذف ڪريو</value>
+</data>
+<data name="DeletePlaylistDialogMessage">
+    <value>هي پلي لسٽ '{0}' حذف ڪئي ويندي.</value>
+</data>
+<data name="PlaylistInfoEditor">
+    <value>پلي لسٽ جي معلومات ۾ ترميم ڪريو</value>
+</data>
+<data name="Modify">
+    <value>تبديل ڪريو</value>
+</data>
+<data name="Video">
+    <value>وڊيو</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage">
+    <value>'{0}' هن پلي لسٽ مان هٽايو ويندو.</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle">
+    <value>{0} مان هٽايو</value>
+</data>
+<data name="RemoveFolderDialogTitle">
+    <value>فولڊر هٽايو</value>
+</data>
+<data name="RemoveFolderDialogMessage">
+    <value>"{0}" کي ميڊيا فائلن جي اسڪيننگ مان هٽايو.</value>
+</data>
+<data name="IntroPageFeatureOneTitle">
+    <value>توهان جي موسيقي، توهان جي طريقي سان</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle">
+    <value>پنهنجي موسيقي کي آسانيءَ سان ٻڌو ۽ منظم ڪريو.</value>
+</data>
+<data name="IntroPageFeatureTwoTitle">
+    <value>خوبصورت ۽ سادو انٽرفيس</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle">
+    <value>صاف ۽ استعمال ۾ آسان ڊيزائن مان لطف اندوز ٿيو.</value>
+</data>
+<data name="IntroPageFeatureThreeTitle">
+    <value>توهان جي موسيقيءَ جو مڪمل ڪنٽرول</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle">
+    <value>پنهنجي پلي لسٽن ۽ پلے بئڪ کي پنهنجي مرضيءَ مطابق سنڀاليو.</value>
+</data>
+<data name="IntroPageHeading">
+    <value>Sinai Player ۾ ڀليڪار</value>
+</data>
+<data name="Continue">
+    <value>جاري رکو</value>
+</data>
+<data name="QueueList">
+    <value>هلائڻ جي قطار</value>
+</data>
+<data name="EmptyViewTitle">
+    <value>ڪابه شيءِ نه ملي</value>
+</data>
+<data name="EmptyViewSubTitle">
+    <value>لڳي ٿو ته توهان جي چونڊيل فولڊرن ۾ ڪو به {0} موجود ناهي. ٻيو فولڊر چونڊيو.</value>
+</data>
+<data name="ImportFolders">
+    <value>فولڊر درآمد ڪريو</value>
+</data>
+<data name="AddingItems">
+    <value>شيون شامل ٿي رهيون آهن ({0}/{1})</value>
+</data>
+<data name="RemovingItems">
+    <value>شيون هٽايون پيون وڃن ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems">
+    <value>نئين شين جي ڳولا جاري آهي</value>
+</data>
+<data name="AddedItems">
+    <value>{0} شيون شامل ڪيون ويون آهن</value>
+</data>
+<data name="EmptyPlaylistViewTitle">
+    <value>پلي لسٽ خالي آهي</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle">
+    <value>شروع ڪرڻ لاءِ هن پلي لسٽ ۾ گيت شامل ڪريو.</value>
+</data>
+<data name="RemovedItems">
+    <value>{0} شيون هٽايون ويون آهن</value>
+</data>
+</root>

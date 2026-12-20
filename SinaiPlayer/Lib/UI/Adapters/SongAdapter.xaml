@@ -89,6 +89,17 @@
 
         <TextBlock x:Name="TrackNumberTextBlock" Grid.Column="0" Text="{x:Bind ((vm:SongViewModel)DataContext).TrackNumber, Mode=OneWay}" VerticalAlignment="Center" Margin="0,0,12,0"  Visibility="Collapsed" />
 
+        <Grid x:Name="ArtworkContainer" Height="40" Width="40" CornerRadius="8" Margin="0,0,6,0">
+            <!--Imager Container Background-->
+            <Rectangle Fill="{ThemeResource LayerOnMicaBaseAltFillColorDefaultBrush}" />
+            <!--Placeholder Icon-->
+            <FontIcon Glyph="&#xEB9F;" FontSize="18" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Foreground="{ThemeResource ControlFillColorSecondaryBrush}"/>
+            <!--Actual Image-->
+            <Image x:Name="ArtworkImage" Source="{x:Bind ((vm:SongViewModel)DataContext).Image, Mode=OneWay}" Stretch="Fill" />
+            <!--Image Container Border-->
+            <Border Background="Transparent" Opacity="0.2" BorderBrush="{ThemeResource SystemControlBackgroundBaseMediumLowBrush}" BorderThickness="1" CornerRadius="8"/>
+        </Grid>
+        
         <!--Mobile Title Container-->
         <StackPanel Grid.Column="1" Margin="6,0,0,0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Visibility="{x:Bind ((vm:SongViewModel)DataContext).CombinedTitleVisibility, Mode=OneWay}">
             <!--Title-->
@@ -135,4 +146,5 @@
         <TextBlock Grid.Column="6" x:Name="SongDuration" Text="{x:Bind ((vm:SongViewModel)DataContext).Duration, Mode=OneWay}" Opacity="0.7" FontSize="12" Margin="30,0,0,0" HorizontalAlignment="Stretch"  VerticalAlignment="Center"/>
 
     </Grid>
+
 </UserControl>

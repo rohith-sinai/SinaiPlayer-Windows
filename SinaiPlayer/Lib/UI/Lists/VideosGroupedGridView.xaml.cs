@@ -15,6 +15,7 @@ using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using SinaiPlayer.Lib.Utils;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -47,35 +48,36 @@ new PropertyMetadata(null));
         {
             InitializeComponent();
         } 
-
+         
         private async void Adapter_ItemClickEvent(object sender, VideoViewModel vm)
         {
-            if (vm is null)
-                return;
+            var video = vm?.Item;
+            if (video is null) return;
 
-            var video = vm.Item;
+            var groups = Items?.CollectionGroups;
+            if (groups is null) return;
 
-            if (video is null)
-                return;
+            var vms = new List<VideoViewModel>();
+            foreach (object groupObj in groups)
+            {
+                var group = groupObj as ICollectionViewGroup;
+                if (group == null) continue;
 
-            if (Items?.CollectionGroups is null)
-                return;
+                foreach (object item in group.GroupItems)
+                {
+                    if (item is VideoViewModel vvm && vvm.Item != null)
+                        vms.Add(vvm);
+                }
+            }
 
-            var videos = Items.CollectionGroups
-                    .Cast<ICollectionViewGroup>()
-                    .SelectMany(g => g.GroupItems)
-                    .OfType<VideoViewModel>()
-                    .Where(s => s.Item != null)
-                    .Select(s => s.Item)
-                    .ToList();
+            if (vms.Count == 0) return;
 
-            if (videos is null || videos.Count == 0)
-                return;
-
+            var videos = vms.Select(s => s.Item).ToList();
             int index = videos.FindIndex(x => x.Id == video.Id);
-            if (index < 0)
-                return;
+            if (index < 0) return;
+
             await Player.SetQueueAsync(videos, index);
+            NavigationUtils.Navigate_NowPlayingPage();
         }
     }
 }

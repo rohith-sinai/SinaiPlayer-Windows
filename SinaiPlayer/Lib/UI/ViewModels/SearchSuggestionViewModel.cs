@@ -1,12 +1,12 @@
 ﻿using Windows.UI.Xaml;
 using Windows.UI.Xaml.Media.Imaging;
-using SinaiPlayer.Lib.Models;
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Models; 
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using SinaiPlayer.Lib.Services.Requests;
 
 namespace SinaiPlayer.Lib.UI.ViewModels
 {

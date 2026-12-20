@@ -1,8 +1,8 @@
 ﻿using Windows.UI.Xaml.Media.Imaging;
 using SinaiPlayer.Lib.Helpers;
-using SinaiPlayer.Lib.Models; 
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Models;  
 using System.Threading.Tasks;
+using SinaiPlayer.Lib.Services.Requests;
 
 namespace SinaiPlayer.Lib.UI.ViewModels
 {
@@ -42,7 +42,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
             }
         }
 
-        public async Task EnsureArtworkLoadedAsync()
+        public async Task LoadArtworkAsync()
         {
             if (isArtworkLoaded)
                 return;

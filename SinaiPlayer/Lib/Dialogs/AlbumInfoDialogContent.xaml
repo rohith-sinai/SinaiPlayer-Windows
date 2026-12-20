@@ -9,6 +9,17 @@
     mc:Ignorable="d">
 
     <Grid>
+ 
 
+        <ScrollViewer x:Name="MainContent" HorizontalScrollBarVisibility="Disabled" ZoomMode="Disabled" Padding="0" Visibility="Collapsed">
+
+            <StackPanel MaxWidth="400">
+                <TextBlock x:Name="TextBlock_Bio" Style="{StaticResource CaptionTextBlockStyle}" Opacity="0.7" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Margin="0,20,0,20"/>
+            </StackPanel>
+
+        </ScrollViewer>
+        
+        <ProgressRing x:Name="Placeholder" IsActive="True" Height="50" Width="50"/>
     </Grid>
+    
 </UserControl>

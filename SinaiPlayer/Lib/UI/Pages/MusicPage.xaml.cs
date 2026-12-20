@@ -98,7 +98,7 @@ namespace SinaiPlayer.Lib.UI.Pages
                     break;
 
                 case 1:
-                    (ContentFrame.Content as ArtistsPage)?.Init_GridView();
+                    (ContentFrame.Content as ArtistsPage)?.ApplySortOrder(PreferenceUtils.GetArtistsSortOrder());
                     break;
 
                 case 2:

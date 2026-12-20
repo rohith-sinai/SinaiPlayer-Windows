@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+<data name="Add" xml:space="preserve">
+    <value>Dobäisetzen</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Bei d’Playlist dobäisetzen</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Albuminformatiounsediteur</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albumen</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Kënschtler</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Kënschtler</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Zréck</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Ofbriechen</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zoumaachen</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Playlist erstellen</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Datum vum Dobäisetzen</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Läschen</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Fäerdeg</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Änneren</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0}, dat Dir opmaache wëllt, ass net verfügbar oder gouf permanent geläscht.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informatioun</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Lescht</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Musek</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Nei Playlist</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Weider</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Elo</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Elo gëtt gespillt</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pauséieren</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Ofspillen</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Playlists</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Virdrun</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Verëffentlechungsjoer</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Ewechhuelen</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Aus der Playlist ewechhuelen</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Widderhuelen</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Näischt widderhuelen</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Widderhuelen ausgeschalt</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Widderhuelen ageschalt</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Een Element widderhuelen</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Späicheren</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Waardelëscht späicheren</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Sichen</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Reiefolleg auswielen</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Astellungen</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Album weisen</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Kënschtler weisen</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Zoufälleg ofspillen</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Alles zoufälleg ofspillen</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Lidd</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Liddinformatioun</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Liddinformatiounsediteur</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Lidder</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Zortéieren no</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Geschwindegkeet</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stoppen</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Videoinformatioun</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Videoen</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Net fonnt</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>{0} läschen</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Gefällt Iech Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player gëtt ganz duerch Spende vun eise Fans finanzéiert. Wann Dir dës App gär benotzt, ënnerstëtzt eis wgl. mat enger klenger Spend. Domat kënne mir d’Serverkäschten decken, weider nei Funktiounen entwéckelen an d’App ouni Reklamme behalen.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Spenden</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Bewäert eis</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Méi spéit</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Entwécklerprofil</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Positioun</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Liddkënschtler</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Albumkënschtler</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Komponist</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Genren</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Komponisten</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Onbekannt</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Net méi weisen</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Liddnummer</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Dateigréisst</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Bitrate</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Dateiplaz</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Datei</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Dossier</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Dossieren</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Am Dossier weisen</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Dauer</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Onbekannte Kënschtler</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Onbekannten Album</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versioun</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Entwécklerprofil</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Open-Source-Lizenzen</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Dateschutzpolitik</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Feedback schécken</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. All Rechter virbehalen.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Iwwer</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Allgemeng</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metadaten</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Hell</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Däischter</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Animéiert Kënschtlerbiller beim Ofspille vun engem Lidd weisen</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Albumcoveren an aner Informatiounen aus dem Internet lueden</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Thema-Modus</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Medien-Dossieren</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Wielt d’Dossieren aus, an deenen no Musek- a Videodateie gesicht soll ginn</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Dossier dobäisetzen</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Geläschten Datei</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Ouni Titel {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Element</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Keng Lidder oder Videoen</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Dësen {0} „{1}“ gëtt permanent vun Ärem Apparat geläscht</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} ginn permanent vun Ärem Apparat geläscht</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Dës Dateie ginn permanent vun Ärem Apparat geläscht</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Resultater fir „{0}“</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Playlist läschen</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Dës Playlist „{0}“ gëtt geläscht</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Playlistinformatiounsediteur</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Upassen</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>„{0}“ aus dëser Playlist ewechhuelen</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Aus {0} ewechhuelen</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Dossier ewechhuelen</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>„{0}“ aus den Dossieren ewechhuelen, an deenen no Mediedateie gesicht gëtt</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Offline-Sammlung</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Wielt d’Dossieren, an deenen Är Medien leien, a baut Är perséinlech Bibliothéik op</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Impressionant Erliefnes</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Bitt Metadate fir digital kaaft, vun CD gerippt oder erofgeluede Medien</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Verloschtfräi Qualitéit</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Ënnerstëtzt eng grouss Auswiel un Audio- a Videoformater a spillt se fléissend of</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Wëllkomm bei Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Weiderfueren</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Waardelëscht</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Näischt fonnt</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>An den ausgewielten Dossiere gouf anscheinend kee(n) {0} fonnt. Wielt en aneren Dossier</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Dossieren importéieren</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Elementer ginn dobäigesat ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Elementer ginn ewechgeholl ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>No neien Elementer sichen</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>{0} Elementer dobäigesat</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Keng Playlists</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Déi Playlists, déi Dir erstellt, erschéngen hei</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>{0} Elementer ewechgeholl</value>
+  </data>
+</root>

@@ -1,4 +1,5 @@
-﻿using SinaiPlayer.Lib.UI.Pages;
+﻿using SinaiPlayer.Lib.Models;
+using SinaiPlayer.Lib.UI.Pages;
 using SinaiPlayer.Lib.UI.Pages.Player;
 using System; 
 using Windows.UI.Core;
@@ -116,6 +117,11 @@ namespace SinaiPlayer.Lib.Utils
                 return;
 
             NavigateMainPageFrame(typeof(ArtistDetailsPage), artistId);
+        }
+
+        public static void Navigate_ArtistDetailsExpandedSectionPage(ExpandedSection sec)
+        { 
+            NavigateMainPageFrame(typeof(ArtistDetailsExpandedSectionPage), sec);
         }
 
         public static void Navigate_PlaylistDetailsPage(string playlistId)

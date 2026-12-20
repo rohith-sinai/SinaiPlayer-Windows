@@ -157,10 +157,10 @@ namespace SinaiPlayer.Lib.Utils
 
         public static double GetVolume()
         {
-            double defaultVolume = 100.0;
+            double defaultVolume = 0.6;
 
             // Direct type casting is cleaner and safer
-            if (Settings.Values.TryGetValue(keyVolume, out object value))
+            if (Settings.Values.TryGetValue(keyVolume, out var value))
             {
                 if (value is double volume)
                 {

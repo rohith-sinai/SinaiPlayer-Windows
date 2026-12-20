@@ -1,3 +1,4 @@
+using Microsoft.Graphics.Canvas.Effects;
 using SinaiPlayer.Lib.Helpers;
 using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Repos;
@@ -10,15 +11,18 @@ using System.Collections.ObjectModel;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
+using System.Numerics;
 using System.Runtime.InteropServices.WindowsRuntime;
 using System.Threading.Tasks;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
 using Windows.UI;
+using Windows.UI.Composition;
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Windows.UI.Xaml.Controls.Primitives;
 using Windows.UI.Xaml.Data;
+using Windows.UI.Xaml.Hosting;
 using Windows.UI.Xaml.Input;
 using Windows.UI.Xaml.Media;
 using Windows.UI.Xaml.Navigation;
@@ -41,11 +45,16 @@ namespace SinaiPlayer.Lib.UI.Pages
         private const double HeaderShrinkRange = HeaderMaxSize - HeaderMinSize;
         private const double ArtworkShrinkRange = ArtworkMaxSize - ArtworkMinSize;
 
+        private string artistId;
+        private string artistName;
+
         public ObservableCollection<AlbumViewModel> AlbumItems { get; }
             = new ObservableCollection<AlbumViewModel>();
         public ObservableCollection<SongViewModel> SongItems { get; }
             = new ObservableCollection<SongViewModel>();
         private MediaPlayerService Player => MediaPlayerService.Instance;
+
+        private double infoFullHeight = 0;
 
         public ArtistDetailsPage()
         {
@@ -54,6 +63,16 @@ namespace SinaiPlayer.Lib.UI.Pages
             ShuffleButtonTextBlock.Text = LocalizationHelper.GetString("Shuffle");
             AddToPlaylistButtonTextBlock.Text = LocalizationHelper.GetString("Add");
             DeleteButtonTextBlock.Text = LocalizationHelper.GetString("Delete");
+
+            SectionHeaderTextBlock_Albums.Text = LocalizationHelper.GetString("Albums");
+            SectionHeaderTextBlock_Songs.Text = LocalizationHelper.GetString("Songs");  
+
+            InfoContainer.SizeChanged += (s, e) =>
+            {
+                // Re-measure only when the width changed (text wrapping changes the height)
+                if (e.PreviousSize.Width != e.NewSize.Width)
+                    infoFullHeight = 0;
+            };
         }
 
         protected override void OnNavigatedTo(NavigationEventArgs e)
@@ -62,17 +81,19 @@ namespace SinaiPlayer.Lib.UI.Pages
 
             if (e.Parameter is string id)
             {
-                LoadListViewData(id);
+                this.artistId = id;
+                LoadListViewData();
             }
         }
 
-        private async void LoadListViewData(string id)
+        private async void LoadListViewData()
         {
             try
             {
                 var vm = LibraryRepository.ArtistItems
-                    .First(x => x.Id == id);
+                    .First(x => x.Id == artistId);
 
+                this.artistName = vm.Title;
                 Title_TextBlock.Text = vm.Title;
                 SubTitle_TextBlock.Text = vm.SubTitle;
 
@@ -92,16 +113,32 @@ namespace SinaiPlayer.Lib.UI.Pages
                     .OrderByDescending(x => x.Year)
                     .ToList();
 
-                Albums_GridView.Items = albumGridViewItems;
+                var songsListViewItems = SongItems
+                    .OrderByDescending(x => x.Year)
+                    .Take(6)
+                    .ToList();
 
-                await vm.EnsureArtworkLoadedAsync();
-                CoverArtImage.ImageSource = vm.Image;
-                BackgroundArtImage.Source = vm.Image;
+                Albums_GridView.Items = albumGridViewItems;
+                Songs_ListView.ItemsSource = songsListViewItems;
+
+                await vm.LoadArtworkAsync();
+
+                CoverArtImage.ImageSource = vm.Image; 
+                BackgroundArtImage.Source = vm.Image; 
+
                 if (vm.PaletteColor != Colors.Transparent)
                 {
                     var brush = new SolidColorBrush();
                     brush.Color = vm.PaletteColor;
                     PaletteView.Fill = brush;
+                }
+
+                await vm.LoadInfoAsync(false);
+
+                if (vm.Bio != null && vm.Bio != "")
+                { 
+                    TextBlock_Bio.Text = vm.Bio;
+                    VerifiedBadgeIcon.Visibility = Visibility.Visible;
                 }
             }
             catch (Exception ex)
@@ -116,37 +153,36 @@ namespace SinaiPlayer.Lib.UI.Pages
         {
             double offset = BodyScrollViewer.VerticalOffset;
 
-            // Only the first `ShrinkRange` pixels of scrolling affect the header.
-            // Past that, the header simply stays pinned at its minimum size.
             double clampedHeader = Math.Max(0, Math.Min(offset, HeaderShrinkRange));
             double clampedArtwork = Math.Max(0, Math.Min(offset, ArtworkShrinkRange));
 
-            // 0.0 at the top -> 1.0 once fully shrunk
+            // 0.0 at the top -> 1.0 once the header is fully shrunk
             double progressHeader = clampedHeader / HeaderShrinkRange;
-            double progressArtwork = clampedHeader / ArtworkShrinkRange;
 
-            // --- Shrink the album art: 300x300 down to 100x100 ---
-            double newHeaderSize = HeaderMaxSize - clampedHeader;
-            AppBarHost.Height = newHeaderSize;
+            // --- Shrink header + artwork ---
+            AppBarHost.Height = HeaderMaxSize - clampedHeader;
 
             double newArtworkSize = ArtworkMaxSize - clampedArtwork;
             ArtworkBorder.Width = newArtworkSize;
             ArtworkBorder.Height = newArtworkSize;
 
-            // --- Fade the big title/artist out as the art shrinks ---
-            //Title_TextBlock.Opacity = 1 - progress;
-            //SubTitle_TextBlock.Opacity = 1 - progress;
+            // --- Fade out + collapse the bio ---
+            if (infoFullHeight <= 0 && InfoContainer.ActualWidth > 0)
+            {
+                TextBlock_Bio.Measure(new Size(InfoContainer.ActualWidth, double.PositiveInfinity));
+                infoFullHeight = TextBlock_Bio.DesiredSize.Height;
+            }
 
-            // --- Fade the fixed app bar's title in, and solidify its background ---
-            //Title_TextBlock.Opacity = progress;
+            InfoContainer.Opacity = Math.Max(0, 1 - progressHeader * 1.5);
 
-            //byte alpha = (byte)(progress * 255);
+            double newInfoHeight = infoFullHeight * (1 - progressHeader);
+            InfoContainer.Height = newInfoHeight;
 
-            //var brush = new AcrylicBrush();
-            //brush.TintColor = Colors.Blue;
-            //brush.TintOpacity = alpha;
+            InfoContainer.Clip = new RectangleGeometry
+            {
+                Rect = new Rect(0, 0, InfoContainer.ActualWidth, newInfoHeight)
+            };
 
-            //AppBarHost.Background = brush;
         }
 
         private void AlbumGridView_ItemClickEvent(object sender, AlbumViewModel item)
@@ -204,5 +240,48 @@ namespace SinaiPlayer.Lib.UI.Pages
             DialogUtils.Show_DeleteMediaFilesDialog(songs, "Artist");
         }
 
+        private void SectionButton_Songs_Click(object sender, RoutedEventArgs e)
+        {
+            var section = new ExpandedSection
+            {
+                Id = artistId,
+                Name = artistName,
+                OptIn = "songs"
+            };
+
+            NavigationUtils.Navigate_ArtistDetailsExpandedSectionPage(section);
+        }
+
+        private void SectionButton_Albums_Click(object sender, RoutedEventArgs e)
+        {
+            var section = new ExpandedSection
+            {
+                Id = artistId,
+                Name = artistName,
+                OptIn = "albums"
+            };
+
+            NavigationUtils.Navigate_ArtistDetailsExpandedSectionPage(section);
+        }
+
+        private async void SongAdapter_ItemClickEvent(object sender, SongViewModel e)
+        {
+            var songs = new List<MediaFile>();
+
+            foreach (var s in SongItems)
+            {
+                songs.Add(s.Item);
+            }
+
+            int index = songs.FindIndex(x => x.Id == e.Id);
+
+            await Player.SetQueueAsync(songs, index);
+
+        }
+
+        private void BioButton_Click(object sender, RoutedEventArgs e)
+        {
+            DialogUtils.Show_ArtistInfoDialog(artistId);
+        }
     }
 }

@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+    <value>Өстәү</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Плейлистка өстәү</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Альбом</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Альбом мәгълүматын үзгәртү</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Альбомнар</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Башкаручы</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Башкаручылар</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Артка</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Баш тарту</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Ябу</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Плейлист булдыру</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Өстәлгән дата</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Бетерү</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Әзер</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Үзгәртү</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Сез ачарга тырышкан {0} табылмады яки бөтенләй бетерелгән.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Мәгълүмат</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Соңгы</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Музыка</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Яңа плейлист</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Киләсе</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Хәзер</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Хәзер уйнатыла</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Туктатып тору</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Уйнату</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Плейлистлар</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Алдагы</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Чыгарылган ел</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Алып ташлау</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Плейлисттан алып ташлау</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Кабатлау</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Кабатламаска</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Кабатлау сүндерелгән</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Кабатлау кабызылган</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Бер җырны кабатлау</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Саклау</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Чиратны саклау</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Эзләү</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Тәртипне сайлау</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Көйләүләр</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Альбомны күрсәтү</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Башкаручыны күрсәтү</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Очраклы тәртиптә уйнату</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Барысын да очраклы тәртиптә уйнату</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Җыр</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Җыр турында мәгълүмат</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Җыр мәгълүматын үзгәртү</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Җырлар</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Сортлау тәртибе</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Тизлек</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Туктату</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Исем</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Видео турында мәгълүмат</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Видеолар</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Элемент табылмады</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>{0} бетерү</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Sinai Player проектына ярдәм итегез</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player тулысынча кулланучыларыбызның иганәләре хисабына эшли. Әгәр дә сезгә бу кушымта ошаса, безгә кечкенә генә иганә белән ярдәм итегез. Бу сервер чыгымнарын капларга, яңа функцияләр өстәргә һәм рекламасыз кушымта тәкъдим итәргә ярдәм итә.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Иганә итү</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Безгә бәя бирү</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Соңрак</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Эшләүче профиле</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Позиция</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Индекс</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Җыр башкаручысы</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Альбом башкаручысы</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Жанр</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Композитор</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Жанрлар</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Композиторлар</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Билгесез</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Башка күрсәтмәү</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Җыр номеры</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Файл күләме</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Битрейт</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Файл урнашкан урын</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Папкалар</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Папкада күрсәтү</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Дәвамлылык</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Билгесез башкаручы</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Билгесез альбом</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Эшләүче профиле</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Ачык чыганак лицензияләре</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Хосусыйлык сәясәте</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Фикер-тәкъдим җибәрү</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Барлык хокуклар якланган.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Кушымта турында</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Гомуми</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Метамәгълүмат</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Якты</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Караңгы</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Система буенча</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Башкаручы рәсемнәре слайд-шоуы</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Метамәгълүматны алу</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Тема режимы</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Медиа папкалары</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Медиа файлларын эзләү өчен сканерланачак папкаларны сайлагыз.</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Папка өстәү</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Бетерелгән файл</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Исемсез {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Элемент</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Бу плейлист буш</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Бу {0} '{1}' җайланмагыздан бөтенләй бетереләчәк.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} җайланмагыздан бөтенләй бетереләчәк.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Бу файллар җайланмагыздан бөтенләй бетереләчәк.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>"{0}" өчен нәтиҗәләр</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Плейлистны бетерү</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Бу '{0}' плейлисты бетереләчәк.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Плейлист мәгълүматын үзгәртү</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Үзгәртү</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>'{0}' бу плейлисттан алып ташлана.</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>{0} исеменнән алып ташлау</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Папканы алып ташлау</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>"{0}" папкасын медиа файлларын сканерләүдән чыгару.</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Музыкагыз — үзегез теләгәнчә</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Гади һәм матур музыка плееры ярдәмендә музыка коллекциягездән ләззәт алыгыз.</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Китапханәгезне тәртипкә китерегез</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Җырларыгызны, альбомнарыгызны һәм башкаручыларыгызны җиңел карагыз һәм идарә итегез.</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Куллану тәҗрибәгезне көйләгез</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Күренешне һәм көйләүләрне үз теләгегезгә туры китерегез.</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Sinai Player кушымтасына рәхим итегез</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Дәвам итү</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Уйнату чираты</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Элементлар юк</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Сайланган папкаларда {0} табылмады. Башка папка сайлагыз.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Папкаларны импортлау</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Элементлар өстәлә ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Элементлар алып ташлана ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Яңа элементлар тикшерелә</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>{0} элемент өстәлде</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Плейлист буш</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Монда күренсен өчен бу плейлистка җырлар өстәгез.</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>{0} элемент алып ташланды</value>
+  </data>
+</root>

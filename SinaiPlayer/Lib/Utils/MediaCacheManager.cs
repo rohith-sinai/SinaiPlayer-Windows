@@ -2,17 +2,17 @@
 using Newtonsoft.Json;
 using SinaiPlayer.Lib.Models;
 using System;
-using System.Collections.Concurrent; 
+using System.Collections.Concurrent;
 using System.Collections.Generic;
-using System.Diagnostics; 
-using System.Threading.Tasks; 
+using System.Diagnostics;
+using System.Threading.Tasks;
 using Windows.Storage;
 using Windows.Storage.Streams;
-using Windows.UI; 
+using Windows.UI;
 
 namespace SinaiPlayer.Lib.Utils
 {
-    class MediaCacheManager
+    partial class MediaCacheManager
     {
         public static MediaCacheManager Instance { get; } = new MediaCacheManager();
 
@@ -195,6 +195,77 @@ namespace SinaiPlayer.Lib.Utils
                 $"{index}.palette.json", CreationCollisionOption.ReplaceExisting);
 
             await FileIO.WriteTextAsync(paletteFile, JsonConvert.SerializeObject(model));
+        }
+
+        // Artist profile (TheAudioDB JSON: bio, genre, years, image URLs ...)
+        // Stored as profile.json in the artist's folder, next to cover.jpg and Images/.
+        public async Task SaveArtistProfileJsonAsync(string artistId, string json)
+        {
+            if (string.IsNullOrWhiteSpace(json))
+                return;
+
+            try
+            {
+                StorageFolder folder = await GetArtistFolderAsync(artistId);
+
+                StorageFile file = await folder.CreateFileAsync(
+                    "profile.json", CreationCollisionOption.ReplaceExisting);
+
+                await FileIO.WriteTextAsync(file, json);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("SaveArtistProfileJsonAsync failed: " + e);
+            }
+        }
+
+        // Returns (null, false) when nothing is cached. IsStale is true when the file is older
+        // than maxAge - the caller can still use the JSON if a refresh isn't possible.
+        public async Task<(string Json, bool IsStale)> LoadArtistProfileJsonAsync(string artistId, TimeSpan maxAge)
+        {
+            try
+            {
+                StorageFolder folder = await GetArtistFolderAsync(artistId);
+
+                IStorageItem item = await folder.TryGetItemAsync("profile.json");
+
+                if (!(item is StorageFile file))
+                    return (null, false);
+
+                string json = await FileIO.ReadTextAsync(file);
+
+                if (string.IsNullOrWhiteSpace(json))
+                    return (null, false);
+
+                var properties = await file.GetBasicPropertiesAsync();
+
+                bool isStale = DateTimeOffset.UtcNow - properties.DateModified > maxAge;
+
+                return (json, isStale);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("LoadArtistProfileJsonAsync failed: " + e);
+                return (null, false);
+            }
+        }
+
+        // Forces the next lookup to hit TheAudioDB again (e.g. a "refresh info" action).
+        public async Task ClearArtistProfileAsync(string artistId)
+        {
+            try
+            {
+                StorageFolder folder = await GetArtistFolderAsync(artistId);
+
+                IStorageItem item = await folder.TryGetItemAsync("profile.json");
+
+                if (item != null)
+                    await item.DeleteAsync(StorageDeleteOption.PermanentDelete);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("ClearArtistProfileAsync failed: " + e);
+            }
         }
 
         // Save Video Artwork
@@ -388,6 +459,7 @@ namespace SinaiPlayer.Lib.Utils
                 }
 
                 memoryCache.Clear();
+                slideshowMemoryCache.Clear();
             }
             catch (Exception ex)
             {
@@ -413,6 +485,216 @@ namespace SinaiPlayer.Lib.Utils
             catch (Exception e)
             {
                 Debug.WriteLine("ClearArtistSlideshowAsync failed: " + e);
+            }
+        }
+    }
+
+    // REQUIRED: change the declaration in MediaCacheManager.cs from
+    //     class MediaCacheManager      ->      partial class MediaCacheManager
+    //
+    // Disk layout after this file:
+    //   MediaCache/Artists/{artistId}/cover.jpg (+ palette.json)       artist thumb
+    //   MediaCache/Artists/{artistId}/profile.json                     artist profile
+    //   MediaCache/Artists/{artistId}/Images/{0-4}.jpg                 fanart 1-4 + wide thumb (slideshow)
+    //   MediaCache/Artists/{artistId}/Extras/{name}.jpg                logo, banner, cutout, clearart
+    //   MediaCache/Albums/{albumId}/profile.json                       album profile
+    //   MediaCache/Albums/{albumId}/Extras/{name}.jpg                  thumb, back, cdart, spine, 3D ...
+    // (every .jpg has a matching .palette.json next to it)
+    partial class MediaCacheManager
+    {
+        private async Task<StorageFolder> GetArtistExtrasFolderAsync(string artistId)
+        {
+            return await (await GetArtistFolderAsync(artistId))
+                .CreateFolderAsync("Extras", CreationCollisionOption.OpenIfExists);
+        }
+
+        private async Task<StorageFolder> GetAlbumExtrasFolderAsync(string albumId)
+        {
+            return await (await GetAlbumFolderAsync(albumId))
+                .CreateFolderAsync("Extras", CreationCollisionOption.OpenIfExists);
+        }
+
+        // =====================================================================
+        // Named images (logo, banner, back cover, cd art ...)
+        // =====================================================================
+
+        private async Task SaveNamedArtworkAsync(StorageFolder folder, string name, MediaArtwork artwork)
+        {
+            if (folder == null || artwork == null || artwork.ImageBytes == null)
+                return;
+
+            StorageFile imageFile = await folder.CreateFileAsync(
+                name + ".jpg", CreationCollisionOption.ReplaceExisting);
+
+            await FileIO.WriteBytesAsync(imageFile, artwork.ImageBytes);
+
+            var model = new PaletteCacheModel
+            {
+                A = artwork.Palette.A,
+                R = artwork.Palette.R,
+                G = artwork.Palette.G,
+                B = artwork.Palette.B
+            };
+
+            StorageFile paletteFile = await folder.CreateFileAsync(
+                name + ".palette.json", CreationCollisionOption.ReplaceExisting);
+
+            await FileIO.WriteTextAsync(paletteFile, JsonConvert.SerializeObject(model));
+        }
+
+        private async Task<MediaArtwork> LoadNamedArtworkAsync(StorageFolder folder, string name, string cacheKey)
+        {
+            if (memoryCache.TryGetValue(cacheKey, out MediaArtwork cached))
+                return cached;
+
+            try
+            {
+                IStorageItem imageItem = await folder.TryGetItemAsync(name + ".jpg");
+                IStorageItem paletteItem = await folder.TryGetItemAsync(name + ".palette.json");
+
+                if (!(imageItem is StorageFile imageFile) || !(paletteItem is StorageFile paletteFile))
+                    return null;
+
+                IBuffer buffer = await FileIO.ReadBufferAsync(imageFile);
+
+                byte[] bytes = new byte[buffer.Length];
+                DataReader.FromBuffer(buffer).ReadBytes(bytes);
+
+                var model = JsonConvert.DeserializeObject<PaletteCacheModel>(
+                    await FileIO.ReadTextAsync(paletteFile));
+
+                var stream = new InMemoryRandomAccessStream();
+                await stream.WriteAsync(buffer);
+                stream.Seek(0);
+
+                var bitmap = await BitmapFromStreamAsync(stream);
+
+                var artwork = new MediaArtwork
+                {
+                    Image = bitmap,
+                    ImageBytes = bytes,
+                    Palette = Color.FromArgb(model.A, model.R, model.G, model.B)
+                };
+
+                memoryCache[cacheKey] = artwork;
+                return artwork;
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("LoadNamedArtworkAsync failed for " + name + ": " + e);
+                return null;
+            }
+        }
+
+        public async Task SaveArtistImageAsync(string artistId, string name, MediaArtwork artwork)
+        {
+            memoryCache["artist_" + artistId + "_" + name] = artwork;
+            await SaveNamedArtworkAsync(await GetArtistExtrasFolderAsync(artistId), name, artwork);
+        }
+
+        public async Task<MediaArtwork> LoadArtistImageAsync(string artistId, string name)
+        {
+            return await LoadNamedArtworkAsync(
+                await GetArtistExtrasFolderAsync(artistId), name, "artist_" + artistId + "_" + name);
+        }
+
+        public async Task SaveAlbumImageAsync(string albumId, string name, MediaArtwork artwork)
+        {
+            memoryCache["album_" + albumId + "_" + name] = artwork;
+            await SaveNamedArtworkAsync(await GetAlbumExtrasFolderAsync(albumId), name, artwork);
+        }
+
+        public async Task<MediaArtwork> LoadAlbumImageAsync(string albumId, string name)
+        {
+            return await LoadNamedArtworkAsync(
+                await GetAlbumExtrasFolderAsync(albumId), name, "album_" + albumId + "_" + name);
+        }
+
+        // One slideshow picture by slot (the bulk loader returns them all and loses the slot numbers).
+        public async Task<MediaArtwork> LoadArtistSlideshowArtworkAsync(string artistId, int index)
+        {
+            try
+            {
+                StorageFolder folder = await GetArtistImagesFolderAsync(artistId);
+
+                if (await folder.TryGetItemAsync($"{index}.jpg") == null ||
+                    await folder.TryGetItemAsync($"{index}.palette.json") == null)
+                    return null;
+
+                return await LoadIndexedArtworkAsync(folder, index);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("LoadArtistSlideshowArtworkAsync failed: " + e);
+                return null;
+            }
+        }
+
+        // =====================================================================
+        // Album profile (TheAudioDB JSON)
+        // =====================================================================
+
+        public async Task SaveAlbumProfileJsonAsync(string albumId, string json)
+        {
+            if (string.IsNullOrWhiteSpace(json))
+                return;
+
+            try
+            {
+                StorageFolder folder = await GetAlbumFolderAsync(albumId);
+
+                StorageFile file = await folder.CreateFileAsync(
+                    "profile.json", CreationCollisionOption.ReplaceExisting);
+
+                await FileIO.WriteTextAsync(file, json);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("SaveAlbumProfileJsonAsync failed: " + e);
+            }
+        }
+
+        public async Task<(string Json, bool IsStale)> LoadAlbumProfileJsonAsync(string albumId, TimeSpan maxAge)
+        {
+            try
+            {
+                StorageFolder folder = await GetAlbumFolderAsync(albumId);
+
+                IStorageItem item = await folder.TryGetItemAsync("profile.json");
+
+                if (!(item is StorageFile file))
+                    return (null, false);
+
+                string json = await FileIO.ReadTextAsync(file);
+
+                if (string.IsNullOrWhiteSpace(json))
+                    return (null, false);
+
+                var properties = await file.GetBasicPropertiesAsync();
+
+                return (json, DateTimeOffset.UtcNow - properties.DateModified > maxAge);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("LoadAlbumProfileJsonAsync failed: " + e);
+                return (null, false);
+            }
+        }
+
+        public async Task ClearAlbumProfileAsync(string albumId)
+        {
+            try
+            {
+                StorageFolder folder = await GetAlbumFolderAsync(albumId);
+
+                IStorageItem item = await folder.TryGetItemAsync("profile.json");
+
+                if (item != null)
+                    await item.DeleteAsync(StorageDeleteOption.PermanentDelete);
+            }
+            catch (Exception e)
+            {
+                Debug.WriteLine("ClearAlbumProfileAsync failed: " + e);
             }
         }
     }

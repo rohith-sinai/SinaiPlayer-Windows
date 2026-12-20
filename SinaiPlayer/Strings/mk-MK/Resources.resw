@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+  <value>Додај</value>
+</data>
+<data name="AddToPlaylist" xml:space="preserve">
+  <value>Додај во плејлиста</value>
+</data>
+<data name="Album" xml:space="preserve">
+  <value>Албум</value>
+</data>
+<data name="AlbumInfoEditor" xml:space="preserve">
+  <value>Уредувач на информации за албумот</value>
+</data>
+<data name="Albums" xml:space="preserve">
+  <value>Албуми</value>
+</data>
+<data name="Artist" xml:space="preserve">
+  <value>Изведувач</value>
+</data>
+<data name="Artists" xml:space="preserve">
+  <value>Изведувачи</value>
+</data>
+<data name="Back" xml:space="preserve">
+  <value>Назад</value>
+</data>
+<data name="Cancel" xml:space="preserve">
+  <value>Откажи</value>
+</data>
+<data name="Close" xml:space="preserve">
+  <value>Затвори</value>
+</data>
+<data name="CreatePlaylist" xml:space="preserve">
+  <value>Креирај плејлиста</value>
+</data>
+<data name="DateAdded" xml:space="preserve">
+  <value>Датум на додавање</value>
+</data>
+<data name="Delete" xml:space="preserve">
+  <value>Избриши</value>
+</data>
+<data name="Done" xml:space="preserve">
+  <value>Готово</value>
+</data>
+<data name="Edit" xml:space="preserve">
+  <value>Уреди</value>
+</data>
+<data name="ItemMissingDialogMessage" xml:space="preserve">
+  <value>{0} што се обидувате да го отворите недостасува или е трајно избришано.</value>
+</data>
+<data name="Info" xml:space="preserve">
+  <value>Информации</value>
+</data>
+<data name="Last" xml:space="preserve">
+  <value>Последно</value>
+</data>
+<data name="Music" xml:space="preserve">
+  <value>Музика</value>
+</data>
+<data name="NewPlaylist" xml:space="preserve">
+  <value>Нова плејлиста</value>
+</data>
+<data name="Next" xml:space="preserve">
+  <value>Следно</value>
+</data>
+<data name="Now" xml:space="preserve">
+  <value>Сега</value>
+</data>
+<data name="NowPlaying" xml:space="preserve">
+  <value>Се репродуцира</value>
+</data>
+<data name="Pause" xml:space="preserve">
+  <value>Паузирај</value>
+</data>
+<data name="Play" xml:space="preserve">
+  <value>Репродуцирај</value>
+</data>
+<data name="Playlists" xml:space="preserve">
+  <value>Плејлисти</value>
+</data>
+<data name="Previous" xml:space="preserve">
+  <value>Претходно</value>
+</data>
+<data name="ReleaseYear" xml:space="preserve">
+  <value>Година на издавање</value>
+</data>
+<data name="Remove" xml:space="preserve">
+  <value>Отстрани</value>
+</data>
+<data name="RemoveFromPlaylist" xml:space="preserve">
+  <value>Отстрани од плејлистата</value>
+</data>
+<data name="Repeat" xml:space="preserve">
+  <value>Повторување</value>
+</data>
+<data name="RepeatNone" xml:space="preserve">
+  <value>Без повторување</value>
+</data>
+<data name="RepeatOff" xml:space="preserve">
+  <value>Повторувањето е исклучено</value>
+</data>
+<data name="RepeatOn" xml:space="preserve">
+  <value>Повторувањето е вклучено</value>
+</data>
+<data name="RepeatOne" xml:space="preserve">
+  <value>Повтори една песна</value>
+</data>
+<data name="Save" xml:space="preserve">
+  <value>Зачувај</value>
+</data>
+<data name="SaveQueue" xml:space="preserve">
+  <value>Зачувај ја редицата</value>
+</data>
+<data name="Search" xml:space="preserve">
+  <value>Пребарај</value>
+</data>
+<data name="SelectOrder" xml:space="preserve">
+  <value>Избери редослед</value>
+</data>
+<data name="Settings" xml:space="preserve">
+  <value>Поставки</value>
+</data>
+<data name="ShowAlbum" xml:space="preserve">
+  <value>Прикажи албум</value>
+</data>
+<data name="ShowArtist" xml:space="preserve">
+  <value>Прикажи изведувач</value>
+</data>
+<data name="Shuffle" xml:space="preserve">
+  <value>Случаен редослед</value>
+</data>
+<data name="ShuffleAll" xml:space="preserve">
+  <value>Репродуцирај сè по случаен редослед</value>
+</data>
+<data name="Song" xml:space="preserve">
+  <value>Песна</value>
+</data>
+<data name="SongInfo" xml:space="preserve">
+  <value>Информации за песната</value>
+</data>
+<data name="SongInfoEditor" xml:space="preserve">
+  <value>Уредувач на информации за песната</value>
+</data>
+<data name="Songs" xml:space="preserve">
+  <value>Песни</value>
+</data>
+<data name="SortBy" xml:space="preserve">
+  <value>Подреди според</value>
+</data>
+<data name="Speed" xml:space="preserve">
+  <value>Брзина</value>
+</data>
+<data name="Stop" xml:space="preserve">
+  <value>Стоп</value>
+</data>
+<data name="Title" xml:space="preserve">
+  <value>Наслов</value>
+</data>
+<data name="VideoInfo" xml:space="preserve">
+  <value>Информации за видеото</value>
+</data>
+<data name="Videos" xml:space="preserve">
+  <value>Видеа</value>
+</data>
+<data name="ItemMissingDialogTitle" xml:space="preserve">
+  <value>Не може да се пронајде</value>
+</data>
+<data name="DeleteDialogTitle" xml:space="preserve">
+  <value>Избриши {0}</value>
+</data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve">
+  <value>Дали уживате во Sinai Player?</value>
+</data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve">
+  <value>Sinai Player целосно се финансира од донациите што ги добиваме од нашите обожаватели. Ако уживате во користењето на оваа апликација, поддржете нè со мала донација. Тоа ни помага да ги покриеме трошоците за серверите, постојано да развиваме нови функции и да ви овозможиме користење на апликацијата без реклами.</value>
+</data>
+<data name="Donate" xml:space="preserve">
+  <value>Донирај</value>
+</data>
+<data name="RateUs" xml:space="preserve">
+  <value>Оцени нè</value>
+</data>
+<data name="Later" xml:space="preserve">
+  <value>Подоцна</value>
+</data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve">
+  <value>Профил на развивачот</value>
+</data>
+<data name="Position" xml:space="preserve">
+  <value>Позиција</value>
+</data>
+<data name="Index" xml:space="preserve">
+  <value>Индекс</value>
+</data>
+<data name="SongArtist" xml:space="preserve">
+  <value>Изведувач на песната</value>
+</data>
+<data name="AlbumArtist" xml:space="preserve">
+  <value>Изведувач на албумот</value>
+</data>
+<data name="Genre" xml:space="preserve">
+  <value>Жанр</value>
+</data>
+<data name="Composer" xml:space="preserve">
+  <value>Композитор</value>
+</data>
+<data name="Genres" xml:space="preserve">
+  <value>Жанрови</value>
+</data>
+<data name="Composers" xml:space="preserve">
+  <value>Композитори</value>
+</data>
+<data name="Unknown" xml:space="preserve">
+  <value>Непознато</value>
+</data>
+<data name="DontShowThisAgain" xml:space="preserve">
+  <value>Не прикажувај го ова повторно</value>
+</data>
+<data name="SongNumber" xml:space="preserve">
+  <value>Број на песна</value>
+</data>
+<data name="Format" xml:space="preserve">
+  <value>Формат</value>
+</data>
+<data name="FileSize" xml:space="preserve">
+  <value>Големина на датотеката</value>
+</data>
+<data name="BitRate" xml:space="preserve">
+  <value>Бит-стапка</value>
+</data>
+<data name="FileLocation" xml:space="preserve">
+  <value>Локација на датотеката</value>
+</data>
+<data name="File" xml:space="preserve">
+  <value>Датотека</value>
+</data>
+<data name="Folder" xml:space="preserve">
+  <value>Папка</value>
+</data>
+<data name="Folders" xml:space="preserve">
+  <value>Папки</value>
+</data>
+<data name="ShowInFolder" xml:space="preserve">
+  <value>Прикажи во папката</value>
+</data>
+<data name="Duration" xml:space="preserve">
+  <value>Времетраење</value>
+</data>
+<data name="UnknownArtist" xml:space="preserve">
+  <value>Непознат изведувач</value>
+</data>
+<data name="UnknownAlbum" xml:space="preserve">
+  <value>Непознат албум</value>
+</data>
+<data name="AppName" xml:space="preserve">
+  <value>Sinai Player</value>
+</data>
+<data name="DeveloperName" xml:space="preserve">
+  <value>Rohith Sinai</value>
+</data>
+<data name="Version" xml:space="preserve">
+  <value>Верзија</value>
+</data>
+<data name="DeveloperProfile" xml:space="preserve">
+  <value>Профил на развивачот</value>
+</data>
+<data name="OpenSourceLicenses" xml:space="preserve">
+  <value>Лиценци за отворен код</value>
+</data>
+<data name="PrivacyPolicy" xml:space="preserve">
+  <value>Политика за приватност</value>
+</data>
+<data name="SendFeedback" xml:space="preserve">
+  <value>Испрати повратни информации</value>
+</data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve">
+  <value>© 2026. Сите права се задржани.</value>
+</data>
+<data name="About" xml:space="preserve">
+  <value>За апликацијата</value>
+</data>
+<data name="General" xml:space="preserve">
+  <value>Општо</value>
+</data>
+<data name="Metadata" xml:space="preserve">
+  <value>Метаподатоци</value>
+</data>
+<data name="Light" xml:space="preserve">
+  <value>Светла</value>
+</data>
+<data name="Dark" xml:space="preserve">
+  <value>Темна</value>
+</data>
+<data name="System" xml:space="preserve">
+  <value>Системска</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+  <value>Прикажувај анимирани слики од изведувачот додека се репродуцира песна</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+  <value>Преземај слики за музиката и други информации од интернет</value>
+</data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve">
+  <value>Режим на тема</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+  <value>Медиумски папки</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+  <value>Изберете каде да се пребаруваат музички и видео датотеки</value>
+</data>
+<data name="AddFolder" xml:space="preserve">
+  <value>Додај папка</value>
+</data>
+<data name="DeletedFile" xml:space="preserve">
+  <value>Избришана датотека</value>
+</data>
+<data name="UnTitled" xml:space="preserve">
+  <value>Без наслов {0}</value>
+</data>
+<data name="Item" xml:space="preserve">
+  <value>Ставка</value>
+</data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve">
+  <value>Нема песни или видеа</value>
+</data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve">
+  <value>Оваа ставка {0} '{1}' ќе биде трајно избришана од вашиот уред</value>
+</data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve">
+  <value>{0} ќе бидат трајно избришани од вашиот уред</value>
+</data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve">
+  <value>Овие датотеки ќе бидат трајно избришани од вашиот уред</value>
+</data>
+<data name="SearchResultsHeader" xml:space="preserve">
+  <value>Резултати за „{0}“</value>
+</data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve">
+  <value>Избриши плејлиста</value>
+</data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve">
+  <value>Оваа плејлиста '{0}' ќе биде избришана</value>
+</data>
+<data name="PlaylistInfoEditor" xml:space="preserve">
+  <value>Уредувач на информации за плејлистата</value>
+</data>
+<data name="Modify" xml:space="preserve">
+  <value>Измени</value>
+</data>
+<data name="Video" xml:space="preserve">
+  <value>Видео</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+  <value>'{0}' ќе биде отстрането од оваа плејлиста</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+  <value>Отстрани од {0}</value>
+</data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve">
+  <value>Отстрани папка</value>
+</data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve">
+  <value>Отстрани ја папката "{0}" од скенирањето медиумски датотеки</value>
+</data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve">
+  <value>Офлајн колекција</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+  <value>Изберете ги папките што ги содржат вашите медиуми и создадете лична библиотека</value>
+</data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+  <value>Впечатливо искуство</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+  <value>Обезбедува метаподатоци за дигитално купените, рипуваните CD-а или преземените медиуми</value>
+</data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+  <value>Квалитет без загуби</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+  <value>Поддржува широк опсег на аудио и видео формати и ги репродуцира непречено</value>
+</data>
+<data name="IntroPageHeading" xml:space="preserve">
+  <value>Добредојдовте во Sinai Player</value>
+</data>
+<data name="Continue" xml:space="preserve">
+  <value>Продолжи</value>
+</data>
+<data name="QueueList" xml:space="preserve">
+  <value>Листа на чекање</value>
+</data>
+<data name="EmptyViewTitle" xml:space="preserve">
+  <value>Не е пронајдено ништо</value>
+</data>
+<data name="EmptyViewSubTitle" xml:space="preserve">
+  <value>Изгледа дека во избраните папки не се пронајдени {0}. Изберете друга папка</value>
+</data>
+<data name="ImportFolders" xml:space="preserve">
+  <value>Увези папки</value>
+</data>
+<data name="AddingItems" xml:space="preserve">
+  <value>Се додаваат ставки ({0}/{1})</value>
+</data>
+<data name="RemovingItems" xml:space="preserve">
+  <value>Се отстрануваат ставки ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems" xml:space="preserve">
+  <value>Се проверува дали има нови ставки</value>
+</data>
+<data name="AddedItems" xml:space="preserve">
+  <value>Додадени се {0} ставки</value>
+</data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve">
+  <value>Нема плејлисти</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+  <value>Плејлистите што сте ги креирале ќе се појават тука</value>
+</data>
+<data name="RemovedItems" xml:space="preserve">
+  <value>Отстранети се {0} ставки</value>
+</data>
+</root>

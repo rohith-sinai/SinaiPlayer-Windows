@@ -35,6 +35,7 @@ namespace SinaiPlayer.Lib.UI.Lists
     nameof(ZoomedOutItems), typeof(IObservableVector<object>), typeof(SongsGroupedListView),
     new PropertyMetadata(null));
 
+
         public ICollectionView Items
         {
             get => (ICollectionView)GetValue(ItemsProperty);
@@ -53,31 +54,31 @@ namespace SinaiPlayer.Lib.UI.Lists
         }
         private async void SongAdapter_ItemClickEvent(object sender, SongViewModel vm)
         {
-            if (vm is null)
-                return;
+            var song = vm?.Item;
+            if (song is null) return;
 
-            var song = vm.Item;
+            var groups = Items?.CollectionGroups;
+            if (groups is null) return;
 
-            if (song is null)
-                return;
+            var vms = new List<SongViewModel>();
+            foreach (object groupObj in groups)
+            {
+                var group = groupObj as ICollectionViewGroup;
+                if (group == null) continue;
 
-            if (Items?.CollectionGroups is null)
-                return;
+                foreach (object item in group.GroupItems)
+                {
+                    if (item is SongViewModel svm && svm.Item != null)
+                        vms.Add(svm);
+                }
+            }
 
-            var songs = Items.CollectionGroups
-                    .Cast<ICollectionViewGroup>()
-                    .SelectMany(g => g.GroupItems)
-                    .OfType<SongViewModel>()
-                    .Where(s => s.Item != null)
-                    .Select(s => s.Item)
-                    .ToList();
+            if (vms.Count == 0) return;
 
-            if (songs is null || songs.Count == 0)
-                return;
-
+            var songs = vms.Select(s => s.Item).ToList();
             int index = songs.FindIndex(x => x.Id == song.Id);
-            if (index < 0)
-                return;
+            if (index < 0) return;
+
             await Player.SetQueueAsync(songs, index);
         }
     }

@@ -3,11 +3,13 @@ using Windows.UI.Xaml.Media.Imaging;
 using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Helpers;
 using SinaiPlayer.Lib.Models;
-using SinaiPlayer.Lib.Services;
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Services; 
 using System; 
 using System.ComponentModel; 
-using System.Threading.Tasks; 
+using System.Threading.Tasks;
+using System.Diagnostics;
+using SinaiPlayer.Lib.Utils;
+using SinaiPlayer.Lib.Services.Requests;
 
 namespace SinaiPlayer.Lib.UI.ViewModels
 {
@@ -25,6 +27,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
             UpdatePreviousNextButtonVisibility();
             UpdateRepeatModeIcon();
             UpdateCurrentMedia();
+            UpdateVolumeIcon();
         }
 
         private void ScreenSizeChanged(object sender, EventArgs e)
@@ -237,6 +240,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
         }
 
         private string volumeIcon = "\uE995";
+
         public string VolumeIcon
         {
             get => volumeIcon;
@@ -405,13 +409,18 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
         private void UpdateVolumeIcon()
         {
-            if (Player.Volume == 0)
+            var vol = PreferenceUtils.GetVolume() / 100;
+
+            VolumeHintBarVisibility = Player.Volume == 0 ? Visibility.Collapsed : Visibility.Visible;
+            Notify(nameof(VolumeHintBarVisibility));
+
+            if (Player.Volume == 0) 
                 VolumeIcon = "\uE74F";
-            else if (Player.Volume > 0 && Player.Volume < 30)
+            else if (vol > 0 && vol < 0.3)
                 VolumeIcon = "\uE993";
-            else if (Player.Volume > 30 && Player.Volume < 60)
+            else if (vol > 0.3 && vol < 0.6)
                 VolumeIcon = "\uE994";
-            else if (Player.Volume > 60)
+            else if (vol > 0.6)
                 VolumeIcon = "\uE995";
         }
     }

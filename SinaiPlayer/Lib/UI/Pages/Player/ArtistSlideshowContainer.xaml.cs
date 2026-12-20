@@ -31,19 +31,21 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
     public sealed partial class ArtistSlideshowContainer : UserControl
     {
         // MARK: - Timing
-        private const double DisplayDuration = 30; // seconds - one image's full zoom, 1.0 -> 1.5
-        private const double FadeDuration = 5;     // seconds - crossfade (image opacity + palette color)
+        private const double DisplayDuration = 15; // seconds - one image's full zoom, 1.0 -> 1.5
+        private const double FadeDuration = 2;     // seconds - crossfade (image opacity + palette color)
 
         // How long a "current" image displays solo before the next crossfade
         // begins - same relative point as the Swift version's
         // (displayDuration - transitionDuration * 0.5).
-        private const double Period = DisplayDuration - (FadeDuration * 0.5);
+
+        //private const double Period = DisplayDuration - (FadeDuration * 0.3);
+        private const double Period = DisplayDuration - FadeDuration;
 
         private const double StartScale = 1.0;
         private const double EndScale = 1.2;
 
         // Peak Gaussian blur (px) applied to the outgoing image while it fades out.
-        private const float MaxBlurAmount = 20f;
+        private const float MaxBlurAmount = 16f;
 
         // The blur only ramps up during the final stretch of the fade, not the
         // whole thing - image stays sharp for the first part of the crossfade,

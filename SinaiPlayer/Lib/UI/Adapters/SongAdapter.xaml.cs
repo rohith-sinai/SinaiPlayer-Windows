@@ -84,6 +84,13 @@ namespace SinaiPlayer.Lib.UI.Adapters
                     : Visibility.Collapsed;
             }
 
+            if(ArtworkContainer != null)
+            {
+                ArtworkContainer.Visibility = showIndex
+                    ? Visibility.Collapsed
+                    : Visibility.Visible;
+            }
+
             if (DataContext is SongViewModel vm)
             {
                 GridColumnDefination3String = showIndex
@@ -161,11 +168,16 @@ namespace SinaiPlayer.Lib.UI.Adapters
 
         }
 
-        private void Adapter_DataContextChanged(FrameworkElement sender, DataContextChangedEventArgs args)
+        private async void Adapter_DataContextChanged(FrameworkElement sender, DataContextChangedEventArgs args)
         {
             UpdateIndexVisibility();
             Bindings.Update();
             UpdateTextColors();
+
+            if (DataContext is SongViewModel vm)
+            {
+                await vm.LoadArtworkAsync();
+            }
         }
 
         private void Item_PointerEntered(object sender, PointerRoutedEventArgs e)

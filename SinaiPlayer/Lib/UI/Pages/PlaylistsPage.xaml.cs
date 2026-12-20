@@ -1,16 +1,11 @@
-using Windows.UI.Xaml;
-using Windows.UI.Xaml.Controls;
-using Windows.UI.Xaml.Controls.Primitives;
-using Windows.UI.Xaml.Data;
-using Windows.UI.Xaml.Input;
-using Windows.UI.Xaml.Media;
-using Windows.UI.Xaml.Navigation;
 using SinaiPlayer.Lib.Dialogs;
 using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Helpers;
+using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Repos;
 using SinaiPlayer.Lib.UI.ViewModels;
 using SinaiPlayer.Lib.Utils;
+using SinaiPlayer.Lib.Utils.Groups;
 using System;
 using System.Collections.Generic;
 using System.Collections.Specialized;
@@ -19,6 +14,13 @@ using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using Windows.UI.Xaml;
+using Windows.UI.Xaml.Controls;
+using Windows.UI.Xaml.Controls.Primitives;
+using Windows.UI.Xaml.Data;
+using Windows.UI.Xaml.Input;
+using Windows.UI.Xaml.Media;
+using Windows.UI.Xaml.Navigation;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -140,7 +142,7 @@ namespace SinaiPlayer.Lib.UI.Pages
             }
         }
 
-        private static List<GroupInfoCollection<PlaylistViewModel>> BuildGroups(List<PlaylistViewModel> videos, SortOption option)
+        private static List<PlaylistGroup> BuildGroups(List<PlaylistViewModel> playlists, SortOption option)
         {
             Func<PlaylistViewModel, string> keySelector;
             Comparison<string> keyComparer;
@@ -154,15 +156,12 @@ namespace SinaiPlayer.Lib.UI.Pages
                     break;
             }
 
-            var groups = videos
+            var groups = playlists
                 .GroupBy(keySelector)
-                .Select(g => new GroupInfoCollection<PlaylistViewModel>(
-                    g.Key,
-                    g.OrderBy(vm => vm.Name, StringComparer.OrdinalIgnoreCase)))
+                .Select(g => new PlaylistGroup(g.Key, g.OrderBy(vm => vm.Title, StringComparer.OrdinalIgnoreCase)))
                 .ToList();
 
             groups.Sort((a, b) => keyComparer((string)a.Key, (string)b.Key));
-
             return groups;
         }
 

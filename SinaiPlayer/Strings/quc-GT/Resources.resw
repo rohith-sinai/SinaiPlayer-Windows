@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>Tz'aqatisaj</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>Tz'aqatisaj pa ri cholb'al b'ix</value></data>
+<data name="Album" xml:space="preserve"><value>Album</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>Jalwachij ri retal ri album</value></data>
+<data name="Albums" xml:space="preserve"><value>Albums</value></data>
+<data name="Artist" xml:space="preserve"><value>B'ixanel</value></data>
+<data name="Artists" xml:space="preserve"><value>B'ixanelab'</value></data>
+<data name="Back" xml:space="preserve"><value>Chikaj</value></data>
+<data name="Cancel" xml:space="preserve"><value>Q'at</value></data>
+<data name="Close" xml:space="preserve"><value>Tz'apij</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>Yak cholb'al b'ix</value></data>
+<data name="DateAdded" xml:space="preserve"><value>Q'ij xya' wi</value></data>
+<data name="Delete" xml:space="preserve"><value>Jasuj</value></data>
+<data name="Done" xml:space="preserve"><value>Xk'is</value></data>
+<data name="Edit" xml:space="preserve"><value>Jalwachij</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>Ri {0} kab'an uchapik man k'o ta chik o xesax wi kanoq.</value></data>
+<data name="Info" xml:space="preserve"><value>Eta'mab'al</value></data>
+<data name="Last" xml:space="preserve"><value>Ruk'isib'al</value></data>
+<data name="Music" xml:space="preserve"><value>B'ix</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>K'ak'a' cholb'al b'ix</value></data>
+<data name="Next" xml:space="preserve"><value>Jun chik</value></data>
+<data name="Now" xml:space="preserve"><value>Wakami</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>Wakami kab'ixoj</value></data>
+<data name="Pause" xml:space="preserve"><value>Jub'iq' taq'ataj</value></data>
+<data name="Play" xml:space="preserve"><value>B'ixoj</value></data>
+<data name="Playlists" xml:space="preserve"><value>Cholb'al b'ix</value></data>
+<data name="Previous" xml:space="preserve"><value>Ri xk'owik</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>Junab' xel wi</value></data>
+<data name="Remove" xml:space="preserve"><value>Elsan</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>Elsan pa ri cholb'al b'ix</value></data>
+<data name="Repeat" xml:space="preserve"><value>Kamulij</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>Majun kamulixik</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>Kamulixik chupun</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>Kamulixik tz'aqatisan</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>Kamulij jun b'ix</value></data>
+<data name="Save" xml:space="preserve"><value>Yak</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>Yak ri cholb'al</value></data>
+<data name="Search" xml:space="preserve"><value>Kanuk'uj</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>Cha' ri cholaj</value></data>
+<data name="Settings" xml:space="preserve"><value>Cholb'al nuk'ulem</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>K'ut ri album</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>K'ut ri b'ixanel</value></data>
+<data name="Shuffle" xml:space="preserve"><value>Jalwachij ri cholaj</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>Jalwachij ronojel ri cholaj</value></data>
+<data name="Song" xml:space="preserve"><value>B'ix</value></data>
+<data name="SongInfo" xml:space="preserve"><value>Retal ri b'ix</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>Jalwachij retal ri b'ix</value></data>
+<data name="Songs" xml:space="preserve"><value>B'ix</value></data>
+<data name="SortBy" xml:space="preserve"><value>Cholaj rik'in</value></data>
+<data name="Speed" xml:space="preserve"><value>Aninaqil</value></data>
+<data name="Stop" xml:space="preserve"><value>Q'at</value></data>
+<data name="Title" xml:space="preserve"><value>B'i'aj</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>Retal ri video</value></data>
+<data name="Videos" xml:space="preserve"><value>Videos</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Man xil ta ri wach</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>Jasuj {0}</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>To'onik rech Sinai Player</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player k'o pa ri to'onik kaya' kumal ri qach'awenelab'. We kawaj kab'ano usik'ixik we app, ta to'oj qa rik'in jun ko'lik to'onik. Ri' kato'onik rech kqato' ri rajil ri qaserver, kqatz'ib'aj k'ak'a' taq b'anikil junmul chik, xuquje' kaya' chawe jun app man k'o ta chi taq k'ayij.</value></data>
+<data name="Donate" xml:space="preserve"><value>Ya' to'onik</value></data>
+<data name="RateUs" xml:space="preserve"><value>Ya' q'ijilal chaqe</value></data>
+<data name="Later" xml:space="preserve"><value>Chwe'k</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Retal ri b'anonel</value></data>
+<data name="Position" xml:space="preserve"><value>Ub'anik</value></data>
+<data name="Index" xml:space="preserve"><value>Cholb'al</value></data>
+<data name="SongArtist" xml:space="preserve"><value>B'ixanel rech ri b'ix</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>B'ixanel rech ri album</value></data>
+<data name="Genre" xml:space="preserve"><value>Ruwach b'ix</value></data>
+<data name="Composer" xml:space="preserve"><value>Tz'ib'anel rech b'ix</value></data>
+<data name="Genres" xml:space="preserve"><value>Ruwach b'ix</value></data>
+<data name="Composers" xml:space="preserve"><value>Tz'ib'anelab' rech b'ix</value></data>
+<data name="Unknown" xml:space="preserve"><value>Man etamatal ta</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>Man k'ut chik wa' we</value></data>
+<data name="SongNumber" xml:space="preserve"><value>Rajilab'al ri b'ix</value></data>
+<data name="Format" xml:space="preserve"><value>Ruwach</value></data>
+<data name="FileSize" xml:space="preserve"><value>Rajilab'al uwi' ri yakb'al</value></data>
+<data name="BitRate" xml:space="preserve"><value>Aninaqilal rech bit</value></data>
+<data name="FileLocation" xml:space="preserve"><value>Ucholaj ri yakb'al</value></data>
+<data name="File" xml:space="preserve"><value>Yakb'al</value></data>
+<data name="Folder" xml:space="preserve"><value>Molaj</value></data>
+<data name="Folders" xml:space="preserve"><value>Molaj</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>K'ut pa ri molaj</value></data>
+<data name="Duration" xml:space="preserve"><value>Uq'ijul</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>B'ixanel man etamatal ta</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>Album man etamatal ta</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>Ruwach</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>Retal ri b'anonel</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>Ya'ik taq b'anikil rech k'utunem</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>Ucholajil awachal</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>Ta taq ri atzij</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Ronojel ri taqanik e k'olik.</value></data>
+<data name="About" xml:space="preserve"><value>Chrij</value></data>
+<data name="General" xml:space="preserve"><value>Chijun</value></data>
+<data name="Metadata" xml:space="preserve"><value>Retal taq tzij</value></data>
+<data name="Light" xml:space="preserve"><value>Saq</value></data>
+<data name="Dark" xml:space="preserve"><value>Q'equ'm</value></data>
+<data name="System" xml:space="preserve"><value>Sistema</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>K'utunik rech taq wachib'al rech b'ixanel</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>K'amow retal taq tzij</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Ruwach ri app</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Molaj rech taq ch'awem</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Cha' ri molaj rech kanuk'ux taq yakb'al rech ch'awem.</value></data>
+<data name="AddFolder" xml:space="preserve"><value>Tz'aqatisaj jun molaj</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>Yakb'al xesaxik</value></data>
+<data name="UnTitled" xml:space="preserve"><value>Majun b'i'aj {0}</value></data>
+<data name="Item" xml:space="preserve"><value>Wach</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Majun b'ix k'o pa we cholb'al b'ix.</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>We {0} '{1}' xesax kanoq pa ri awokik'al.</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} xesax kanoq pa ri awokik'al.</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>We taq yakb'al xesax kanoq pa ri awokik'al.</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>Reta'manik rech "{0}"</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Jasuj ri cholb'al b'ix</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>We cholb'al b'ix '{0}' xesaxik.</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>Jalwachij retal ri cholb'al b'ix</value></data>
+<data name="Modify" xml:space="preserve"><value>Jalwachij</value></data>
+<data name="Video" xml:space="preserve"><value>Video</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Elsan '{0}' pa we cholb'al b'ix</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Elsan pa {0}</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Elsan ri molaj</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Elsan "{0}" pa ri uk'amik taq yakb'al rech ch'awem</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Ab'ixoj ri ab'ix</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Ab'ixoj ri taq ab'ix ajawaxik xuquje' kojawataj rik'in ri amolaj rech b'ix.</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Cholaj ri ab'ix</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Yak ri ab'ix pa jun utz cholaj rik'in taq cholb'al b'ix xuquje' taq molaj.</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Jalwachij ri awetamab'al</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Jalwachij ri rilik xuquje' ri b'anikil rech ri app jas ri kawaj.</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>Utz apetik pa Sinai Player</value></data>
+<data name="Continue" xml:space="preserve"><value>Chawetamaj ub'anik</value></data>
+<data name="QueueList" xml:space="preserve"><value>Cholb'al rech b'ix</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>Majun xilitajik</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>Are chi' man k'o ta {0} xilitaj pa ri taq molaj xacha'. Cha' jun chik.</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>Okisan taq molaj</value></data>
+<data name="AddingItems" xml:space="preserve"><value>Tz'aqatisax taq wach ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>Elsax taq wach ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>Nuk'uxik k'ak'a' taq wach</value></data>
+<data name="AddedItems" xml:space="preserve"><value>Qatz'aqatisan {0} taq wach</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Ri cholb'al b'ix majun k'o wi</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Tz'aqatisaj taq b'ix pa ri cholb'al rech katikib'a' atatab'exik.</value></data>
+<data name="RemovedItems" xml:space="preserve"><value>Qelesan {0} taq wach</value></data>
+</root>

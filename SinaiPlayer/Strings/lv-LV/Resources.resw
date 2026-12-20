@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+<data name="Add" xml:space="preserve">
+    <value>Pievienot</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Pievienot atskaņošanas sarakstam</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albums</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Albuma informācijas redaktors</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albumi</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Izpildītājs</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Izpildītāji</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Atpakaļ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Atcelt</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Aizvērt</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Izveidot atskaņošanas sarakstu</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Pievienošanas datums</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Dzēst</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Gatavs</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Rediģēt</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0}, ko mēģināt atvērt, nav pieejams vai ir neatgriezeniski izdzēsts.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informācija</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Pēdējais</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Mūzika</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Jauns atskaņošanas saraksts</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Nākamais</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Tagad</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Tagad tiek atskaņots</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pauzēt</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Atskaņot</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Atskaņošanas saraksti</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Iepriekšējais</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Izdošanas gads</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Noņemt</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Noņemt no atskaņošanas saraksta</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Atkārtot</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Bez atkārtošanas</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Atkārtošana izslēgta</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Atkārtošana ieslēgta</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Atkārtot vienu</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Saglabāt</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Saglabāt rindu</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Meklēt</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Izvēlēties secību</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Iestatījumi</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Rādīt albumu</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Rādīt izpildītāju</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Atskaņot jauktā secībā</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Atskaņot visu jauktā secībā</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Dziesma</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Dziesmas informācija</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Dziesmas informācijas redaktors</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Dziesmas</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Kārtot pēc</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Ātrums</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Apturēt</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Nosaukums</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Video informācija</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Nevar atrast</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Dzēst {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Vai jums patīk Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player darbību pilnībā nodrošina mūsu fanu ziedojumi. Ja jums patīk lietot šo lietotni, lūdzu, atbalstiet mūs ar nelielu ziedojumu. Tas palīdz segt serveru izmaksas, nepārtraukti veidot jaunas funkcijas un nodrošināt lietotni bez reklāmām.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Ziedot</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Novērtējiet mūs</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Vēlāk</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Izstrādātāja profils</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Pozīcija</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Indekss</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Dziesmas izpildītājs</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Albuma izpildītājs</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Žanrs</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Komponists</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Žanri</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Komponisti</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Nezināms</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Nerādīt vairs</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Dziesmas numurs</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formāts</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Faila lielums</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Bitu pārraides ātrums</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Faila atrašanās vieta</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fails</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Mape</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Mapes</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Rādīt mapē</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Ilgums</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Nezināms izpildītājs</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Nezināms albums</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versija</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Izstrādātāja profils</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Atvērtā pirmkoda licences</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privātuma politika</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Nosūtīt atsauksmes</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Visas tiesības aizsargātas.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Par lietotni</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Vispārīgi</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metadati</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Gaišs</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Tumšs</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistēmas</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Rādīt animētus izpildītāja attēlus dziesmas atskaņošanas laikā</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Ielādēt albumu vākus un citu informāciju no interneta</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Motīva režīms</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Multivides mapes</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Izvēlieties mapes, kurās meklēt mūzikas un video failus</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Pievienot mapi</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Izdzēsts fails</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Bez nosaukuma {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Vienums</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Nav dziesmu vai video</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Šis {0} “{1}” tiks neatgriezeniski izdzēsts no jūsu ierīces</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} tiks neatgriezeniski izdzēsti no jūsu ierīces</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Šie faili tiks neatgriezeniski izdzēsti no jūsu ierīces</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Rezultāti vaicājumam “{0}”</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Dzēst atskaņošanas sarakstu</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Šis atskaņošanas saraksts “{0}” tiks dzēsts</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Atskaņošanas saraksta informācijas redaktors</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Mainīt</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Noņemt “{0}” no šī atskaņošanas saraksta</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Noņemt no {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Noņemt mapi</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Noņemt “{0}” no mapēm, kurās tiek meklēti multivides faili</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Bezsaistes kolekcija</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Izvēlieties mapes, kurās atrodas jūsu multivide, un izveidojiet personīgo bibliotēku</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Iespaidīga pieredze</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Nodrošina metadatus digitāli iegādātai, no CD kopētai vai lejupielādētai multividei</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Bezzudumu kvalitāte</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Atbalsta plašu audio un video formātu klāstu un nodrošina to vienmērīgu atskaņošanu</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Laipni lūdzam Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Turpināt</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Atskaņošanas rinda</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Nekas nav atrasts</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Šķiet, atlasītajās mapēs nav atrasts neviens {0}. Izvēlieties citu mapi</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Importēt mapes</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Vienumu pievienošana ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Vienumu noņemšana ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Tiek meklēti jauni vienumi</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Pievienoti {0} vienumi</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Nav atskaņošanas sarakstu</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Šeit tiks parādīti jūsu izveidotie atskaņošanas saraksti</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Noņemti {0} vienumi</value>
+  </data>
+</root>

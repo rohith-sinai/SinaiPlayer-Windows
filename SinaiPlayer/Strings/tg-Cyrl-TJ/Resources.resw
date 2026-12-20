@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+    <value>Илова кардан</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Ба рӯйхати навозиш илова кардан</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Албом</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Таҳрири маълумоти албом</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Албомҳо</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Иҷрокунанда</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Иҷрокунандагон</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Бозгашт</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Бекор кардан</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Пӯшидан</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Эҷоди рӯйхати навозиш</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Санаи илова</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Нест кардан</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Тайёр</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Таҳрир кардан</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0}, ки шумо кушодан мехоҳед, ёфт нашуд ё ба таври доимӣ нест карда шудааст.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Маълумот</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Охирин</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Мусиқӣ</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Рӯйхати навозиши нав</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Баъдӣ</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Ҳоло</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Ҳоло навохта мешавад</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Таваққуф</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Навохтан</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Рӯйхатҳои навозиш</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Қаблӣ</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Соли нашр</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Хориҷ кардан</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Аз рӯйхати навозиш хориҷ кардан</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Такрор</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Бе такрор</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Такрор хомӯш аст</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Такрор фаъол аст</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Як сурудро такрор кардан</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Захира кардан</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Захира кардани навбати навозиш</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Ҷустуҷӯ</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Интихоби тартиб</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Танзимот</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Намоиши албом</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Намоиши иҷрокунанда</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Навозиши тасодуфӣ</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Ҳамаро ба таври тасодуфӣ навохтан</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Суруд</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Маълумоти суруд</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Таҳрири маълумоти суруд</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Сурудҳо</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Мураттабсозӣ аз рӯйи</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Суръат</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Қатъ кардан</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Ном</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Маълумоти видео</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Видеоҳо</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Унсур ёфт нашуд</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Нест кардани {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Sinai Player-ро дастгирӣ кунед</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player пурра аз ҳисоби хайрияҳои мухлисони мо фаъолият мекунад. Агар истифодаи ин барнома ба шумо писанд бошад, лутфан бо хайрияе хурд моро дастгирӣ кунед. Ин ба мо барои пардохти хароҷоти сервер, таҳияи пайвастаи хусусиятҳои нав ва пешниҳоди таҷрибаи истифодаи барнома бе таблиғ кӯмак мекунад.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Хайрия кардан</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Ба мо баҳо диҳед</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Баъдтар</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Профили таҳиягар</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Мавқеъ</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Индекс</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Иҷрокунандаи суруд</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Иҷрокунандаи албом</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Жанр</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Оҳангсоз</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Жанрҳо</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Оҳангсозон</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Номаълум</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Дигар инро нишон надиҳед</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Рақами суруд</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Андозаи файл</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Суръати бит</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Ҷойгиршавии файл</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Ҷузвдон</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Ҷузвдонҳо</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Дар ҷузвдон нишон додан</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Давомнокӣ</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Иҷрокунандаи номаълум</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Албоми номаълум</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Профили таҳиягар</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Иҷозатномаҳои манбаи кушода</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Сиёсати махфият</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Ирсоли фикру мулоҳиза</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Дар бораи барнома</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Умумӣ</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Метамаълумот</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Равшан</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Торик</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Мувофиқи система</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Намоиши слайдии аксҳои иҷрокунанда</value>
+  </data>
+  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+    <value>Гирифтани метамаълумот</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Ҳолати мавзӯъ</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Ҷузвдонҳои медиа</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Ҷузвдонҳоеро интихоб кунед, ки барои пайдо кардани файлҳои медиа скан карда мешаванд.</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Илова кардани ҷузвдон</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Файли нестшуда</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Беном {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Унсур</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Ин рӯйхати навозиш холӣ аст</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Ин {0} '{1}' аз дастгоҳи шумо ба таври доимӣ нест карда мешавад.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} аз дастгоҳи шумо ба таври доимӣ нест карда мешаванд.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Ин файлҳо аз дастгоҳи шумо ба таври доимӣ нест карда мешаванд.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Натиҷаҳо барои "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Нест кардани рӯйхати навозиш</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Ин рӯйхати навозиши '{0}' нест карда мешавад.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Таҳрири маълумоти рӯйхати навозиш</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Тағйир додан</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>'{0}' аз ин рӯйхати навозиш хориҷ карда мешавад.</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Хориҷ кардан аз {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Хориҷ кардани ҷузвдон</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>"{0}"-ро аз сканкунии файлҳои медиа хориҷ кунед.</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Мусиқии шумо, бо интихоби шумо</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Бо плеери мусиқии содда ва зебо аз маҷмӯаи мусиқии худ лаззат баред.</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Китобхонаи худро ба тартиб дароред</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Сурудҳо, албомҳо ва иҷрокунандагони худро ба осонӣ аз назар гузаронед ва идора кунед.</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Таҷрибаи худро шахсӣ кунед</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Намуди зоҳирӣ ва танзимотро мувофиқи хоҳиши худ тағйир диҳед.</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Хуш омадед ба Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Идома додан</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Навбати навозиш</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Ягон унсур нест</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Чунин ба назар мерасад, ки дар ҷузвдонҳои интихобкардаи шумо ягон {0} ёфт нашуд. Ҷузвдони дигареро интихоб кунед.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Ворид кардани ҷузвдонҳо</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Илова кардани унсурҳо ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Хориҷ кардани унсурҳо ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Санҷиши унсурҳои нав</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>{0} унсур илова карда шуд</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Рӯйхати навозиш холӣ аст</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Барои дидани сурудҳо дар ин ҷо, онҳоро ба ин рӯйхати навозиш илова кунед.</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>{0} унсур хориҷ карда шуд</value>
+  </data>
+</root>

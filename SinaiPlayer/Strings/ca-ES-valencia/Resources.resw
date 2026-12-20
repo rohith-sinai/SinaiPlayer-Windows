@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+	<value>Afegir</value>
+</data>
+<data name="AddToPlaylist" xml:space="preserve">
+	<value>Afegir a la llista de reproducció</value>
+</data>
+<data name="Album" xml:space="preserve">
+	<value>Àlbum</value>
+</data>
+<data name="AlbumInfoEditor" xml:space="preserve">
+	<value>Editor de la informació de l'àlbum</value>
+</data>
+<data name="Albums" xml:space="preserve">
+	<value>Àlbums</value>
+</data>
+<data name="Artist" xml:space="preserve">
+	<value>Artista</value>
+</data>
+<data name="Artists" xml:space="preserve">
+	<value>Artistes</value>
+</data>
+<data name="Back" xml:space="preserve">
+	<value>Arrere</value>
+</data>
+<data name="Cancel" xml:space="preserve">
+	<value>Cancel·lar</value>
+</data>
+<data name="Close" xml:space="preserve">
+	<value>Tancar</value>
+</data>
+<data name="CreatePlaylist" xml:space="preserve">
+	<value>Crear llista de reproducció</value>
+</data>
+<data name="DateAdded" xml:space="preserve">
+	<value>Data d'afegiment</value>
+</data>
+<data name="Delete" xml:space="preserve">
+	<value>Eliminar</value>
+</data>
+<data name="Done" xml:space="preserve">
+	<value>Fet</value>
+</data>
+<data name="Edit" xml:space="preserve">
+	<value>Editar</value>
+</data>
+<data name="ItemMissingDialogMessage" xml:space="preserve">
+	<value>El {0} que intentes obrir no es troba o s'ha eliminat definitivament.</value>
+</data>
+<data name="Info" xml:space="preserve">
+	<value>Informació</value>
+</data>
+<data name="Last" xml:space="preserve">
+	<value>Últim</value>
+</data>
+<data name="Music" xml:space="preserve">
+	<value>Música</value>
+</data>
+<data name="NewPlaylist" xml:space="preserve">
+	<value>Llista de reproducció nova</value>
+</data>
+<data name="Next" xml:space="preserve">
+	<value>Següent</value>
+</data>
+<data name="Now" xml:space="preserve">
+	<value>Ara</value>
+</data>
+<data name="NowPlaying" xml:space="preserve">
+	<value>Reproduint ara</value>
+</data>
+<data name="Pause" xml:space="preserve">
+	<value>Pausa</value>
+</data>
+<data name="Play" xml:space="preserve">
+	<value>Reproduir</value>
+</data>
+<data name="Playlists" xml:space="preserve">
+	<value>Llistes de reproducció</value>
+</data>
+<data name="Previous" xml:space="preserve">
+	<value>Anterior</value>
+</data>
+<data name="ReleaseYear" xml:space="preserve">
+	<value>Any de publicació</value>
+</data>
+<data name="Remove" xml:space="preserve">
+	<value>Llevar</value>
+</data>
+<data name="RemoveFromPlaylist" xml:space="preserve">
+	<value>Llevar de la llista de reproducció</value>
+</data>
+<data name="Repeat" xml:space="preserve">
+	<value>Repetir</value>
+</data>
+<data name="RepeatNone" xml:space="preserve">
+	<value>No repetir</value>
+</data>
+<data name="RepeatOff" xml:space="preserve">
+	<value>Repetició desactivada</value>
+</data>
+<data name="RepeatOn" xml:space="preserve">
+	<value>Repetició activada</value>
+</data>
+<data name="RepeatOne" xml:space="preserve">
+	<value>Repetir una</value>
+</data>
+<data name="Save" xml:space="preserve">
+	<value>Guardar</value>
+</data>
+<data name="SaveQueue" xml:space="preserve">
+	<value>Guardar la cua</value>
+</data>
+<data name="Search" xml:space="preserve">
+	<value>Buscar</value>
+</data>
+<data name="SelectOrder" xml:space="preserve">
+	<value>Seleccionar l'orde</value>
+</data>
+<data name="Settings" xml:space="preserve">
+	<value>Configuració</value>
+</data>
+<data name="ShowAlbum" xml:space="preserve">
+	<value>Mostrar l'àlbum</value>
+</data>
+<data name="ShowArtist" xml:space="preserve">
+	<value>Mostrar l'artista</value>
+</data>
+<data name="Shuffle" xml:space="preserve">
+	<value>Reproducció aleatòria</value>
+</data>
+<data name="ShuffleAll" xml:space="preserve">
+	<value>Reproduir-ho tot aleatòriament</value>
+</data>
+<data name="Song" xml:space="preserve">
+	<value>Cançó</value>
+</data>
+<data name="SongInfo" xml:space="preserve">
+	<value>Informació de la cançó</value>
+</data>
+<data name="SongInfoEditor" xml:space="preserve">
+	<value>Editor de la informació de la cançó</value>
+</data>
+<data name="Songs" xml:space="preserve">
+	<value>Cançons</value>
+</data>
+<data name="SortBy" xml:space="preserve">
+	<value>Ordenar per</value>
+</data>
+<data name="Speed" xml:space="preserve">
+	<value>Velocitat</value>
+</data>
+<data name="Stop" xml:space="preserve">
+	<value>Parar</value>
+</data>
+<data name="Title" xml:space="preserve">
+	<value>Títol</value>
+</data>
+<data name="VideoInfo" xml:space="preserve">
+	<value>Informació del vídeo</value>
+</data>
+<data name="Videos" xml:space="preserve">
+	<value>Vídeos</value>
+</data>
+<data name="ItemMissingDialogTitle" xml:space="preserve">
+	<value>No s'ha pogut trobar</value>
+</data>
+<data name="DeleteDialogTitle" xml:space="preserve">
+	<value>Eliminar {0}</value>
+</data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve">
+	<value>T'agrada Sinai Player?</value>
+</data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve">
+	<value>Sinai Player funciona íntegrament gràcies a les donacions dels nostres seguidors. Si t'agrada utilitzar esta aplicació, dona'ns suport amb una xicoteta aportació. Ens ajuda a cobrir els costos dels servidors, a crear noves funcions contínuament i a oferir-te una experiència sense anuncis.</value>
+</data>
+<data name="Donate" xml:space="preserve">
+	<value>Fer una donació</value>
+</data>
+<data name="RateUs" xml:space="preserve">
+	<value>Valora'ns</value>
+</data>
+<data name="Later" xml:space="preserve">
+	<value>Més tard</value>
+</data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve">
+	<value>Perfil del desenvolupador</value>
+</data>
+<data name="Position" xml:space="preserve">
+	<value>Posició</value>
+</data>
+<data name="Index" xml:space="preserve">
+	<value>Índex</value>
+</data>
+<data name="SongArtist" xml:space="preserve">
+	<value>Artista de la cançó</value>
+</data>
+<data name="AlbumArtist" xml:space="preserve">
+	<value>Artista de l'àlbum</value>
+</data>
+<data name="Genre" xml:space="preserve">
+	<value>Gènere</value>
+</data>
+<data name="Composer" xml:space="preserve">
+	<value>Compositor</value>
+</data>
+<data name="Genres" xml:space="preserve">
+	<value>Gèneres</value>
+</data>
+<data name="Composers" xml:space="preserve">
+	<value>Compositors</value>
+</data>
+<data name="Unknown" xml:space="preserve">
+	<value>Desconegut</value>
+</data>
+<data name="DontShowThisAgain" xml:space="preserve">
+	<value>No tornar a mostrar-ho</value>
+</data>
+<data name="SongNumber" xml:space="preserve">
+	<value>Número de cançó</value>
+</data>
+<data name="Format" xml:space="preserve">
+	<value>Format</value>
+</data>
+<data name="FileSize" xml:space="preserve">
+	<value>Mida del fitxer</value>
+</data>
+<data name="BitRate" xml:space="preserve">
+	<value>Taxa de bits</value>
+</data>
+<data name="FileLocation" xml:space="preserve">
+	<value>Ubicació del fitxer</value>
+</data>
+<data name="File" xml:space="preserve">
+	<value>Fitxer</value>
+</data>
+<data name="Folder" xml:space="preserve">
+	<value>Carpeta</value>
+</data>
+<data name="Folders" xml:space="preserve">
+	<value>Carpetes</value>
+</data>
+<data name="ShowInFolder" xml:space="preserve">
+	<value>Mostrar en la carpeta</value>
+</data>
+<data name="Duration" xml:space="preserve">
+	<value>Duració</value>
+</data>
+<data name="UnknownArtist" xml:space="preserve">
+	<value>Artista desconegut</value>
+</data>
+<data name="UnknownAlbum" xml:space="preserve">
+	<value>Àlbum desconegut</value>
+</data>
+<data name="AppName" xml:space="preserve">
+	<value>Sinai Player</value>
+</data>
+<data name="DeveloperName" xml:space="preserve">
+	<value>Rohith Sinai</value>
+</data>
+<data name="Version" xml:space="preserve">
+	<value>Versió</value>
+</data>
+<data name="DeveloperProfile" xml:space="preserve">
+	<value>Perfil del desenvolupador</value>
+</data>
+<data name="OpenSourceLicenses" xml:space="preserve">
+	<value>Llicències de codi obert</value>
+</data>
+<data name="PrivacyPolicy" xml:space="preserve">
+	<value>Política de privacitat</value>
+</data>
+<data name="SendFeedback" xml:space="preserve">
+	<value>Enviar suggeriments</value>
+</data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve">
+	<value>© 2026. Tots els drets reservats.</value>
+</data>
+<data name="About" xml:space="preserve">
+	<value>Quant a</value>
+</data>
+<data name="General" xml:space="preserve">
+	<value>General</value>
+</data>
+<data name="Metadata" xml:space="preserve">
+	<value>Metadades</value>
+</data>
+<data name="Light" xml:space="preserve">
+	<value>Clar</value>
+</data>
+<data name="Dark" xml:space="preserve">
+	<value>Fosc</value>
+</data>
+<data name="System" xml:space="preserve">
+	<value>Sistema</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+	<value>Mostrar imatges animades dels artistes durant la reproducció de les cançons</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+	<value>Carregar caràtules de música i altra informació d'Internet</value>
+</data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve">
+	<value>Mode del tema</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+	<value>Carpetes multimèdia</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+	<value>Tria on buscar fitxers de música i vídeo</value>
+</data>
+<data name="AddFolder" xml:space="preserve">
+	<value>Afegir carpeta</value>
+</data>
+<data name="DeletedFile" xml:space="preserve">
+	<value>Fitxer eliminat</value>
+</data>
+<data name="UnTitled" xml:space="preserve">
+	<value>{0} sense títol</value>
+</data>
+<data name="Item" xml:space="preserve">
+	<value>Element</value>
+</data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve">
+	<value>No hi ha cançons ni vídeos</value>
+</data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve">
+	<value>Este {0}, '{1}', s'eliminarà definitivament del teu dispositiu</value>
+</data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve">
+	<value>{0} s'eliminaran definitivament del teu dispositiu</value>
+</data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve">
+	<value>Estos fitxers s'eliminaran definitivament del teu dispositiu</value>
+</data>
+<data name="SearchResultsHeader" xml:space="preserve">
+	<value>Resultats per a "{0}"</value>
+</data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve">
+	<value>Eliminar la llista de reproducció</value>
+</data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve">
+	<value>Esta llista de reproducció '{0}' s'eliminarà</value>
+</data>
+<data name="PlaylistInfoEditor" xml:space="preserve">
+	<value>Editor de la informació de la llista de reproducció</value>
+</data>
+<data name="Modify" xml:space="preserve">
+	<value>Modificar</value>
+</data>
+<data name="Video" xml:space="preserve">
+	<value>Vídeo</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+	<value>Llevar '{0}' d'esta llista de reproducció</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+	<value>Llevar de {0}</value>
+</data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve">
+	<value>Llevar carpeta</value>
+</data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve">
+	<value>Llevar "{0}" de l'escaneig de fitxers multimèdia</value>
+</data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve">
+	<value>Col·lecció sense connexió</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+	<value>Tria les carpetes que contenen els teus fitxers multimèdia i crea la teua biblioteca personal</value>
+</data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+	<value>Experiència immersiva</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+	<value>Proporciona metadades dels teus continguts comprats digitalment, dels CD copiats o dels continguts descarregats</value>
+</data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+	<value>Qualitat sense pèrdues</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+	<value>Admet una àmplia varietat de formats d'àudio i vídeo i els reproduïx amb fluïdesa</value>
+</data>
+<data name="IntroPageHeading" xml:space="preserve">
+	<value>Benvingut a Sinai Player</value>
+</data>
+<data name="Continue" xml:space="preserve">
+	<value>Continuar</value>
+</data>
+<data name="QueueList" xml:space="preserve">
+	<value>Llista de cua</value>
+</data>
+<data name="EmptyViewTitle" xml:space="preserve">
+	<value>No s'ha trobat res</value>
+</data>
+<data name="EmptyViewSubTitle" xml:space="preserve">
+	<value>Pareix que no s'ha trobat cap {0} en les carpetes seleccionades. Tria'n una altra.</value>
+</data>
+<data name="ImportFolders" xml:space="preserve">
+	<value>Importar carpetes</value>
+</data>
+<data name="AddingItems" xml:space="preserve">
+	<value>Afegint elements ({0}/{1})</value>
+</data>
+<data name="RemovingItems" xml:space="preserve">
+	<value>Llevant elements ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems" xml:space="preserve">
+	<value>Comprovant si hi ha elements nous</value>
+</data>
+<data name="AddedItems" xml:space="preserve">
+	<value>Hem afegit {0} elements</value>
+</data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve">
+	<value>No hi ha llistes de reproducció</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+	<value>Les llistes de reproducció que hages creat apareixeran ací</value>
+</data>
+<data name="RemovedItems" xml:space="preserve">
+	<value>Hem llevat {0} elements</value>
+</data>
+</root>

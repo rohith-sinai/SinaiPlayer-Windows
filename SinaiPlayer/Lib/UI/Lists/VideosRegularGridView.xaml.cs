@@ -15,6 +15,7 @@ using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using SinaiPlayer.Lib.Utils;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -60,6 +61,8 @@ DependencyProperty.Register(nameof(Items), typeof(List<VideoViewModel>), typeof(
             if (index < 0)
                 return;
             await Player.SetQueueAsync(videos, index);
+
+            NavigationUtils.Navigate_NowPlayingPage();
         }
     }
 }

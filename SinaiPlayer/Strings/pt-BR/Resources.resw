@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve">
+  <value>Adicionar</value>
+</data>
+<data name="AddToPlaylist" xml:space="preserve">
+  <value>Adicionar à playlist</value>
+</data>
+<data name="Album" xml:space="preserve">
+  <value>Álbum</value>
+</data>
+<data name="AlbumInfoEditor" xml:space="preserve">
+  <value>Editar informações do álbum</value>
+</data>
+<data name="Albums" xml:space="preserve">
+  <value>Álbuns</value>
+</data>
+<data name="Artist" xml:space="preserve">
+  <value>Artista</value>
+</data>
+<data name="Artists" xml:space="preserve">
+  <value>Artistas</value>
+</data>
+<data name="Back" xml:space="preserve">
+  <value>Voltar</value>
+</data>
+<data name="Cancel" xml:space="preserve">
+  <value>Cancelar</value>
+</data>
+<data name="Close" xml:space="preserve">
+  <value>Fechar</value>
+</data>
+<data name="CreatePlaylist" xml:space="preserve">
+  <value>Criar playlist</value>
+</data>
+<data name="DateAdded" xml:space="preserve">
+  <value>Data de adição</value>
+</data>
+<data name="Delete" xml:space="preserve">
+  <value>Excluir</value>
+</data>
+<data name="Done" xml:space="preserve">
+  <value>Concluído</value>
+</data>
+<data name="Edit" xml:space="preserve">
+  <value>Editar</value>
+</data>
+<data name="ItemMissingDialogMessage" xml:space="preserve">
+  <value>O item {0} que você está tentando abrir não foi encontrado ou foi excluído permanentemente.</value>
+</data>
+<data name="Info" xml:space="preserve">
+  <value>Informações</value>
+</data>
+<data name="Last" xml:space="preserve">
+  <value>Último</value>
+</data>
+<data name="Music" xml:space="preserve">
+  <value>Música</value>
+</data>
+<data name="NewPlaylist" xml:space="preserve">
+  <value>Nova playlist</value>
+</data>
+<data name="Next" xml:space="preserve">
+  <value>Próximo</value>
+</data>
+<data name="Now" xml:space="preserve">
+  <value>Agora</value>
+</data>
+<data name="NowPlaying" xml:space="preserve">
+  <value>Tocando agora</value>
+</data>
+<data name="Pause" xml:space="preserve">
+  <value>Pausar</value>
+</data>
+<data name="Play" xml:space="preserve">
+  <value>Reproduzir</value>
+</data>
+<data name="Playlists" xml:space="preserve">
+  <value>Playlists</value>
+</data>
+<data name="Previous" xml:space="preserve">
+  <value>Anterior</value>
+</data>
+<data name="ReleaseYear" xml:space="preserve">
+  <value>Ano de lançamento</value>
+</data>
+<data name="Remove" xml:space="preserve">
+  <value>Remover</value>
+</data>
+<data name="RemoveFromPlaylist" xml:space="preserve">
+  <value>Remover da playlist</value>
+</data>
+<data name="Repeat" xml:space="preserve">
+  <value>Repetir</value>
+</data>
+<data name="RepeatNone" xml:space="preserve">
+  <value>Não repetir</value>
+</data>
+<data name="RepeatOff" xml:space="preserve">
+  <value>Repetição desativada</value>
+</data>
+<data name="RepeatOn" xml:space="preserve">
+  <value>Repetição ativada</value>
+</data>
+<data name="RepeatOne" xml:space="preserve">
+  <value>Repetir uma</value>
+</data>
+<data name="Save" xml:space="preserve">
+  <value>Salvar</value>
+</data>
+<data name="SaveQueue" xml:space="preserve">
+  <value>Salvar fila</value>
+</data>
+<data name="Search" xml:space="preserve">
+  <value>Pesquisar</value>
+</data>
+<data name="SelectOrder" xml:space="preserve">
+  <value>Selecionar ordem</value>
+</data>
+<data name="Settings" xml:space="preserve">
+  <value>Configurações</value>
+</data>
+<data name="ShowAlbum" xml:space="preserve">
+  <value>Mostrar álbum</value>
+</data>
+<data name="ShowArtist" xml:space="preserve">
+  <value>Mostrar artista</value>
+</data>
+<data name="Shuffle" xml:space="preserve">
+  <value>Reprodução aleatória</value>
+</data>
+<data name="ShuffleAll" xml:space="preserve">
+  <value>Reproduzir tudo aleatoriamente</value>
+</data>
+<data name="Song" xml:space="preserve">
+  <value>Música</value>
+</data>
+<data name="SongInfo" xml:space="preserve">
+  <value>Informações da música</value>
+</data>
+<data name="SongInfoEditor" xml:space="preserve">
+  <value>Editar informações da música</value>
+</data>
+<data name="Songs" xml:space="preserve">
+  <value>Músicas</value>
+</data>
+<data name="SortBy" xml:space="preserve">
+  <value>Ordenar por</value>
+</data>
+<data name="Speed" xml:space="preserve">
+  <value>Velocidade</value>
+</data>
+<data name="Stop" xml:space="preserve">
+  <value>Parar</value>
+</data>
+<data name="Title" xml:space="preserve">
+  <value>Título</value>
+</data>
+<data name="VideoInfo" xml:space="preserve">
+  <value>Informações do vídeo</value>
+</data>
+<data name="Videos" xml:space="preserve">
+  <value>Vídeos</value>
+</data>
+<data name="ItemMissingDialogTitle" xml:space="preserve">
+  <value>Item não encontrado</value>
+</data>
+<data name="DeleteDialogTitle" xml:space="preserve">
+  <value>Excluir {0}</value>
+</data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve">
+  <value>Apoie o Sinai Player</value>
+</data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve">
+  <value>O Sinai Player funciona inteiramente com as doações que recebemos dos nossos fãs. Se você gosta de usar este aplicativo, considere nos apoiar com uma pequena contribuição. Isso nos ajuda a manter os custos dos servidores, desenvolver novos recursos constantemente e oferecer uma experiência sem anúncios.</value>
+</data>
+<data name="Donate" xml:space="preserve">
+  <value>Doar</value>
+</data>
+<data name="RateUs" xml:space="preserve">
+  <value>Avalie-nos</value>
+</data>
+<data name="Later" xml:space="preserve">
+  <value>Mais tarde</value>
+</data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve">
+  <value>Perfil do desenvolvedor</value>
+</data>
+<data name="Position" xml:space="preserve">
+  <value>Posição</value>
+</data>
+<data name="Index" xml:space="preserve">
+  <value>Índice</value>
+</data>
+<data name="SongArtist" xml:space="preserve">
+  <value>Artista da música</value>
+</data>
+<data name="AlbumArtist" xml:space="preserve">
+  <value>Artista do álbum</value>
+</data>
+<data name="Genre" xml:space="preserve">
+  <value>Gênero</value>
+</data>
+<data name="Composer" xml:space="preserve">
+  <value>Compositor</value>
+</data>
+<data name="Genres" xml:space="preserve">
+  <value>Gêneros</value>
+</data>
+<data name="Composers" xml:space="preserve">
+  <value>Compositores</value>
+</data>
+<data name="Unknown" xml:space="preserve">
+  <value>Desconhecido</value>
+</data>
+<data name="DontShowThisAgain" xml:space="preserve">
+  <value>Não mostrar novamente</value>
+</data>
+<data name="SongNumber" xml:space="preserve">
+  <value>Número da música</value>
+</data>
+<data name="Format" xml:space="preserve">
+  <value>Formato</value>
+</data>
+<data name="FileSize" xml:space="preserve">
+  <value>Tamanho do arquivo</value>
+</data>
+<data name="BitRate" xml:space="preserve">
+  <value>Taxa de bits</value>
+</data>
+<data name="FileLocation" xml:space="preserve">
+  <value>Local do arquivo</value>
+</data>
+<data name="File" xml:space="preserve">
+  <value>Arquivo</value>
+</data>
+<data name="Folder" xml:space="preserve">
+  <value>Pasta</value>
+</data>
+<data name="Folders" xml:space="preserve">
+  <value>Pastas</value>
+</data>
+<data name="ShowInFolder" xml:space="preserve">
+  <value>Mostrar na pasta</value>
+</data>
+<data name="Duration" xml:space="preserve">
+  <value>Duração</value>
+</data>
+<data name="UnknownArtist" xml:space="preserve">
+  <value>Artista desconhecido</value>
+</data>
+<data name="UnknownAlbum" xml:space="preserve">
+  <value>Álbum desconhecido</value>
+</data>
+<data name="AppName" xml:space="preserve">
+  <value>Sinai Player</value>
+</data>
+<data name="DeveloperName" xml:space="preserve">
+  <value>Rohith Sinai</value>
+</data>
+<data name="Version" xml:space="preserve">
+  <value>Versão</value>
+</data>
+<data name="DeveloperProfile" xml:space="preserve">
+  <value>Perfil do desenvolvedor</value>
+</data>
+<data name="OpenSourceLicenses" xml:space="preserve">
+  <value>Licenças de código aberto</value>
+</data>
+<data name="PrivacyPolicy" xml:space="preserve">
+  <value>Política de privacidade</value>
+</data>
+<data name="SendFeedback" xml:space="preserve">
+  <value>Enviar comentários</value>
+</data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve">
+  <value>© 2026. Todos os direitos reservados.</value>
+</data>
+<data name="About" xml:space="preserve">
+  <value>Sobre</value>
+</data>
+<data name="General" xml:space="preserve">
+  <value>Geral</value>
+</data>
+<data name="Metadata" xml:space="preserve">
+  <value>Metadados</value>
+</data>
+<data name="Light" xml:space="preserve">
+  <value>Claro</value>
+</data>
+<data name="Dark" xml:space="preserve">
+  <value>Escuro</value>
+</data>
+<data name="System" xml:space="preserve">
+  <value>Sistema</value>
+</data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+  <value>Apresentação de slides do artista</value>
+</data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
+  <value>Buscar metadados</value>
+</data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve">
+  <value>Tema do aplicativo</value>
+</data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+  <value>Pastas de mídia</value>
+</data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+  <value>Gerencie as pastas que serão verificadas em busca de arquivos de mídia.</value>
+</data>
+<data name="AddFolder" xml:space="preserve">
+  <value>Adicionar pasta</value>
+</data>
+<data name="DeletedFile" xml:space="preserve">
+  <value>Arquivo excluído</value>
+</data>
+<data name="UnTitled" xml:space="preserve">
+  <value>Sem título {0}</value>
+</data>
+<data name="Item" xml:space="preserve">
+  <value>Item</value>
+</data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve">
+  <value>Esta playlist está vazia</value>
+</data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve">
+  <value>Este {0} '{1}' será excluído permanentemente do seu dispositivo</value>
+</data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve">
+  <value>{0} serão excluídos permanentemente do seu dispositivo</value>
+</data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve">
+  <value>Estes arquivos serão excluídos permanentemente do seu dispositivo</value>
+</data>
+<data name="SearchResultsHeader" xml:space="preserve">
+  <value>Resultados para "{0}"</value>
+</data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve">
+  <value>Excluir playlist</value>
+</data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve">
+  <value>Esta playlist '{0}' será excluída</value>
+</data>
+<data name="PlaylistInfoEditor" xml:space="preserve">
+  <value>Editar informações da playlist</value>
+</data>
+<data name="Modify" xml:space="preserve">
+  <value>Modificar</value>
+</data>
+<data name="Video" xml:space="preserve">
+  <value>Vídeo</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+  <value>Remove '{0}' desta playlist</value>
+</data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+  <value>Remover de {0}</value>
+</data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve">
+  <value>Remover pasta</value>
+</data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve">
+  <value>Remover "{0}" da verificação de arquivos de mídia</value>
+</data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve">
+  <value>Uma experiência musical incrível</value>
+</data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+  <value>Curta suas músicas favoritas com uma interface bonita e fácil de usar.</value>
+</data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+  <value>Organize sua biblioteca</value>
+</data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+  <value>Organize suas músicas e playlists do seu jeito.</value>
+</data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+  <value>Personalize sua experiência</value>
+</data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+  <value>Personalize o aplicativo de acordo com suas preferências.</value>
+</data>
+<data name="IntroPageHeading" xml:space="preserve">
+  <value>Bem-vindo ao Sinai Player</value>
+</data>
+<data name="Continue" xml:space="preserve">
+  <value>Continuar</value>
+</data>
+<data name="QueueList" xml:space="preserve">
+  <value>Fila de reprodução</value>
+</data>
+<data name="EmptyViewTitle" xml:space="preserve">
+  <value>Nada por aqui</value>
+</data>
+<data name="EmptyViewSubTitle" xml:space="preserve">
+  <value>Parece que nenhum(a) {0} foi encontrado(a) nas pastas selecionadas. Escolha outra pasta.</value>
+</data>
+<data name="ImportFolders" xml:space="preserve">
+  <value>Importar pastas</value>
+</data>
+<data name="AddingItems" xml:space="preserve">
+  <value>Adicionando itens ({0}/{1})</value>
+</data>
+<data name="RemovingItems" xml:space="preserve">
+  <value>Removendo itens ({0}/{1})</value>
+</data>
+<data name="CheckingForNewItems" xml:space="preserve">
+  <value>Verificando novos itens</value>
+</data>
+<data name="AddedItems" xml:space="preserve">
+  <value>{0} itens foram adicionados</value>
+</data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve">
+  <value>Playlist vazia</value>
+</data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+  <value>Adicione músicas a esta playlist para começar a ouvir.</value>
+</data>
+<data name="RemovedItems" xml:space="preserve">
+  <value>{0} itens foram removidos</value>
+</data>
+</root>

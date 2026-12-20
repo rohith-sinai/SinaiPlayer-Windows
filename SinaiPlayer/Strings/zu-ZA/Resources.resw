@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>Engeza</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>Engeza ohlwini lokudlalayo</value></data>
+<data name="Album" xml:space="preserve"><value>I-albhamu</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>Hlela imininingwane ye-albhamu</value></data>
+<data name="Albums" xml:space="preserve"><value>Ama-albhamu</value></data>
+<data name="Artist" xml:space="preserve"><value>Umculi</value></data>
+<data name="Artists" xml:space="preserve"><value>Abaculi</value></data>
+<data name="Back" xml:space="preserve"><value>Emuva</value></data>
+<data name="Cancel" xml:space="preserve"><value>Khansela</value></data>
+<data name="Close" xml:space="preserve"><value>Vala</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>Dala uhlu lokudlalayo</value></data>
+<data name="DateAdded" xml:space="preserve"><value>Usuku lokwengezwa</value></data>
+<data name="Delete" xml:space="preserve"><value>Susa</value></data>
+<data name="Done" xml:space="preserve"><value>Kuqediwe</value></data>
+<data name="Edit" xml:space="preserve"><value>Hlela</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>I-{0} ozama ukuyivula ayitholakali noma isuswe unomphela.</value></data>
+<data name="Info" xml:space="preserve"><value>Ulwazi</value></data>
+<data name="Last" xml:space="preserve"><value>Okokugcina</value></data>
+<data name="Music" xml:space="preserve"><value>Umculo</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>Uhlu olusha lokudlalayo</value></data>
+<data name="Next" xml:space="preserve"><value>Okulandelayo</value></data>
+<data name="Now" xml:space="preserve"><value>Manje</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>Kudlalayo manje</value></data>
+<data name="Pause" xml:space="preserve"><value>Misa isikhashana</value></data>
+<data name="Play" xml:space="preserve"><value>Dlala</value></data>
+<data name="Playlists" xml:space="preserve"><value>Uhlu lokudlalayo</value></data>
+<data name="Previous" xml:space="preserve"><value>Okwangaphambilini</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>Unyaka wokukhishwa</value></data>
+<data name="Remove" xml:space="preserve"><value>Susa</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>Susa ohlwini lokudlalayo</value></data>
+<data name="Repeat" xml:space="preserve"><value>Phinda</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>Ungaphindi lutho</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>Ukuphinda kuvaliwe</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>Ukuphinda kuvuliwe</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>Phinda ingoma eyodwa</value></data>
+<data name="Save" xml:space="preserve"><value>Gcina</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>Gcina umugqa wokudlala</value></data>
+<data name="Search" xml:space="preserve"><value>Sesha</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>Khetha ukuhleleka</value></data>
+<data name="Settings" xml:space="preserve"><value>Izilungiselelo</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>Bonisa i-albhamu</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>Bonisa umculi</value></data>
+<data name="Shuffle" xml:space="preserve"><value>Shova</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>Shova konke</value></data>
+<data name="Song" xml:space="preserve"><value>Ingoma</value></data>
+<data name="SongInfo" xml:space="preserve"><value>Ulwazi lwengoma</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>Hlela ulwazi lwengoma</value></data>
+<data name="Songs" xml:space="preserve"><value>Izingoma</value></data>
+<data name="SortBy" xml:space="preserve"><value>Hlunga nge</value></data>
+<data name="Speed" xml:space="preserve"><value>Isivinini</value></data>
+<data name="Stop" xml:space="preserve"><value>Yima</value></data>
+<data name="Title" xml:space="preserve"><value>Isihloko</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>Ulwazi lwevidiyo</value></data>
+<data name="Videos" xml:space="preserve"><value>Amavidiyo</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Into ayitholakali</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>Susa i-{0}</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>sekela i-Sinai Player</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>I-Sinai Player isebenza ngokuphelele ngeminikelo esiyithola kubalandeli bethu. Uma uthanda ukusebenzisa lolu hlelo lokusebenza, sicela usisekele ngomnikelo omncane. Lokhu kusisiza ukukhokhela izindleko zamaseva ethu, sakhe izici ezintsha njalo futhi sikunikeze uhlelo lokusebenza olungenazo izikhangiso.</value></data>
+<data name="Donate" xml:space="preserve"><value>Yenza umnikelo</value></data>
+<data name="RateUs" xml:space="preserve"><value>Silinganisele</value></data>
+<data name="Later" xml:space="preserve"><value>Kamuva</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Iphrofayela kanjiniyela</value></data>
+<data name="Position" xml:space="preserve"><value>Indawo</value></data>
+<data name="Index" xml:space="preserve"><value>Inkomba</value></data>
+<data name="SongArtist" xml:space="preserve"><value>Umculi wengoma</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>Umculi we-albhamu</value></data>
+<data name="Genre" xml:space="preserve"><value>Uhlobo lomculo</value></data>
+<data name="Composer" xml:space="preserve"><value>Umqambi womculo</value></data>
+<data name="Genres" xml:space="preserve"><value>Izinhlobo zomculo</value></data>
+<data name="Composers" xml:space="preserve"><value>Abaqambi bomculo</value></data>
+<data name="Unknown" xml:space="preserve"><value>Akungaziwa</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>Ungaphinde ukubonise lokhu</value></data>
+<data name="SongNumber" xml:space="preserve"><value>Inombolo yengoma</value></data>
+<data name="Format" xml:space="preserve"><value>Ifomethi</value></data>
+<data name="FileSize" xml:space="preserve"><value>Usayizi wefayela</value></data>
+<data name="BitRate" xml:space="preserve"><value>Izinga lebhithi</value></data>
+<data name="FileLocation" xml:space="preserve"><value>Indawo yefayela</value></data>
+<data name="File" xml:space="preserve"><value>Ifayela</value></data>
+<data name="Folder" xml:space="preserve"><value>Ifolda</value></data>
+<data name="Folders" xml:space="preserve"><value>Amafoda</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>Bonisa kufolda</value></data>
+<data name="Duration" xml:space="preserve"><value>Ubude besikhathi</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>Umculi ongaziwa</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>I-albhamu engaziwa</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>Inguqulo</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>Iphrofayela kanjiniyela</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>Amalayisensi esofthiwe yomthombo ovulekile</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>Inqubomgomo yobumfihlo</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>Thumela impendulo</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Wonke amalungelo agodliwe.</value></data>
+<data name="About" xml:space="preserve"><value>Mayelana</value></data>
+<data name="General" xml:space="preserve"><value>Okuvamile</value></data>
+<data name="Metadata" xml:space="preserve"><value>Imethadatha</value></data>
+<data name="Light" xml:space="preserve"><value>Ukukhanya</value></data>
+<data name="Dark" xml:space="preserve"><value>Okumnyama</value></data>
+<data name="System" xml:space="preserve"><value>Isistimu</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Umbukiso wezithombe zabaculi</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Landa imethadatha</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Itimu yohlelo lokusebenza</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Amafoda emidiya</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Khetha amafoda azoskenwa ukuze kutholakale amafayela emidiya.</value></data>
+<data name="AddFolder" xml:space="preserve"><value>Engeza ifolda</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>Ifayela elisusiwe</value></data>
+<data name="UnTitled" xml:space="preserve"><value>Ayinasihloko {0}</value></data>
+<data name="Item" xml:space="preserve"><value>Into</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Lolu hlu lokudlalayo alunalutho.</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Le {0} '{1}' izosuswa unomphela kudivayisi yakho.</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} kuzosuswa unomphela kudivayisi yakho.</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Lawa mafayela azosuswa unomphela kudivayisi yakho.</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>Imiphumela ye-"{0}"</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Susa uhlu lokudlalayo</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Lolu hlu lokudlalayo '{0}' luzosuswa.</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>Hlela ulwazi lohlu lokudlalayo</value></data>
+<data name="Modify" xml:space="preserve"><value>Lungisa</value></data>
+<data name="Video" xml:space="preserve"><value>Ividiyo</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Susa u-'{0}' kulolu hlu lokudlalayo</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Susa ku-{0}</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Susa ifolda</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Susa u-"{0}" ekuskeneni amafayela emidiya</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Dlala umculo wakho</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Dlala izingoma ozithandayo futhi ujabulele iqoqo lakho lomculo.</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Hlela umculo wakho</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Gcina umculo wakho uhlelekile usebenzisa uhlu lokudlalayo namafolda.</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Yenza ulwazi lwakho lube olwakho</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Yenza ngendlela oyithandayo ukubukeka nezici zohlelo lokusebenza.</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>Siyakwamukela ku-Sinai Player</value></data>
+<data name="Continue" xml:space="preserve"><value>Qhubeka</value></data>
+<data name="QueueList" xml:space="preserve"><value>Uhlu lomugqa wokudlala</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>Akukho okutholakele</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>Kubonakala sengathi awekho ama-{0} atholakele kumafolda owakhethile. Khetha elinye ifolda.</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>Ngenisa amafolda</value></data>
+<data name="AddingItems" xml:space="preserve"><value>Kwengezwa izinto ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>Kususwa izinto ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>Kubhekwa izinto ezintsha</value></data>
+<data name="AddedItems" xml:space="preserve"><value>Sengeze izinto ezingu-{0}</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Uhlu lokudlalayo alunalutho</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Engeza izingoma ohlwini lokudlalayo ukuze uqale ukulalela.</value></data>
+<data name="RemovedItems" xml:space="preserve"><value> Sisuse izinto ezingu-{0}</value></data>
+</root>

@@ -134,6 +134,40 @@ namespace SinaiPlayer.Lib.Utils
             }
         }
 
+        public static async void Show_ArtistInfoDialog(string artistId)
+        {
+            var dialogContent = new ArtistInfoDialogContent(artistId);
+            ContentDialog dialog = new ContentDialog();
+
+            dialog.Title = LocalizationHelper.GetString("About");
+            dialog.CloseButtonText = LocalizationHelper.GetString("Close");
+            dialog.Content = dialogContent;
+
+            var result = await dialog.ShowAsync();
+
+            if (result == ContentDialogResult.Primary)
+            {
+
+            }
+        }
+
+        public static async void Show_AlbumInfoDialog(string albumId)
+        {
+            var dialogContent = new AlbumInfoDialogContent(albumId);
+            ContentDialog dialog = new ContentDialog();
+
+            dialog.Title = LocalizationHelper.GetString("About");
+            dialog.CloseButtonText = LocalizationHelper.GetString("Close");
+            dialog.Content = dialogContent;
+
+            var result = await dialog.ShowAsync();
+
+            if (result == ContentDialogResult.Primary)
+            {
+
+            }
+        }
+
         public static async void Show_VideoInfoDialog(MediaFile video)
         {
             var dialogContent = new VideoInfoDialogContent(video);
@@ -150,6 +184,7 @@ namespace SinaiPlayer.Lib.Utils
 
             }
         }
+
 
         public static async void Show_EditAlbumTagsDialog(Album album)
         {

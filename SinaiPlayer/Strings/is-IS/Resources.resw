@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>Bæta við</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>Bæta við spilunarlista</value></data>
+<data name="Album" xml:space="preserve"><value>Plata</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>Breyta plötuupplýsingum</value></data>
+<data name="Albums" xml:space="preserve"><value>Plötur</value></data>
+<data name="Artist" xml:space="preserve"><value>Flytjandi</value></data>
+<data name="Artists" xml:space="preserve"><value>Flytjendur</value></data>
+<data name="Back" xml:space="preserve"><value>Til baka</value></data>
+<data name="Cancel" xml:space="preserve"><value>Hætta við</value></data>
+<data name="Close" xml:space="preserve"><value>Loka</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>Búa til spilunarlista</value></data>
+<data name="DateAdded" xml:space="preserve"><value>Dagsetning bætt við</value></data>
+<data name="Delete" xml:space="preserve"><value>Eyða</value></data>
+<data name="Done" xml:space="preserve"><value>Lokið</value></data>
+<data name="Edit" xml:space="preserve"><value>Breyta</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>{0} sem þú reynir að opna vantar eða hefur verið eytt fyrir fullt og allt.</value></data>
+<data name="Info" xml:space="preserve"><value>Upplýsingar</value></data>
+<data name="Last" xml:space="preserve"><value>Síðast</value></data>
+<data name="Music" xml:space="preserve"><value>Tónlist</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>Nýr spilunarlisti</value></data>
+<data name="Next" xml:space="preserve"><value>Næsta</value></data>
+<data name="Now" xml:space="preserve"><value>Núna</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>Í spilun</value></data>
+<data name="Pause" xml:space="preserve"><value>Gera hlé</value></data>
+<data name="Play" xml:space="preserve"><value>Spila</value></data>
+<data name="Playlists" xml:space="preserve"><value>Spilunarlistar</value></data>
+<data name="Previous" xml:space="preserve"><value>Fyrri</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>Útgáfuár</value></data>
+<data name="Remove" xml:space="preserve"><value>Fjarlægja</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>Fjarlægja úr spilunarlista</value></data>
+<data name="Repeat" xml:space="preserve"><value>Endurtaka</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>Engin endurtekning</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>Endurtekning óvirk</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>Endurtekning virk</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>Endurtaka eitt lag</value></data>
+<data name="Save" xml:space="preserve"><value>Vista</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>Vista biðröð</value></data>
+<data name="Search" xml:space="preserve"><value>Leita</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>Velja röðun</value></data>
+<data name="Settings" xml:space="preserve"><value>Stillingar</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>Sýna plötu</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>Sýna flytjanda</value></data>
+<data name="Shuffle" xml:space="preserve"><value>Stokka</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>Stokka allt</value></data>
+<data name="Song" xml:space="preserve"><value>Lag</value></data>
+<data name="SongInfo" xml:space="preserve"><value>Lagupplýsingar</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>Breyta lagupplýsingum</value></data>
+<data name="Songs" xml:space="preserve"><value>Lög</value></data>
+<data name="SortBy" xml:space="preserve"><value>Raða eftir</value></data>
+<data name="Speed" xml:space="preserve"><value>Hraði</value></data>
+<data name="Stop" xml:space="preserve"><value>Stöðva</value></data>
+<data name="Title" xml:space="preserve"><value>Titill</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>Myndbandsupplýsingar</value></data>
+<data name="Videos" xml:space="preserve"><value>Myndbönd</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Efni fannst ekki</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>Eyða {0}</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Styðja Sinai Player</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player er alfarið fjármagnaður með framlögum frá aðdáendum okkar. Ef þér líkar að nota þetta forrit skaltu endilega styðja okkur með litlu framlagi. Það hjálpar okkur að standa straum af netþjónakostnaði, þróa stöðugt nýja eiginleika og bjóða þér upp á auglýsingalausa notkun.</value></data>
+<data name="Donate" xml:space="preserve"><value>Styrkja</value></data>
+<data name="RateUs" xml:space="preserve"><value>Gefa okkur einkunn</value></data>
+<data name="Later" xml:space="preserve"><value>Seinna</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Um forritarann</value></data>
+<data name="Position" xml:space="preserve"><value>Staðsetning</value></data>
+<data name="Index" xml:space="preserve"><value>Vísitala</value></data>
+<data name="SongArtist" xml:space="preserve"><value>Flytjandi lags</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>Plötuflytjandi</value></data>
+<data name="Genre" xml:space="preserve"><value>Tónlistarstefna</value></data>
+<data name="Composer" xml:space="preserve"><value>Tónskáld</value></data>
+<data name="Genres" xml:space="preserve"><value>Tónlistarstefnur</value></data>
+<data name="Composers" xml:space="preserve"><value>Tónskáld</value></data>
+<data name="Unknown" xml:space="preserve"><value>Óþekkt</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>Ekki sýna þetta aftur</value></data>
+<data name="SongNumber" xml:space="preserve"><value>Lagsnúmer</value></data>
+<data name="Format" xml:space="preserve"><value>Snið</value></data>
+<data name="FileSize" xml:space="preserve"><value>Skráarstærð</value></data>
+<data name="BitRate" xml:space="preserve"><value>Bitahraði</value></data>
+<data name="FileLocation" xml:space="preserve"><value>Staðsetning skráar</value></data>
+<data name="File" xml:space="preserve"><value>Skrá</value></data>
+<data name="Folder" xml:space="preserve"><value>Mappa</value></data>
+<data name="Folders" xml:space="preserve"><value>Möppur</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>Sýna í möppu</value></data>
+<data name="Duration" xml:space="preserve"><value>Lengd</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>Óþekktur flytjandi</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>Óþekkt plata</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>Útgáfa</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>Forritarinn</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>Opinn hugbúnaður og leyfi</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>Persónuverndarstefna</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>Senda ábendingu</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. All rights reserved.</value></data>
+<data name="About" xml:space="preserve"><value>Um forritið</value></data>
+<data name="General" xml:space="preserve"><value>Almennt</value></data>
+<data name="Metadata" xml:space="preserve"><value>Lýsigögn</value></data>
+<data name="Light" xml:space="preserve"><value>Ljóst</value></data>
+<data name="Dark" xml:space="preserve"><value>Dökkt</value></data>
+<data name="System" xml:space="preserve"><value>Kerfi</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Myndasýning flytjanda</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Sækja lýsigögn</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Þema forritsins</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Margmiðlunarmöppur</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Veldu möppurnar sem á að skanna eftir miðlunarskrám.</value></data>
+<data name="AddFolder" xml:space="preserve"><value>Bæta við möppu</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>Eydd skrá</value></data>
+<data name="UnTitled" xml:space="preserve"><value>Án titils {0}</value></data>
+<data name="Item" xml:space="preserve"><value>Hlutur</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Þessi spilunarlisti er tómur</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Þessu {0} '{1}' verður eytt varanlega úr tækinu þínu</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} verður eytt varanlega úr tækinu þínu</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Þessum skrám verður eytt varanlega úr tækinu þínu</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>Niðurstöður fyrir "{0}"</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Eyða spilunarlista</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Þessum spilunarlista '{0}' verður eytt</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>Breyta upplýsingum spilunarlista</value></data>
+<data name="Modify" xml:space="preserve"><value>Breyta</value></data>
+<data name="Video" xml:space="preserve"><value>Myndband</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Fjarlægja '{0}' úr þessum spilunarlista</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Fjarlægja úr {0}</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Fjarlægja möppu</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Fjarlægja "{0}" úr skönnun miðlunarskráa</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Spilaðu tónlistina þína</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Spilaðu uppáhaldslögin þín og njóttu tónlistarsafnsins.</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Skipuleggðu tónlistina þína</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Haltu tónlistinni skipulagðri með spilunarlistum og möppum.</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Sérsníddu upplifunina</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Stilltu útlit og eiginleika forritsins að þínum þörfum.</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>Velkomin í Sinai Player</value></data>
+<data name="Continue" xml:space="preserve"><value>Halda áfram</value></data>
+<data name="QueueList" xml:space="preserve"><value>Spilunarröð</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>Ekkert fannst</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>Engin {0} fundust í völdu möppunum þínum. Veldu aðra möppu.</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>Flytja inn möppur</value></data>
+<data name="AddingItems" xml:space="preserve"><value>Bæti við hlutum ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>Fjarlægi hluti ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>Leita að nýjum hlutum</value></data>
+<data name="AddedItems" xml:space="preserve"><value>{0} hlutum hefur verið bætt við</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Spilunarlistinn er tómur</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Bættu lögum við spilunarlistann til að byrja að hlusta.</value></data>
+<data name="RemovedItems" xml:space="preserve"><value>{0} hlutir hafa verið fjarlægðir</value></data>
+</root>

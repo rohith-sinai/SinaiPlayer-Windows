@@ -49,7 +49,7 @@ namespace SinaiPlayer.Lib.UI.Adapters
 
             if (DataContext is VideoViewModel vm)
             {
-                await vm.EnsureArtworkLoadedAsync();
+                await vm.LoadArtworkAsync();
             }
         }
         private void Item_DoubleTapped(object sender, DoubleTappedRoutedEventArgs e)

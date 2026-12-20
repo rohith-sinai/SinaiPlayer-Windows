@@ -5,16 +5,19 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace SinaiPlayer.Lib.Utils
-{
-    public class GroupInfoCollection<T> : List<T>
+{ 
+    public interface IGroupInfo
+    {
+        object Key { get; }
+        string KeyText { get; }
+    }
+
+    public class GroupInfoCollection<T> : List<T>, IGroupInfo
     {
         public object Key { get; set; }
+        public string KeyText => Key?.ToString() ?? string.Empty;
 
         public GroupInfoCollection() { }
-
-        public GroupInfoCollection(object key, IEnumerable<T> items) : base(items)
-        {
-            Key = key;
-        }
+        public GroupInfoCollection(object key, IEnumerable<T> items) : base(items) { Key = key; }
     }
 }

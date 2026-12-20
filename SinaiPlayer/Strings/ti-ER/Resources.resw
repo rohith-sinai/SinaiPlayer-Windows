@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Add" xml:space="preserve"><value>ወስኽ</value></data>
+<data name="AddToPlaylist" xml:space="preserve"><value>ናብ ዝርዝር መዝሙር ወስኽ</value></data>
+<data name="Album" xml:space="preserve"><value>ኣልበም</value></data>
+<data name="AlbumInfoEditor" xml:space="preserve"><value>ሓበሬታ ኣልበም ኣስተኻኽል</value></data>
+<data name="Albums" xml:space="preserve"><value>ኣልበማት</value></data>
+<data name="Artist" xml:space="preserve"><value>ዘማሪ</value></data>
+<data name="Artists" xml:space="preserve"><value>ዘማሪያን</value></data>
+<data name="Back" xml:space="preserve"><value>ተመለስ</value></data>
+<data name="Cancel" xml:space="preserve"><value>ሰርዝ</value></data>
+<data name="Close" xml:space="preserve"><value>ዕጸው</value></data>
+<data name="CreatePlaylist" xml:space="preserve"><value>ዝርዝር መዝሙር ፍጠር</value></data>
+<data name="DateAdded" xml:space="preserve"><value>ዝተወሰኸሉ ዕለት</value></data>
+<data name="Delete" xml:space="preserve"><value>ሰርዝ</value></data>
+<data name="Done" xml:space="preserve"><value>ተወዲኡ</value></data>
+<data name="Edit" xml:space="preserve"><value>ኣስተኻኽል</value></data>
+<data name="ItemMissingDialogMessage" xml:space="preserve"><value>ክትከፍቶ እትፍትን ዘለኻ {0} ኣይተረኽበን ወይ ብሓዋሩ ተሰሪዙ እዩ።</value></data>
+<data name="Info" xml:space="preserve"><value>ሓበሬታ</value></data>
+<data name="Last" xml:space="preserve"><value>ዝሓለፈ</value></data>
+<data name="Music" xml:space="preserve"><value>ሙዚቃ</value></data>
+<data name="NewPlaylist" xml:space="preserve"><value>ሓድሽ ዝርዝር መዝሙር</value></data>
+<data name="Next" xml:space="preserve"><value>ዝቕጽል</value></data>
+<data name="Now" xml:space="preserve"><value>ሕጂ</value></data>
+<data name="NowPlaying" xml:space="preserve"><value>ሕጂ ይጻወት ኣሎ</value></data>
+<data name="Pause" xml:space="preserve"><value>ደው ኣብል</value></data>
+<data name="Play" xml:space="preserve"><value>ኣጻውት</value></data>
+<data name="Playlists" xml:space="preserve"><value>ዝርዝራት መዝሙር</value></data>
+<data name="Previous" xml:space="preserve"><value>ዝሓለፈ</value></data>
+<data name="ReleaseYear" xml:space="preserve"><value>ዝወጸሉ ዓመት</value></data>
+<data name="Remove" xml:space="preserve"><value>ኣልግስ</value></data>
+<data name="RemoveFromPlaylist" xml:space="preserve"><value>ካብ ዝርዝር መዝሙር ኣልግስ</value></data>
+<data name="Repeat" xml:space="preserve"><value>ደጋግም</value></data>
+<data name="RepeatNone" xml:space="preserve"><value>ድግግሞሽ የለን</value></data>
+<data name="RepeatOff" xml:space="preserve"><value>ድግግሞሽ ጠፊኡ</value></data>
+<data name="RepeatOn" xml:space="preserve"><value>ድግግሞሽ በሪ</value></data>
+<data name="RepeatOne" xml:space="preserve"><value>ሓደ ጥራይ ደጋግም</value></data>
+<data name="Save" xml:space="preserve"><value>ዓቅብ</value></data>
+<data name="SaveQueue" xml:space="preserve"><value>ተራ መጻወቲ ዓቅብ</value></data>
+<data name="Search" xml:space="preserve"><value>ድለ</value></data>
+<data name="SelectOrder" xml:space="preserve"><value>ቅደም ተኸተል ምረጽ</value></data>
+<data name="Settings" xml:space="preserve"><value>ቅጥዕታት</value></data>
+<data name="ShowAlbum" xml:space="preserve"><value>ኣልበም ኣርኢ</value></data>
+<data name="ShowArtist" xml:space="preserve"><value>ዘማሪ ኣርኢ</value></data>
+<data name="Shuffle" xml:space="preserve"><value>ብዘይ ቅደም ተኸተል ኣጻውት</value></data>
+<data name="ShuffleAll" xml:space="preserve"><value>ኩሉ ብዘይ ቅደም ተኸተል ኣጻውት</value></data>
+<data name="Song" xml:space="preserve"><value>መዝሙር</value></data>
+<data name="SongInfo" xml:space="preserve"><value>ሓበሬታ መዝሙር</value></data>
+<data name="SongInfoEditor" xml:space="preserve"><value>ሓበሬታ መዝሙር ኣስተኻኽል</value></data>
+<data name="Songs" xml:space="preserve"><value>መዝሙራት</value></data>
+<data name="SortBy" xml:space="preserve"><value>ብመሰረት ኣስተርዕዮ</value></data>
+<data name="Speed" xml:space="preserve"><value>ፍጥነት</value></data>
+<data name="Stop" xml:space="preserve"><value>ኣቋርጽ</value></data>
+<data name="Title" xml:space="preserve"><value>ኣርእስቲ</value></data>
+<data name="VideoInfo" xml:space="preserve"><value>ሓበሬታ ቪድዮ</value></data>
+<data name="Videos" xml:space="preserve"><value>ቪድዮታት</value></data>
+<data name="ItemMissingDialogTitle" xml:space="preserve"><value>እዚ ክርከብ ኣይከኣለን</value></data>
+<data name="DeleteDialogTitle" xml:space="preserve"><value>{0} ሰርዝ</value></data>
+<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Sinai Player ይፈትዎ ዶ?</value></data>
+<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player ምሉእ ብምሉእ ካብ ደገፍትና ብእንረኽቦ ህያብ ገንዘብ እዩ ዝሰርሕ። ነዚ መተግበሪ ምጥቃም ትፈትውዎ እንተኾይንኩም፡ ብንእሽቶ ህያብ ገንዘብ ክትድግፉና ንሓትት። እዚ ንወጻኢታት ሰርቨርና ንምሽፋን፡ ቀጻሊ ሓደስቲ ባህርያት ንምህናጽን ብዘይ መወዓውዒ ዝሰርሕ መተግበሪ ንምቕራብን ይሕግዘና።</value></data>
+<data name="Donate" xml:space="preserve"><value>ህያብ ገንዘብ ሃብ</value></data>
+<data name="RateUs" xml:space="preserve"><value>ደረጃ ሃበና</value></data>
+<data name="Later" xml:space="preserve"><value>ጸኒሑ</value></data>
+<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>መግለጺ ኣማዕባሊ</value></data>
+<data name="Position" xml:space="preserve"><value>ቦታ</value></data>
+<data name="Index" xml:space="preserve"><value>መለለዪ ቁጽሪ</value></data>
+<data name="SongArtist" xml:space="preserve"><value>ዘማሪ መዝሙር</value></data>
+<data name="AlbumArtist" xml:space="preserve"><value>ዘማሪ ኣልበም</value></data>
+<data name="Genre" xml:space="preserve"><value>ዓይነት ሙዚቃ</value></data>
+<data name="Composer" xml:space="preserve"><value>ደራሲ ሙዚቃ</value></data>
+<data name="Genres" xml:space="preserve"><value>ዓይነታት ሙዚቃ</value></data>
+<data name="Composers" xml:space="preserve"><value>ደረስቲ ሙዚቃ</value></data>
+<data name="Unknown" xml:space="preserve"><value>ዘይተፈልጠ</value></data>
+<data name="DontShowThisAgain" xml:space="preserve"><value>እዚ ደጊም ኣይተርእየኒ</value></data>
+<data name="SongNumber" xml:space="preserve"><value>ቁጽሪ መዝሙር</value></data>
+<data name="Format" xml:space="preserve"><value>ቅርጺ</value></data>
+<data name="FileSize" xml:space="preserve"><value>ዓቐን ፋይል</value></data>
+<data name="BitRate" xml:space="preserve"><value>ፍጥነት ቢት</value></data>
+<data name="FileLocation" xml:space="preserve"><value>ቦታ ፋይል</value></data>
+<data name="File" xml:space="preserve"><value>ፋይል</value></data>
+<data name="Folder" xml:space="preserve"><value>ፎልደር</value></data>
+<data name="Folders" xml:space="preserve"><value>ፎልደራት</value></data>
+<data name="ShowInFolder" xml:space="preserve"><value>ኣብ ፎልደር ኣርኢ</value></data>
+<data name="Duration" xml:space="preserve"><value>ግዜ ቆይታ</value></data>
+<data name="UnknownArtist" xml:space="preserve"><value>ዘይተፈልጠ ዘማሪ</value></data>
+<data name="UnknownAlbum" xml:space="preserve"><value>ዘይተፈልጠ ኣልበም</value></data>
+<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
+<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
+<data name="Version" xml:space="preserve"><value>ስሪት</value></data>
+<data name="DeveloperProfile" xml:space="preserve"><value>መግለጺ ኣማዕባሊ</value></data>
+<data name="OpenSourceLicenses" xml:space="preserve"><value>ፍቓዳት ክፉት ምንጪ</value></data>
+<data name="PrivacyPolicy" xml:space="preserve"><value>ፖሊሲ ምስጢራዊነት</value></data>
+<data name="SendFeedback" xml:space="preserve"><value>ርእይቶ ስደድ</value></data>
+<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. ኩሉ መሰላት ተሓልዩ እዩ።</value></data>
+<data name="About" xml:space="preserve"><value>ብዛዕባ</value></data>
+<data name="General" xml:space="preserve"><value>ሓፈሻዊ</value></data>
+<data name="Metadata" xml:space="preserve"><value>ሜታዳታ</value></data>
+<data name="Light" xml:space="preserve"><value>ብሩህ</value></data>
+<data name="Dark" xml:space="preserve"><value>ጸሊም</value></data>
+<data name="System" xml:space="preserve"><value>ስርዓት</value></data>
+<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>መዝሙር እናተጻወተ ከሎ ንዘማሪ ዝምልከቱ ተንቀሳቐስቲ ስእልታት ኣርኢ</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>ስእልታት ሙዚቃን ካልእ ሓበሬታን ካብ ኢንተርነት ኣምጽእ</value></data>
+<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>ሞድ ገጽታ</value></data>
+<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>ፎልደራት ሚድያ</value></data>
+<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>ፋይላት ሙዚቃን ቪድዮን ኣበይ ክትደልዮም ከም ዘለካ ምረጽ</value></data>
+<data name="AddFolder" xml:space="preserve"><value>ፎልደር ወስኽ</value></data>
+<data name="DeletedFile" xml:space="preserve"><value>ዝተሰረዘ ፋይል</value></data>
+<data name="UnTitled" xml:space="preserve"><value>ኣርእስቲ ዘይብሉ {0}</value></data>
+<data name="Item" xml:space="preserve"><value>ኣቕሓ</value></data>
+<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>መዝሙራት ወይ ቪድዮታት የለን</value></data>
+<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>እዚ {0} '{1}' ካብ መሳርሒኻ ብሓዋሩ ክስረዝ እዩ</value></data>
+<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} ካብ መሳርሒኻ ብሓዋሩ ክስረዝ እዩ</value></data>
+<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>እዞም ፋይላት ካብ መሳርሒኻ ብሓዋሩ ክስረዙ እዮም</value></data>
+<data name="SearchResultsHeader" xml:space="preserve"><value>ውጽኢታት ናይ "{0}"</value></data>
+<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>ዝርዝር መዝሙር ሰርዝ</value></data>
+<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>እዚ ዝርዝር መዝሙር '{0}' ክስረዝ እዩ</value></data>
+<data name="PlaylistInfoEditor" xml:space="preserve"><value>ሓበሬታ ዝርዝር መዝሙር ኣስተኻኽል</value></data>
+<data name="Modify" xml:space="preserve"><value>ቀይር</value></data>
+<data name="Video" xml:space="preserve"><value>ቪድዮ</value></data>
+<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>'{0}' ካብዚ ዝርዝር መዝሙር ይእለ</value></data>
+<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>ካብ {0} ኣልግስ</value></data>
+<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>ፎልደር ኣልግስ</value></data>
+<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>"{0}" ካብ ዝርዝር ዝምርመሩ ፋይላት ሚድያ ኣልግስ</value></data>
+<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>ኦፍላይን ስብስብ</value></data>
+<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>ሚድያኻ ዝሓዙ ፎልደራት ምረጽ እሞ ናይ ባዕልኻ ቤተ-መጻሕፍቲ ህነጽ</value></data>
+<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>ዝሰሓብ ተመኩሮ</value></data>
+<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>ብዲጂታል ዝገዛእካዮም፡ ካብ ሲዲ ዝቐዳሕካዮም ወይ ዝወረድካዮም ሚድያ ሜታዳታ የቕርብ</value></data>
+<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>ብዘይ ምጉዳል ጽሬት</value></data>
+<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>ሰፊሕ ዝርዝር ቅርጺ ድምጽን ቪድዮን ይድግፍ፡ ብልሙጽ መንገዲ ድማ የጻውቶም</value></data>
+<data name="IntroPageHeading" xml:space="preserve"><value>እንቋዕ ናብ Sinai Player ብደሓን መጻእኩም</value></data>
+<data name="Continue" xml:space="preserve"><value>ቀጽል</value></data>
+<data name="QueueList" xml:space="preserve"><value>ዝርዝር ተራ</value></data>
+<data name="EmptyViewTitle" xml:space="preserve"><value>ዝተረኽበ የለን</value></data>
+<data name="EmptyViewSubTitle" xml:space="preserve"><value>ኣብቶም ዝመረጽካዮም ፎልደራት {0} ዘይተረኽበ ይመስል። ካልእ ፎልደር ምረጽ</value></data>
+<data name="ImportFolders" xml:space="preserve"><value>ፎልደራት ኣእቱ</value></data>
+<data name="AddingItems" xml:space="preserve"><value>ኣቕሑ ይውሰኹ ኣለዉ ({0}/{1})</value></data>
+<data name="RemovingItems" xml:space="preserve"><value>ኣቕሑ ይእለዩ ኣለዉ ({0}/{1})</value></data>
+<data name="CheckingForNewItems" xml:space="preserve"><value>ሓደስቲ ኣቕሑ ይምርመሩ ኣለዉ</value></data>
+<data name="AddedItems" xml:space="preserve"><value>{0} ኣቕሑ ወሲኽና</value></data>
+<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>ዝርዝራት መዝሙር የለን</value></data>
+<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>እቶም ዝፈጠርካዮም ዝርዝራት መዝሙር ኣብዚ ክረኣዩ እዮም</value></data>
+<data name="RemovedItems" xml:space="preserve"><value>{0} ኣቕሑ ኣልጊስና</value></data>
+</root>

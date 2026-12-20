@@ -1,14 +1,13 @@
-﻿using LibVLCSharp.Shared;
+﻿using FFmpegInteropX;
 using SinaiPlayer.Lib.Enums;
 using SinaiPlayer.Lib.Helpers;
-using SinaiPlayer.Lib.Models;
-using SinaiPlayer.Lib.Thumbnails;
+using SinaiPlayer.Lib.Models; 
+using SinaiPlayer.Lib.Services.Requests;
 using SinaiPlayer.Lib.UI.ViewModels;
 using SinaiPlayer.Lib.Utils;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
-using System.Diagnostics;
 using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
@@ -16,23 +15,50 @@ using System.Runtime.InteropServices.WindowsRuntime;
 using System.Threading;
 using System.Threading.Tasks;
 using Windows.Media;
+using Windows.Media.Playback;
 using Windows.Storage;
-using Windows.Storage.FileProperties;
 using Windows.Storage.Streams;
 using Windows.UI.Core;
+using Windows.UI.Xaml;
 
 namespace SinaiPlayer.Lib.Services
 {
+    /// <summary>
+    /// UWP has no <c>DispatcherQueue.TryEnqueue</c> — this shim gives
+    /// <see cref="CoreDispatcher"/> the same call shape so the rest of this
+    /// file (ported from the WinUI 3 / Windows App SDK version) needs no
+    /// further changes wherever it called <c>_ui.TryEnqueue(...)</c>.
+    /// </summary>
+    internal static class CoreDispatcherExtensions
+    {
+        public static bool TryEnqueue(this CoreDispatcher dispatcher, DispatchedHandler action)
+        {
+            if (dispatcher.HasThreadAccess)
+            {
+                action();
+            }
+            else
+            {
+                _ = dispatcher.RunAsync(CoreDispatcherPriority.Normal, action);
+            }
+            return true;
+        }
+    }
+
+    /// <summary>
+    /// Singleton media-playback service.
+    /// MUST be initialised once on the UI thread via <see cref="Initialize"/>.
+    /// </summary>
     public sealed class MediaPlayerService : INotifyPropertyChanged, IDisposable
     {
-
         // ───────────────────────────────────────────────────────────────────────
         //  Singleton
         // ───────────────────────────────────────────────────────────────────────
 
         private static MediaPlayerService _instance;
-        private static readonly object _lock = new object();
+        private static readonly object _lock = new();
 
+        /// <summary>Returns the singleton after <see cref="Initialize"/> has been called.</summary>
         public static MediaPlayerService Instance
         {
             get
@@ -40,48 +66,27 @@ namespace SinaiPlayer.Lib.Services
                 lock (_lock)
                     return _instance
                         ?? throw new InvalidOperationException(
-                            "Call MediaPlayerService.Initialize(dispatcher) first (e.g. in App.xaml.cs OnLaunched, using Window.Current.Dispatcher).");
+                            "Call MediaPlayerService.Initialize(dispatcherQueue) first (e.g. in App.OnLaunched).");
             }
         }
 
+        /// <summary>
+        /// Creates the singleton.  Call exactly once from the UI thread
+        /// (e.g. in App.OnLaunched or MainWindow constructor).
+        /// </summary>
         public static void Initialize(CoreDispatcher uiDispatcher)
         {
             lock (_lock)
-                _instance = new MediaPlayerService(uiDispatcher);
+                _instance ??= new MediaPlayerService(uiDispatcher);
         }
 
         // ───────────────────────────────────────────────────────────────────────
         //  Private state
         // ───────────────────────────────────────────────────────────────────────
 
-        // One LibVLC engine instance per process. "--no-osd" avoids libvlc drawing
-        // its own on-screen text; the rest keeps logging quiet on constrained devices.
-        private static LibVLC _libVLC;
-
-        private MediaPlayer _player;          // LibVLCSharp.Shared.MediaPlayer (NOT Windows.Media.Playback.MediaPlayer)
+        private readonly MediaPlayer _player;
         private readonly CoreDispatcher _ui;
         private SystemMediaTransportControls _smtc;
-
-        private List<MediaFile> _originalQueue = new List<MediaFile>();
-        private List<MediaFile> _shuffledQueue = new List<MediaFile>();
-        private int _currentIndex = -1;
-        private bool _isShuffled;
-        private RepeatModeType _repeatMode = RepeatModeType.None;
-
-        private MediaFile _currentMedia;
-        private Media _currentLibVlcMedia;             // must be disposed when swapped
-        private bool _videoSurfaceAttached;
-        private bool _isPlaying;
-        private bool _isLoading;
-        private TimeSpan _currentPosition;
-        private TimeSpan _totalDuration;
-        private double _volume;
-        private double _playbackRate = 1.0;
-        private bool _disposed;
-
-        private Timer _timelineTimer;
-
-        private List<MediaFile> ActiveQueue => _isShuffled ? _shuffledQueue : _originalQueue;
 
         // Keep the stream backing the current SMTC thumbnail alive.
         private InMemoryRandomAccessStream _smtcThumbnailStream;
@@ -90,25 +95,76 @@ namespace SinaiPlayer.Lib.Services
         // SMTC display after the user has already changed tracks.
         private int _smtcDisplayVersion;
 
+        // Queue ─ we maintain two lists so shuffle can be toggled without data loss
+        private List<MediaFile> _originalQueue = new();
+        private List<MediaFile> _shuffledQueue = new();
+        private int _currentIndex = -1;
+        private bool _isShuffled;
+        private RepeatModeType _repeatMode = RepeatModeType.None;
+
+        // Playback state
+        private MediaFile _currentMedia;
+        private bool _isPlaying;
+        private bool _isLoading;
+        private TimeSpan _currentPosition;
+        private TimeSpan _totalDuration;
+        private double _volume;
+        private double _playbackRate = 1.0;
+        private bool _disposed;
+
+        // SMTC timeline update timer (fires every ~1 s while playing)
+        private Timer _timelineTimer;
+
+        // Drives PositionChanged/CurrentPosition on a steady cadence while playing.
+        // MediaPlaybackSession.PositionChanged (see OnPositionChanged) is NOT reliably
+        // periodic — with FFmpegInteropX in particular it can fire sparsely or in bursts,
+        // which is what made the slider/elapsed-time look jerky and "inaccurate every
+        // second". Polling PlaybackSession.Position directly on a fixed UI-thread timer
+        // gives a smooth, predictable update rate regardless of how the underlying engine
+        // chooses to raise its own event.
+        private DispatcherTimer _positionPollTimer;
+        private static readonly TimeSpan PositionPollInterval = TimeSpan.FromMilliseconds(200);
+
+        // FFmpegInteropX source currently loaded
+        private FFmpegMediaSource _ffmpegSource;
+
+        // Active queue is either original or shuffled
+        private List<MediaFile> ActiveQueue => _isShuffled ? _shuffledQueue : _originalQueue;
+
         // ───────────────────────────────────────────────────────────────────────
         //  Events
         // ───────────────────────────────────────────────────────────────────────
 
+        /// <summary>Fired when the current media changes (null = cleared).</summary>
         public event EventHandler<MediaFile> MediaChanged;
+
+        /// <summary>Fired when play/pause state changes.  Arg = isPlaying.</summary>
         public event EventHandler<bool> PlaybackStateChanged;
+
+        /// <summary>Fired on every position tick (~250 ms).</summary>
         public event EventHandler<TimeSpan> PositionChanged;
+
+        /// <summary>Fired when the natural duration is known for the loaded file.</summary>
         public event EventHandler<TimeSpan> DurationChanged;
-        public event EventHandler<double> VolumeChanged;
+
+        /// <summary>Fired whenever the queue list is mutated.</summary>
         public event EventHandler QueueChanged;
+
+        /// <summary>Fired when a media file fails to load/play. Arg = error description.</summary>
         public event EventHandler<string> MediaFailed;
+
+        /// <summary>Fired when the last item in the queue finishes and RepeatMode is None.</summary>
         public event EventHandler PlaybackCompleted;
 
         public event PropertyChangedEventHandler PropertyChanged;
+
+        public event EventHandler<double> VolumeChanged;
 
         // ───────────────────────────────────────────────────────────────────────
         //  Public properties
         // ───────────────────────────────────────────────────────────────────────
 
+        /// <summary>A read-only snapshot of the active queue (original or shuffled).</summary>
         public IReadOnlyList<MediaFile> Queue => ActiveQueue.AsReadOnly();
 
         public MediaFile CurrentMedia => _currentMedia;
@@ -119,22 +175,6 @@ namespace SinaiPlayer.Lib.Services
         public RepeatModeType RepeatMode => _repeatMode;
         public TimeSpan TotalDuration => _totalDuration;
 
-        /// <summary>
-        /// Volume exposed as 0.0-1.0. LibVLC uses an integer 0-100 internally.
-        /// Keeping this normalized prevents navigation/surface recreation from
-        /// changing the user's selected volume.
-        /// </summary>
-        public double Volume
-        {
-            get => _volume;
-            set
-            {
-                _volume = (int)Math.Round(value);
-                _player.Volume = (int)Math.Round(value);
-                Notify();
-            }
-        }
-
         public bool CanGoNext
             => ActiveQueue.Count > 0
             && (_currentIndex < ActiveQueue.Count - 1 || _repeatMode != RepeatModeType.None);
@@ -143,17 +183,30 @@ namespace SinaiPlayer.Lib.Services
             => ActiveQueue.Count > 0
             && (_currentIndex > 0 || _repeatMode != RepeatModeType.None);
 
+        /// <summary>
+        /// Current playback position.  Setting this seeks to the given time.
+        /// </summary>
         public TimeSpan CurrentPosition
         {
             get => _currentPosition;
             set => Seek(value);
         }
 
+        public double Volume
+        {
+            get => _volume;
+            set
+            {
+                _volume = Math.Clamp(value, 0.0, 100.0) / 100.0;
+                _player.Volume = Math.Clamp(value, 0.0, 100.0) / 100.0;
+                Notify();
+            }
+        }
 
         public bool IsMuted
         {
-            get => _player.Mute;
-            set { _player.Mute = value; Notify(); }
+            get => _player.IsMuted;
+            set { _player.IsMuted = value; Notify(); }
         }
 
         public double PlaybackRate
@@ -161,17 +214,15 @@ namespace SinaiPlayer.Lib.Services
             get => _playbackRate;
             set
             {
-                _playbackRate = MathExtensions.Clamp(value, 0.25, 4.0);
-                _player.SetRate((float)_playbackRate);
+                _playbackRate = Math.Clamp(value, 0.25, 4.0);
+                _player.PlaybackSession.PlaybackRate = _playbackRate;
                 Notify();
             }
         }
 
         /// <summary>
-        /// LibVLCSharp's MediaPlayer — NOT bindable directly to XAML like the old
-        /// Windows.Media.Playback.MediaPlayer was. Use AttachRenderSurface() with a
-        /// VideoView instead. Exposed here for callers that need direct access
-        /// (e.g. custom overlays, extra event subscriptions).
+        /// Exposes the underlying MediaPlayer so XAML <c>MediaPlayerElement</c> can bind to it.
+        /// <code>videoElement.SetMediaPlayer(MediaPlayerService.Instance.MediaPlayerInstance);</code>
         /// </summary>
         public MediaPlayer MediaPlayerInstance => _player;
 
@@ -183,224 +234,54 @@ namespace SinaiPlayer.Lib.Services
         {
             _ui = ui ?? throw new ArgumentNullException(nameof(ui));
 
-            // Core() only needs to run once per process; safe to call repeatedly.
-            Core.Initialize();
-
-            // Confirmed 3.3.0-safe constructor shape: LibVLC(params string[] options).
-            // No bool overload is assumed here — that avoided a real risk of a
-            // "no constructor takes N arguments" error on this exact line.
-            _libVLC = new LibVLC("--no-osd", "--no-snapshot-preview");
-
-            _player = new MediaPlayer(_libVLC);
-            Volume = PreferenceUtils.GetVolume();
+            _player = new MediaPlayer
+            {
+                AudioCategory = MediaPlayerAudioCategory.Media,   // Needed for SMTC + bg audio
+                AutoPlay = false,
+                Volume = PreferenceUtils.GetVolume()
+            };
 
             HookPlayerEvents();
             SetupSmtc();
 
+            // SMTC timeline update every 1 second
             _timelineTimer = new Timer(
                 _ => PushSmtcTimeline(),
                 null,
                 TimeSpan.FromSeconds(1),
                 TimeSpan.FromSeconds(1));
-        }
 
-        // Volume
-        public void SetVolume(double value)
-        {
-            Volume = value;
-            PreferenceUtils.SetVolume(value);
-        }
-
-        public void ToggleMute()
-        {
-            if (_volume == 0)
+            // Runs on the UI dispatcher already, so PositionChanged/Notify below can fire
+            // straight from the tick with no RunOnUI hop. Started/stopped alongside actual
+            // playback state (see OnPlaybackStateChanged) so it isn't ticking while paused.
+            _positionPollTimer = new DispatcherTimer
             {
-                Volume = PreferenceUtils.GetVolume();
-            }
-            else
-            {
-                Volume = 0;
-            }
-        }
-
-        // Speed
-        public void SetPlaybackRate(double value)
-        {
-            PlaybackRate = value;
-            //PreferenceUtils.SetVolume(value);
-        }
-
-        /// <summary>
-        /// Connects the LibVLC player to the UWP VideoView swap chain.
-        ///
-        /// UWP binds the swap-chain options to the LibVLC instance itself, so a new
-        /// VideoView surface requires a new LibVLC/MediaPlayer pair. When navigation
-        /// destroys and recreates the VideoView, we rebuild the player but preserve the
-        /// current file, playback position, volume, mute state, playback rate and
-        /// playing/paused state.
-        /// </summary>
-        public MediaPlayer AttachVideoSurface(string[] swapChainOptions)
-        {
-            if (swapChainOptions == null)
-                throw new ArgumentNullException(nameof(swapChainOptions));
-
-            // Do not rebuild while the current VideoView is still using this surface.
-            if (_videoSurfaceAttached)
-                return _player;
-
-            _videoSurfaceAttached = true;
-
-            // Capture playback state BEFORE disposing the old player.
-            var mediaToRestore = _currentMedia;
-            long savedPositionMs = 0;
-            bool wasPlaying = _isPlaying;
-            int savedVolume = _player != null ? _player.Volume : (int)Math.Round(_volume);
-            bool savedMute = _player != null && _player.Mute;
-            double savedRate = _playbackRate;
-
-            try
-            {
-                if (_player != null)
-                {
-                    try
-                    {
-                        if (_player.Time > 0)
-                            savedPositionMs = _player.Time;
-                    }
-                    catch
-                    {
-                        savedPositionMs = (long)Math.Max(0, _currentPosition.TotalMilliseconds);
-                    }
-
-                    if (_player.State == VLCState.Playing)
-                        wasPlaying = true;
-                }
-            }
-            catch
-            {
-                savedPositionMs = (long)Math.Max(0, _currentPosition.TotalMilliseconds);
-            }
-
-            savedPositionMs = Math.Max(0, savedPositionMs);
-
-            UnhookPlayerEvents();
-            DisposeCurrentMedia();
-
-            try { _player?.Stop(); } catch { }
-            try { _player?.Dispose(); } catch { }
-            try { _libVLC?.Dispose(); } catch { }
-
-            var options = new List<string>
-            {
-                "--no-osd",
-                "--no-snapshot-preview"
+                Interval = PositionPollInterval
             };
-            options.AddRange(swapChainOptions);
-
-            _libVLC = new LibVLC(options.ToArray());
-            _player = new MediaPlayer(_libVLC);
-            _player.Volume = savedVolume;
-            _volume = savedVolume / 100.0;
-            _player.Mute = savedMute;
-            _player.SetRate((float)savedRate);
-
-            HookPlayerEvents();
-
-            // A newly-created LibVLC player has no media. Restore the currently playing
-            // file asynchronously without changing _currentMedia or resetting the UI
-            // position to zero.
-            if (mediaToRestore != null)
-            {
-                _ = RestorePlaybackAfterSurfaceRebuildAsync(
-                    mediaToRestore,
-                    savedPositionMs,
-                    wasPlaying);
-            }
-
-            return _player;
+            _positionPollTimer.Tick += (_, _) => PollPosition();
         }
 
-        /// <summary>
-        /// Marks the current UWP VideoView surface as detached. The next VideoView
-        /// instance will therefore rebuild LibVLC with its new swap-chain options.
-        /// Playback itself is intentionally NOT stopped.
-        /// </summary>
-        public void ReleaseVideoSurface()
+        /// <summary>Reads the live engine position and republishes it — see <see cref="_positionPollTimer"/>.</summary>
+        private void PollPosition()
         {
-            _videoSurfaceAttached = false;
-        }
-
-        private async Task RestorePlaybackAfterSurfaceRebuildAsync(
-            MediaFile file,
-            long positionMs,
-            bool wasPlaying)
-        {
-            if (file == null || _player == null || _libVLC == null)
+            if (_player.PlaybackSession.PlaybackState != MediaPlaybackState.Playing)
                 return;
 
-            try
-            {
-                await StorageFile.GetFileFromPathAsync(file.Path);
-
-                DisposeCurrentMedia();
-                _currentLibVlcMedia = new Media(_libVLC, file.Path, FromType.FromPath);
-
-                bool started = _player.Play(_currentLibVlcMedia);
-                if (!started)
-                    throw new Exception("LibVLC failed to restore playback after the video surface was recreated.");
-
-                // Wait until LibVLC has opened the media before applying the position.
-                // This avoids the seek being silently lost while the decoder is opening.
-                for (int i = 0; i < 40; i++)
-                {
-                    if (_player.State == VLCState.Playing)
-                        break;
-
-                    await Task.Delay(50);
-                }
-
-                if (_player.IsSeekable && positionMs > 0)
-                {
-                    long durationMs = _player.Length;
-                    long target = durationMs > 0
-                        ? Math.Min(positionMs, durationMs - 1)
-                        : positionMs;
-
-                    if (target > 0)
-                        _player.Time = target;
-                }
-
-                _currentPosition = TimeSpan.FromMilliseconds(Math.Max(0, positionMs));
-                Notify(nameof(CurrentPosition));
-
-                if (wasPlaying)
-                {
-                    _isPlaying = true;
-                    _smtc.PlaybackStatus = MediaPlaybackStatus.Playing;
-                }
-                else
-                {
-                    _player.Pause();
-                    _isPlaying = false;
-                    _smtc.PlaybackStatus = MediaPlaybackStatus.Paused;
-                }
-
-                Notify(nameof(IsPlaying));
-                PushSmtcTimeline();
-            }
-            catch (Exception ex)
-            {
-                Debug.WriteLine("RestorePlaybackAfterSurfaceRebuild failed: " + ex);
-                MediaFailed?.Invoke(this,
-                    $"[{file.FileName}] Failed to restore video after navigating back: {ex.Message}");
-            }
+            _currentPosition = _player.PlaybackSession.Position;
+            PositionChanged?.Invoke(this, _currentPosition);
+            Notify(nameof(CurrentPosition));
         }
 
-
         // ───────────────────────────────────────────────────────────────────────
-        //  Queue management  (UNCHANGED — no engine-specific APIs here)
+        //  Queue management
         // ───────────────────────────────────────────────────────────────────────
 
+        /// <summary>
+        /// Replaces the current queue and starts playback at <paramref name="startIndex"/>.
+        /// </summary>
+        /// <param name="files">New list of media files.</param>
+        /// <param name="startIndex">Index to begin playing from.</param>
+        /// <param name="autoPlay">Start playing immediately.</param>
         public async Task SetQueueAsync(IEnumerable<MediaFile> files, int startIndex = 0, bool autoPlay = true)
         {
             if (files is null) throw new ArgumentNullException(nameof(files));
@@ -411,17 +292,27 @@ namespace SinaiPlayer.Lib.Services
             StopInternal(clearSource: true);
 
             _originalQueue = list;
-            _currentIndex = MathExtensions.Clamp(startIndex, 0, list.Count - 1);
+            int originalIndex = Math.Clamp(startIndex, 0, list.Count - 1);
 
             if (_isShuffled)
-                _shuffledQueue = BuildShuffledQueue(pinOriginalIndex: _currentIndex);
+            {
+                _shuffledQueue = BuildShuffledQueue(pinOriginalIndex: originalIndex);
+                _currentIndex = 0;
+            }
+            else
+            {
+                _currentIndex = originalIndex;
+            }
 
+            System.Diagnostics.Debug.WriteLine($"[SetQueueAsync] BEFORE OnQueueChanged: _currentIndex={_currentIndex}");
             OnQueueChanged();
+            System.Diagnostics.Debug.WriteLine($"[SetQueueAsync] AFTER OnQueueChanged: _currentIndex={_currentIndex}");
 
             if (autoPlay)
                 await PlayAtIndexAsync(_currentIndex);
         }
 
+        /// <summary>Inserts a file at position 0 (very front) of the queue.</summary>
         public void AddQueueItemFirst(MediaFile file)
         {
             if (file is null) return;
@@ -429,11 +320,13 @@ namespace SinaiPlayer.Lib.Services
             _originalQueue.Insert(0, file);
             if (_isShuffled) _shuffledQueue.Insert(0, file);
 
+            // Current index shifts by 1 because everything moved forward
             if (_currentIndex >= 0) _currentIndex++;
 
             OnQueueChanged();
         }
 
+        /// <summary>Inserts a file immediately after the current track ("Play Next").</summary>
         public void PlayNext(MediaFile file)
         {
             if (file is null) return;
@@ -445,6 +338,7 @@ namespace SinaiPlayer.Lib.Services
             OnQueueChanged();
         }
 
+        /// <summary>Appends a file to the end of the queue.</summary>
         public void AddQueueItemLast(MediaFile file)
         {
             if (file is null) return;
@@ -455,16 +349,17 @@ namespace SinaiPlayer.Lib.Services
             OnQueueChanged();
         }
 
+        /// <summary>Inserts a file at an arbitrary index in the active queue.</summary>
         public void InsertQueueItem(int index, MediaFile file)
         {
             if (file is null) return;
 
-            index = MathExtensions.Clamp(index, 0, ActiveQueue.Count);
+            index = Math.Clamp(index, 0, ActiveQueue.Count);
 
             if (_isShuffled)
             {
                 _shuffledQueue.Insert(index, file);
-                _originalQueue.Add(file);
+                _originalQueue.Add(file);          // order in original does not matter
             }
             else
             {
@@ -476,12 +371,14 @@ namespace SinaiPlayer.Lib.Services
             OnQueueChanged();
         }
 
+        /// <summary>Removes a specific media file from the active queue.</summary>
         public async Task RemoveQueueItemAsync(MediaFile file)
         {
             int idx = ActiveQueue.IndexOf(file);
             if (idx >= 0) await RemoveQueueItemAtAsync(idx);
         }
 
+        /// <summary>Removes the item at <paramref name="index"/> from the active queue.</summary>
         public async Task RemoveQueueItemAtAsync(int index)
         {
             if (index < 0 || index >= ActiveQueue.Count) return;
@@ -492,11 +389,12 @@ namespace SinaiPlayer.Lib.Services
             if (_isShuffled)
             {
                 _shuffledQueue.RemoveAt(index);
-                _originalQueue.Remove(removed);
+                _originalQueue.Remove(removed);     // remove by reference
             }
             else
             {
                 _originalQueue.RemoveAt(index);
+                // _shuffledQueue is not in use; leave it stale
             }
 
             if (index < _currentIndex)
@@ -515,6 +413,7 @@ namespace SinaiPlayer.Lib.Services
 
             OnQueueChanged();
         }
+
 
         public async Task RemoveFilesFromQueueAsync(IEnumerable<string> paths)
         {
@@ -637,6 +536,7 @@ namespace SinaiPlayer.Lib.Services
             OnQueueChanged();
         }
 
+        /// <summary>Stops playback and removes every item from the queue.</summary>
         public void ClearQueue()
         {
             StopInternal(clearSource: true);
@@ -650,57 +550,21 @@ namespace SinaiPlayer.Lib.Services
             Notify(nameof(CurrentMedia));
         }
 
-        /// <summary>
-        /// Reorders the authoritative queue.
-        ///
-        /// When shuffle is disabled, ActiveQueue is _originalQueue, so the move
-        /// directly changes the queue used by NextAsync/PreviousAsync.
-        ///
-        /// When shuffle is enabled, the move changes the current shuffled queue.
-        /// The original queue remains unchanged so disabling shuffle can restore
-        /// the user's original ordering.
-        ///
-        /// PlayerViewModel is synchronized through OnQueueChanged(), making the
-        /// reordered queue visible to every UI that consumes the global view model.
-        /// </summary>
+        /// <summary>Moves an item from one position to another within the active queue.</summary>
         public void MoveQueueItem(int from, int to)
         {
-            var activeQueue = ActiveQueue;
+            var q = ActiveQueue;
+            if (from < 0 || from >= q.Count || to < 0 || to >= q.Count || from == to) return;
 
-            if (activeQueue == null ||
-                from < 0 ||
-                from >= activeQueue.Count ||
-                to < 0 ||
-                to >= activeQueue.Count ||
-                from == to)
-            {
-                return;
-            }
+            var item = q[from];
+            q.RemoveAt(from);
+            q.Insert(to, item);
 
-            var item = activeQueue[from];
+            if (_currentIndex == from) _currentIndex = to;
+            else if (from < _currentIndex && to >= _currentIndex) _currentIndex--;
+            else if (from > _currentIndex && to <= _currentIndex) _currentIndex++;
 
-            activeQueue.RemoveAt(from);
-            activeQueue.Insert(to, item);
-
-            // Preserve the current playing item when its position changes.
-            if (_currentMedia != null)
-                _currentIndex = activeQueue.IndexOf(_currentMedia);
-            else if (_currentIndex == from)
-                _currentIndex = to;
-            else if (from < _currentIndex && to >= _currentIndex)
-                _currentIndex--;
-            else if (from > _currentIndex && to <= _currentIndex)
-                _currentIndex++;
-
-            if (_currentIndex < 0 && activeQueue.Count > 0)
-                _currentIndex = 0;
-
-            PlayerViewModel.Instance.CurrentIndex = _currentIndex;
-
-            // One authoritative synchronization point.
             OnQueueChanged();
-
-            Notify(nameof(CurrentIndex));
         }
 
         /// <summary>
@@ -728,9 +592,11 @@ namespace SinaiPlayer.Lib.Services
         //  Playback controls
         // ───────────────────────────────────────────────────────────────────────
 
+        /// <summary>Loads and plays the item at the given queue index.</summary>
         public async Task PlayAtIndexAsync(int index)
         {
             if (ActiveQueue.Count == 0 || index < 0 || index >= ActiveQueue.Count) return;
+            System.Diagnostics.Debug.WriteLine($"[PlayAtIndexAsync] called with index={index}");
             _currentIndex = index;
 
             PlayerViewModel.Instance.CurrentIndex = _currentIndex;
@@ -738,6 +604,10 @@ namespace SinaiPlayer.Lib.Services
             await LoadAndPlayAsync(ActiveQueue[index]);
         }
 
+        /// <summary>
+        /// Plays a file.  If it is already in the queue, jumps to it;
+        /// otherwise appends it and plays.
+        /// </summary>
         public async Task PlayFileAsync(MediaFile file)
         {
             int idx = ActiveQueue.IndexOf(file);
@@ -750,35 +620,40 @@ namespace SinaiPlayer.Lib.Services
             }
         }
 
+        /// <summary>Toggles between playing and paused.</summary>
         public void TogglePlayPause()
         {
-            if (_player.State == VLCState.Playing)
+            if (_player.PlaybackSession.PlaybackState == MediaPlaybackState.Playing)
                 Pause();
             else
                 Play();
         }
 
+        /// <summary>Resumes playback (no-op if nothing is loaded).</summary>
         public void Play()
         {
             if (_currentMedia is null) return;
-            try
-            {
-                _player.Play();
-            }
-            catch (Exception ex)
-            {
-                Debug.WriteLine("Service Play failed: " + ex);
-            }
+            _player.Play();
         }
 
+        /// <summary>Pauses playback.</summary>
         public void Pause()
         {
             _player.Pause();
             _smtc.PlaybackStatus = MediaPlaybackStatus.Paused;
         }
 
+        /// <summary>
+        /// Stops playback and resets position to 0.
+        /// Pass <c>true</c> to also clear the media source.
+        /// </summary>
         public void Stop() => StopInternal(clearSource: false);
 
+        /// <summary>
+        /// Advances to the next track.
+        /// Respects RepeatModeType: <see cref="RepeatModeType.One"/> replays current;
+        /// <see cref="RepeatModeType.All"/> wraps around the queue.
+        /// </summary>
         public async Task NextAsync()
         {
             if (ActiveQueue.Count == 0) return;
@@ -795,7 +670,7 @@ namespace SinaiPlayer.Lib.Services
             {
                 if (_repeatMode == RepeatModeType.All)
                 {
-                    if (_isShuffled) ReshuffleQueue();
+                    if (_isShuffled) ReshuffleQueue();  // fresh shuffle on loop
                     next = 0;
                 }
                 else
@@ -809,11 +684,15 @@ namespace SinaiPlayer.Lib.Services
             await PlayAtIndexAsync(next);
         }
 
+        /// <summary>
+        /// Goes to the previous track.
+        /// If more than 3 seconds have elapsed, the current track restarts instead.
+        /// </summary>
         public async Task PreviousAsync()
         {
             if (ActiveQueue.Count == 0) return;
 
-            if (_player.Time > 3000) // ms
+            if (_player.PlaybackSession.Position.TotalSeconds > 3.0)
             {
                 Seek(TimeSpan.Zero);
                 return;
@@ -827,41 +706,77 @@ namespace SinaiPlayer.Lib.Services
             await PlayAtIndexAsync(prev);
         }
 
-
+        /// <summary>Seeks to an absolute position, clamped to [0, duration].</summary>
         public void Seek(TimeSpan position)
         {
-            if (!_player.IsSeekable) return;
+            if (!_player.PlaybackSession.CanSeek) return;
             var clamped = TimeSpan.FromTicks(
-                MathExtensions.Clamp(position.Ticks, 0, _totalDuration.Ticks));
-            _player.Time = (long)clamped.TotalMilliseconds;
+                Math.Clamp(position.Ticks, 0, _totalDuration.Ticks));
+            _player.PlaybackSession.Position = clamped;
         }
 
-        public void SeekRelative(double seconds)
-            => Seek(TimeSpan.FromMilliseconds(_player.Time) + TimeSpan.FromSeconds(seconds));
+        /// <summary>Seeks forward (+) or backward (-) by the given number of seconds.</summary>
 
+
+        /// <summary>
+        /// Seeks forward or backward relative to the current playback position.
+        /// Positive values seek forward; negative values seek backward.
+        /// The resulting position is clamped between zero and the media duration.
+        /// </summary>
+        public void FastSeek(TimeSpan offset)
+        {
+            if (!_player.PlaybackSession.CanSeek)
+                return;
+
+            TimeSpan currentPosition = _player.PlaybackSession.Position;
+
+            // Calculate the target position and clamp it to the media duration.
+            long targetTicks;
+
+            try
+            {
+                targetTicks = checked(currentPosition.Ticks + offset.Ticks);
+            }
+            catch (OverflowException)
+            {
+                targetTicks = offset.Ticks > 0
+                    ? long.MaxValue
+                    : long.MinValue;
+            }
+
+            TimeSpan targetPosition = TimeSpan.FromTicks(
+                Math.Clamp(targetTicks, 0L, _totalDuration.Ticks));
+
+            Seek(targetPosition);
+        }
+          
+        public void SeekRelative(double seconds)
+            => Seek(_player.PlaybackSession.Position + TimeSpan.FromSeconds(seconds));
 
         // ───────────────────────────────────────────────────────────────────────
         //  Shuffle & Repeat
         // ───────────────────────────────────────────────────────────────────────
 
-        // Shuffle Mode
+        /// <summary>Toggles shuffle on/off.</summary>
         public void ToggleShuffle()
         {
             _isShuffled = !_isShuffled;
 
             if (_isShuffled)
             {
-                int originalPinIndex = _currentMedia is null
-                    ? 0 : _originalQueue.IndexOf(_currentMedia);
-
+                // Pin currently-playing track at the front of the shuffle
+                int originalPinIndex = _currentMedia != null
+                    ? _originalQueue.IndexOf(_currentMedia)
+                    : 0;
                 _shuffledQueue = BuildShuffledQueue(pinOriginalIndex: originalPinIndex);
-                _currentIndex = 0;
+                _currentIndex = 0;   // pinned item is always at 0 in shuffled list
             }
             else
             {
-                _currentIndex = _currentMedia is null
-                    ? 0 : _originalQueue.IndexOf(_currentMedia);
-
+                // Switch back: find current media in original order
+                _currentIndex = _currentMedia != null
+                    ? _originalQueue.IndexOf(_currentMedia)
+                    : 0;
                 if (_currentIndex < 0) _currentIndex = 0;
             }
 
@@ -870,60 +785,32 @@ namespace SinaiPlayer.Lib.Services
             QueueChanged?.Invoke(this, EventArgs.Empty);
         }
 
-        private List<MediaFile> BuildShuffledQueue(int pinOriginalIndex = -1)
-        {
-            var shuffled = new List<MediaFile>(_originalQueue);
-            MediaFile pinned = pinOriginalIndex >= 0 && pinOriginalIndex < _originalQueue.Count
-                ? _originalQueue[pinOriginalIndex]
-                : null;
-
-            var rng = new Random();
-            for (int i = shuffled.Count - 1; i > 0; i--)
-            {
-                int j = rng.Next(i + 1);
-                MediaFile temp = shuffled[i];
-                shuffled[i] = shuffled[j];
-                shuffled[j] = temp;
-            }
-
-            if (pinned != null)
-            {
-                shuffled.Remove(pinned);
-                shuffled.Insert(0, pinned);
-            }
-
-            return shuffled;
-        }
-
-
+        /// <summary>Sets shuffle explicitly.</summary>
         public void SetShuffle(bool enabled)
         {
             if (_isShuffled != enabled) ToggleShuffle();
         }
 
-        private void ReshuffleQueue()
-        {
-            _shuffledQueue = BuildShuffledQueue(pinOriginalIndex: -1);
-        }
-
-        // Repeat Mode
-
+        /// <summary>Cycles None → All → One → None.</summary>
         public void CycleRepeatMode()
-        {
+        { 
             switch (_repeatMode)
             {
-                case RepeatModeType.All:
-                    SetRepeatMode(RepeatModeType.One);
-                    break;
-                case RepeatModeType.One:
-                    SetRepeatMode(RepeatModeType.None);
-                    break;
                 case RepeatModeType.None:
                     SetRepeatMode(RepeatModeType.All);
+                        break;
+                case RepeatModeType.All:
+                    SetRepeatMode(RepeatModeType.One); 
                     break;
+                default:
+                    SetRepeatMode(RepeatModeType.None);
+                    break;
+
             }
+
         }
 
+        /// <summary>Sets the repeat mode explicitly.</summary>
         public void SetRepeatMode(RepeatModeType mode)
         {
             _repeatMode = mode;
@@ -932,8 +819,34 @@ namespace SinaiPlayer.Lib.Services
             Notify(nameof(CanGoPrevious));
         }
 
+        /// <summary>Sets the volume.</summary>
+        public void SetVolume(double value)
+        {
+            Volume = value;
+            PreferenceUtils.SetVolume(value);
+        }
+
+        /// <summary>Toggle mute.</summary>
+        public void ToggleMute()
+        {
+            if (_volume == 0)
+            {
+                Volume = PreferenceUtils.GetVolume();
+            }
+            else
+            {
+                Volume = 0;
+            }
+        }
+
+        /// <summary>Sets playback speed.</summary>
+        public void SetPlaybackRate(double value)
+        {
+            PlaybackRate = value;
+        }
+
         // ───────────────────────────────────────────────────────────────────────
-        //  LibVLCSharp — Load & Play
+        //  FFmpegInteropX — Load & Play
         // ───────────────────────────────────────────────────────────────────────
 
         private async Task LoadAndPlayAsync(MediaFile file)
@@ -943,9 +856,10 @@ namespace SinaiPlayer.Lib.Services
             SetLoading(true);
             _smtc.PlaybackStatus = MediaPlaybackStatus.Changing;
 
+            // Optimistically update UI with the new track info
             _currentMedia = file;
             _currentPosition = TimeSpan.Zero;
-            _totalDuration = file.Duration != null ? file.Duration : TimeSpan.Zero;
+            _totalDuration = file.Duration != default ? file.Duration : TimeSpan.Zero;
 
             MediaChanged?.Invoke(this, file);
             UpdateSmtcDisplay(file);
@@ -956,19 +870,39 @@ namespace SinaiPlayer.Lib.Services
 
             try
             {
-                // Same requirement as before: broadFileSystemAccess in Package.appxmanifest,
-                // since we're handed a bare filesystem path.
-                _ = await StorageFile.GetFileFromPathAsync(file.Path);
+                // ── 1. Dispose previous FFmpegMediaSource ──────────────────────
+                DisposeFfmpegSource();
 
-                DisposeCurrentMedia();
+                // ── 2. Get StorageFile from path and open a read stream ────────
+                //    Requires broadFileSystemAccess in Package.appxmanifest!
+                var storageFile = await StorageFile.GetFileFromPathAsync(file.Path);
+                var readStream = await storageFile.OpenAsync(FileAccessMode.Read);
 
-                _currentLibVlcMedia = new Media(_libVLC, file.Path, FromType.FromPath);
+                // ── 3. Configure FFmpegInteropX ────────────────────────────────
+                var config = new MediaSourceConfig();
 
-                bool started = _player.Play(_currentLibVlcMedia);
-                if (!started)
-                    throw new Exception("LibVLC failed to start playback for this file.");
+                // Optional tweaks (un-comment as needed):
+                // config.Video.HardwareDecoderStatus = HardwareDecoderStatus.Auto;
+                // config.Audio.DefaultBufferSizeInMs  = 250;
+                // config.PassthroughAudioMP3           = true;
+                // config.PassthroughAudioAAC           = true;
 
-                await TileService.ShowLiveTile(CurrentMedia);
+                // ── 4. Create FFmpegMediaSource ────────────────────────────────
+                // FFmpegInteropX 2.x has no CreateFromFileAsync overload — it only
+                // exposes CreateFromStreamAsync(IRandomAccessStream, config) and
+                // CreateFromUriAsync(string, config). The FFmpegMediaSource takes
+                // ownership of readStream and disposes it when itself disposed.
+                _ffmpegSource = await FFmpegMediaSource.CreateFromStreamAsync(readStream, config);
+
+                if (_ffmpegSource == null)
+                    throw new Exception("FFmpegInteropX Failed to create media source");
+
+                // ── 5. Wrap in a MediaPlaybackItem and hand to MediaPlayer ─────
+                var item = _ffmpegSource.CreateMediaPlaybackItem();
+                _player.Source = item;
+
+                // ── 6. Start playback ──────────────────────────────────────────
+                _player.Play();
             }
             catch (UnauthorizedAccessException ex)
             {
@@ -991,101 +925,116 @@ namespace SinaiPlayer.Lib.Services
         private async Task HandleLoadError(MediaFile file, string reason)
         {
             MediaFailed?.Invoke(this, $"[{file.FileName}] {reason}");
-            await Task.Delay(300);
-            await NextAsync();
+            await Task.Delay(300);    // brief pause so the UI can show the error
+            await NextAsync();        // auto-skip broken file
         }
 
-        private void DisposeCurrentMedia()
+        private void DisposeFfmpegSource()
         {
-            try { _currentLibVlcMedia?.Dispose(); } catch { /* ignore */ }
-            _currentLibVlcMedia = null;
+            try { _ffmpegSource?.Dispose(); } catch { /* ignore */ }
+            _ffmpegSource = null;
         }
 
         // ───────────────────────────────────────────────────────────────────────
-        //  LibVLCSharp MediaPlayer event handlers
-        //  NOTE: these fire on a libvlc-internal thread, never the UI thread —
-        //  everything routes through RunOnUI(), same pattern as before.
+        //  MediaPlayer event handlers
         // ───────────────────────────────────────────────────────────────────────
 
         private void HookPlayerEvents()
         {
-            _player.Playing += OnPlaying;
-            _player.Paused += OnPaused;
-            _player.Stopped += OnStopped;
-            _player.EndReached += OnEndReached;
-            _player.EncounteredError += OnEncounteredError;
-            _player.TimeChanged += OnTimeChanged;
-            _player.LengthChanged += OnLengthChanged;
+            _player.MediaOpened += OnMediaOpened;
+            _player.MediaFailed += OnMediaFailed;
+            _player.MediaEnded += OnMediaEnded;
+            _player.PlaybackSession.PlaybackStateChanged += OnPlaybackStateChanged;
+            _player.PlaybackSession.PositionChanged += OnPositionChanged;
+            _player.PlaybackSession.NaturalDurationChanged += OnDurationChanged;
             _player.VolumeChanged += OnVolumeChanged;
         }
 
+
         private void UnhookPlayerEvents()
         {
-            _player.Playing -= OnPlaying;
-            _player.Paused -= OnPaused;
-            _player.Stopped -= OnStopped;
-            _player.EndReached -= OnEndReached;
-            _player.EncounteredError -= OnEncounteredError;
-            _player.TimeChanged -= OnTimeChanged;
-            _player.LengthChanged -= OnLengthChanged;
+            _player.MediaOpened -= OnMediaOpened;
+            _player.MediaFailed -= OnMediaFailed;
+            _player.MediaEnded -= OnMediaEnded;
+            _player.PlaybackSession.PlaybackStateChanged -= OnPlaybackStateChanged;
+            _player.PlaybackSession.PositionChanged -= OnPositionChanged;
+            _player.PlaybackSession.NaturalDurationChanged -= OnDurationChanged;
             _player.VolumeChanged -= OnVolumeChanged;
         }
 
-        private void OnPlaying(object sender, EventArgs e)
+        private void OnMediaOpened(MediaPlayer sender, object _)
         {
             RunOnUI(() =>
             {
-                _isPlaying = true;
                 _smtc.PlaybackStatus = MediaPlaybackStatus.Playing;
                 SetLoading(false);
-                PlaybackStateChanged?.Invoke(this, true);
-                Notify(nameof(IsPlaying));
             });
         }
 
-        private void OnPaused(object sender, EventArgs e)
+        private void OnDurationChanged(MediaPlaybackSession sender, object _)
         {
             RunOnUI(() =>
             {
-                _isPlaying = false;
-                _smtc.PlaybackStatus = MediaPlaybackStatus.Paused;
-                PlaybackStateChanged?.Invoke(this, false);
-                Notify(nameof(IsPlaying));
+                _totalDuration = sender.NaturalDuration;
+                DurationChanged?.Invoke(this, _totalDuration);
+                Notify(nameof(TotalDuration));
+                PushSmtcTimeline();
             });
         }
 
-        private void OnStopped(object sender, EventArgs e)
-        {
-            RunOnUI(() =>
-            {
-                _isPlaying = false;
-                _smtc.PlaybackStatus = MediaPlaybackStatus.Stopped;
-                PlaybackStateChanged?.Invoke(this, false);
-                Notify(nameof(IsPlaying));
-            });
-        }
-
-        private void OnEndReached(object sender, EventArgs e)
-        {
-            // Firing NextAsync() directly from this callback re-enters LibVLC's own
-            // thread; hop to the UI thread first, same as the old MediaEnded handler.
-            RunOnUI(async () => await NextAsync());
-        }
-
-        private void OnEncounteredError(object sender, EventArgs e)
+        private void OnMediaFailed(MediaPlayer sender, MediaPlayerFailedEventArgs e)
         {
             RunOnUI(async () =>
             {
                 SetLoading(false);
-                MediaFailed?.Invoke(this, "LibVLC playback error (see libvlc log).");
+                MediaFailed?.Invoke(this, e.ErrorMessage);
                 await Task.Delay(200);
                 await NextAsync();
             });
         }
 
-        private void OnTimeChanged(object sender, MediaPlayerTimeChangedEventArgs e)
+        private void OnMediaEnded(MediaPlayer sender, object _)
         {
-            _currentPosition = TimeSpan.FromMilliseconds(e.Time);
+            RunOnUI(async () => await NextAsync());
+        }
+
+        private void OnPlaybackStateChanged(MediaPlaybackSession sender, object _)
+        {
+            RunOnUI(() =>
+            {
+                _isPlaying = sender.PlaybackState == MediaPlaybackState.Playing; 
+
+                switch (sender.PlaybackState)
+                {
+                    case MediaPlaybackState.Playing:
+                        _smtc.PlaybackStatus = MediaPlaybackStatus.Playing;
+                        break;
+                    case MediaPlaybackState.Paused:
+                        _smtc.PlaybackStatus = MediaPlaybackStatus.Paused;
+                        break;
+                    case MediaPlaybackState.None:
+                        _smtc.PlaybackStatus = MediaPlaybackStatus.Closed;
+                        break;
+                    default:
+                        _smtc.PlaybackStatus = MediaPlaybackStatus.Paused;
+                        break;
+
+                }
+
+                PlaybackStateChanged?.Invoke(this, _isPlaying);
+                Notify(nameof(IsPlaying));
+
+                if (_isPlaying)
+                    _positionPollTimer.Start();
+                else
+                    _positionPollTimer.Stop();
+            });
+        }
+
+        private void OnPositionChanged(MediaPlaybackSession sender, object _)
+        {
+            // Called on a background thread — update state, then notify on UI thread
+            _currentPosition = sender.Position;
             RunOnUI(() =>
             {
                 PositionChanged?.Invoke(this, _currentPosition);
@@ -1093,38 +1042,24 @@ namespace SinaiPlayer.Lib.Services
             });
         }
 
-        private void OnLengthChanged(object sender, MediaPlayerLengthChangedEventArgs e)
-        {
-            RunOnUI(() =>
-            {
-                _totalDuration = TimeSpan.FromMilliseconds(e.Length);
-                DurationChanged?.Invoke(this, _totalDuration);
-                Notify(nameof(TotalDuration));
-                PushSmtcTimeline();
-            });
-        }
 
-        private void OnVolumeChanged(object sender, MediaPlayerVolumeChangedEventArgs e)
+        private void OnVolumeChanged(MediaPlayer sender, object _)
         {
             RunOnUI(() =>
             {
-                // LibVLC reports volume as 0-100; expose/store it as 0.0-1.0.
-                _volume = MathExtensions.Clamp(e.Volume / 100.0, 0.0, 1.0);
+                _volume = sender.Volume;
                 VolumeChanged?.Invoke(this, _volume);
                 Notify(nameof(Volume));
             });
         }
 
         // ───────────────────────────────────────────────────────────────────────
-        //  System Media Transport Controls
-        //  Obtained via GetForCurrentView() instead of player.SystemMediaTransportControls,
-        //  since LibVLCSharp's MediaPlayer doesn't expose one. This API predates
-        //  Windows.Media.Playback.MediaPlayer, so it is safe on very old SDKs.
+        //  System Media Transport Controls  (notification + lock-screen + headset)
         // ───────────────────────────────────────────────────────────────────────
 
         private void SetupSmtc()
         {
-            _smtc = SystemMediaTransportControls.GetForCurrentView();
+            _smtc = _player.SystemMediaTransportControls;
 
             _smtc.IsEnabled = true;
             _smtc.IsPlayEnabled = true;
@@ -1134,20 +1069,24 @@ namespace SinaiPlayer.Lib.Services
             _smtc.IsStopEnabled = true;
             _smtc.IsFastForwardEnabled = true;
             _smtc.IsRewindEnabled = true;
+            //_smtc.IsPlaybackRateEnabled = true;
+            //_smtc.IsShuffleEnabled = true;
+            //_smtc.IsRepeatEnabled = true;
 
             _smtc.PlaybackStatus = MediaPlaybackStatus.Closed;
 
             _smtc.ButtonPressed += OnSmtcButton;
-            _smtc.PlaybackPositionChangeRequested += OnSmtcSeek;
+            _smtc.PlaybackRateChangeRequested += OnSmtcRateChange;
+            //_smtc.PositionChangeRequested += OnSmtcSeek;
             _smtc.ShuffleEnabledChangeRequested += OnSmtcShuffle;
             _smtc.AutoRepeatModeChangeRequested += OnSmtcRepeat;
-            // Note: there is no PlaybackRateChangeRequested hookup here — some very
-            // old SMTC surfaces (esp. phone) never expose a rate control anyway.
         }
 
-        private void OnSmtcButton(SystemMediaTransportControls _, SystemMediaTransportControlsButtonPressedEventArgs e)
+        private void OnSmtcButton(SystemMediaTransportControls _,
+            SystemMediaTransportControlsButtonPressedEventArgs e)
         {
-            RunOnUI(async () => {
+            _ui.TryEnqueue(async () =>
+            {
                 switch (e.Button)
                 {
                     case SystemMediaTransportControlsButton.Play: Play(); break;
@@ -1159,19 +1098,24 @@ namespace SinaiPlayer.Lib.Services
                     case SystemMediaTransportControlsButton.Rewind: SeekRelative(-10); break;
                 }
             });
-
         }
 
-        private void OnSmtcSeek(SystemMediaTransportControls _, PlaybackPositionChangeRequestedEventArgs e)
-            => RunOnUI(() => Seek(e.RequestedPlaybackPosition));
+        private void OnSmtcRateChange(SystemMediaTransportControls _,
+            PlaybackRateChangeRequestedEventArgs e)
+            => _ui.TryEnqueue(() => PlaybackRate = e.RequestedPlaybackRate);
 
-        private void OnSmtcShuffle(SystemMediaTransportControls _, ShuffleEnabledChangeRequestedEventArgs e)
-            => RunOnUI(() => SetShuffle(e.RequestedShuffleEnabled));
+        private void OnSmtcSeek(SystemMediaTransportControls _,
+            PlaybackPositionChangeRequestedEventArgs e)
+            => _ui.TryEnqueue(() => Seek(e.RequestedPlaybackPosition));
 
-        private void OnSmtcRepeat(SystemMediaTransportControls _, AutoRepeatModeChangeRequestedEventArgs e)
+        private void OnSmtcShuffle(SystemMediaTransportControls _,
+            ShuffleEnabledChangeRequestedEventArgs e)
+            => _ui.TryEnqueue(() => SetShuffle(e.RequestedShuffleEnabled));
+
+        private void OnSmtcRepeat(SystemMediaTransportControls _,
+            AutoRepeatModeChangeRequestedEventArgs e)
         {
-            RunOnUI(() =>
-            {
+            _ui.TryEnqueue(() => {
                 switch (e.RequestedAutoRepeatMode)
                 {
                     case MediaPlaybackAutoRepeatMode.Track:
@@ -1180,11 +1124,18 @@ namespace SinaiPlayer.Lib.Services
                     case MediaPlaybackAutoRepeatMode.List:
                         SetRepeatMode(RepeatModeType.All);
                         break;
+                    default:
+                        SetRepeatMode(RepeatModeType.None);
+                        break;
                 }
-
             });
+
+            
         }
 
+        /// <summary>
+        /// Updates the SMTC notification card (title, artist, thumbnail).
+        /// </summary>
         private void UpdateSmtcDisplay(MediaFile file)
         {
             if (file is null || _smtc is null)
@@ -1192,31 +1143,35 @@ namespace SinaiPlayer.Lib.Services
 
             int displayVersion = Interlocked.Increment(ref _smtcDisplayVersion);
 
-            RunOnUI(async () =>
+            _ui.TryEnqueue(async () =>
             {
                 try
                 {
                     var upd = _smtc.DisplayUpdater;
+
                     upd.ClearAll();
 
-                    if (file.Type == Enums.MediaType.Audio)
+                    if (file.Type == MediaType.Audio)
                     {
                         upd.Type = MediaPlaybackType.Music;
-                        upd.MusicProperties.Title = file.Title;
-                        upd.MusicProperties.Artist = "song • " + file.Artist;
+                        upd.MusicProperties.Title =
+                            string.IsNullOrWhiteSpace(file.Title)
+                                ? file.FileName
+                                : file.Title;
+                        upd.MusicProperties.Artist = file.Artist ?? string.Empty;
+                        upd.MusicProperties.AlbumTitle = file.Album ?? string.Empty;
                     }
                     else
                     {
                         upd.Type = MediaPlaybackType.Video;
-                        upd.VideoProperties.Title = file.FileName;
-                        upd.VideoProperties.Subtitle = "video";
-                        //upd.VideoProperties.Subtitle = file.Extension.TrimStart('.').ToUpperInvariant() + " video";
+                        upd.VideoProperties.Title =
+                            string.IsNullOrWhiteSpace(file.Title)
+                                ? file.FileName
+                                : file.Title;
+                        upd.VideoProperties.Subtitle = "Video";
                     }
 
-
-                    try
-                    {
-                        /*
+                    /*
                      * The player UI already has a single artwork/cache pipeline.
                      * Use that pipeline here too:
                      *
@@ -1227,76 +1182,75 @@ namespace SinaiPlayer.Lib.Services
                      * We deliberately do NOT call StorageFile.GetThumbnailAsync()
                      * from the media service anymore.
                      */
-                        MediaArtwork artwork = await LoadArtworkForSmtcAsync(file);
+                    MediaArtwork artwork = await LoadArtworkForSmtcAsync(file);
 
-                        // Track changed while the artwork was loading.
-                        if (displayVersion != Volatile.Read(ref _smtcDisplayVersion) ||
-                            !ReferenceEquals(file, _currentMedia))
-                        {
-                            return;
-                        }
-
-                        if (artwork?.ImageBytes != null && artwork.ImageBytes.Length > 0)
-                        {
-                            var stream = new InMemoryRandomAccessStream();
-
-                            await stream.WriteAsync(artwork.ImageBytes.AsBuffer());
-                            stream.Seek(0);
-
-                            // Keep the stream alive because SMTC may consume the
-                            // RandomAccessStreamReference after Update() returns.
-                            var previousStream = _smtcThumbnailStream;
-                            _smtcThumbnailStream = stream;
-
-                            upd.Thumbnail =
-                                RandomAccessStreamReference.CreateFromStream(stream);
-
-                            upd.Update();
-
-                            try
-                            {
-                                previousStream?.Dispose();
-                            }
-                            catch
-                            {
-                                // Ignore old thumbnail stream disposal errors.
-                            }
-
-                            System.Diagnostics.Debug.WriteLine(
-                                $"[SMTC] Artwork updated for: {file.FileName}");
-                        }
-                        else
-                        {
-                            // Metadata should still appear even when no cached artwork
-                            // is available.
-                            upd.Update();
-
-                            System.Diagnostics.Debug.WriteLine(
-                                $"[SMTC] No cached artwork available for: {file.FileName}");
-                        }
-                    }
-                    catch (Exception ex)
+                    // Track changed while the artwork was loading.
+                    if (displayVersion != Volatile.Read(ref _smtcDisplayVersion) ||
+                        !ReferenceEquals(file, _currentMedia))
                     {
-                        Debug.WriteLine("UpdateSmtcDisplay Generating failed: " + ex);
+                        return;
                     }
 
-                    upd.Update();
+                    if (artwork?.ImageBytes != null && artwork.ImageBytes.Length > 0)
+                    {
+                        var stream = new InMemoryRandomAccessStream();
+
+                        await stream.WriteAsync(artwork.ImageBytes.AsBuffer());
+                        stream.Seek(0);
+
+                        // Keep the stream alive because SMTC may consume the
+                        // RandomAccessStreamReference after Update() returns.
+                        var previousStream = _smtcThumbnailStream;
+                        _smtcThumbnailStream = stream;
+
+                        upd.Thumbnail =
+                            RandomAccessStreamReference.CreateFromStream(stream);
+
+                        upd.Update();
+
+                        try
+                        {
+                            previousStream?.Dispose();
+                        }
+                        catch
+                        {
+                            // Ignore old thumbnail stream disposal errors.
+                        }
+
+                        System.Diagnostics.Debug.WriteLine(
+                            $"[SMTC] Artwork updated for: {file.FileName}");
+                    }
+                    else
+                    {
+                        // Metadata should still appear even when no cached artwork
+                        // is available.
+                        upd.Update();
+
+                        System.Diagnostics.Debug.WriteLine(
+                            $"[SMTC] No cached artwork available for: {file.FileName}");
+                    }
                 }
                 catch (Exception ex)
                 {
-                    Debug.WriteLine("UpdateSmtcDisplay failed: " + ex);
+                    System.Diagnostics.Debug.WriteLine(
+                        $"[SMTC] Failed to update display: {ex}");
                 }
             });
         }
 
-
+        /// <summary>
+        /// Gets artwork for the Windows media notification / lock screen.
+        ///
+        /// First reads MediaCacheManager. If the item has not been cached yet,
+        /// the existing thumbnail request classes create/populate the same cache.
+        /// </summary>
         private async Task<MediaArtwork> LoadArtworkForSmtcAsync(MediaFile file)
         {
             try
             {
                 var cache = MediaCacheManager.Instance;
 
-                if (file.Type == Enums.MediaType.Audio)
+                if (file.Type == MediaType.Audio)
                 {
                     string albumId = GetMediaId(
                         file,
@@ -1358,7 +1312,8 @@ namespace SinaiPlayer.Lib.Services
             }
             catch (Exception ex)
             {
-                Debug.WriteLine($"[SMTC] Artwork lookup failed: {ex}");
+                System.Diagnostics.Debug.WriteLine(
+                    $"[SMTC] Artwork lookup failed: {ex}");
             }
 
             return null;
@@ -1400,6 +1355,7 @@ namespace SinaiPlayer.Lib.Services
             return null;
         }
 
+        /// <summary>Pushes current position + duration to the SMTC timeline scrubber.</summary>
         private void PushSmtcTimeline()
         {
             try
@@ -1426,8 +1382,9 @@ namespace SinaiPlayer.Lib.Services
         private void StopInternal(bool clearSource)
         {
             _player.Pause();
-            if (_player.IsSeekable)
-                _player.Time = 0;
+
+            if (_player.PlaybackSession.CanSeek)
+                _player.PlaybackSession.Position = TimeSpan.Zero;
 
             _isPlaying = false;
             _smtc.PlaybackStatus = MediaPlaybackStatus.Stopped;
@@ -1436,9 +1393,8 @@ namespace SinaiPlayer.Lib.Services
 
             if (clearSource)
             {
-                TileService.StopLiveTile();
-                _player.Stop();
-                DisposeCurrentMedia();
+                _player.Source = null;
+                DisposeFfmpegSource();
             }
         }
 
@@ -1457,13 +1413,47 @@ namespace SinaiPlayer.Lib.Services
             QueueChanged?.Invoke(this, EventArgs.Empty);
         }
 
+        /// <summary>Fisher-Yates shuffle.  Pins <paramref name="pinOriginalIndex"/> at index 0.</summary>
+        private List<MediaFile> BuildShuffledQueue(int pinOriginalIndex = -1)
+        {
+            var shuffled = new List<MediaFile>(_originalQueue);
+            MediaFile pinned = pinOriginalIndex >= 0 && pinOriginalIndex < _originalQueue.Count
+                ? _originalQueue[pinOriginalIndex]
+                : null;
+
+            var rng = new Random();
+            for (int i = shuffled.Count - 1; i > 0; i--)
+            {
+                int j = rng.Next(i + 1);
+                (shuffled[i], shuffled[j]) = (shuffled[j], shuffled[i]);
+            }
+
+            if (pinned != null)
+            {
+                shuffled.Remove(pinned);
+                shuffled.Insert(0, pinned);
+            }
+
+            return shuffled;
+        }
+
+        private void ReshuffleQueue()
+        {
+            _shuffledQueue = BuildShuffledQueue(pinOriginalIndex: -1);
+        }
+
         private void RunOnUI(Action action)
         {
             if (_ui.HasThreadAccess) action();
-            else _ = _ui.RunAsync(CoreDispatcherPriority.Normal, () => action());
+            else _ui.TryEnqueue(() => action());
         }
 
-        private void Notify([CallerMemberName] string prop = null) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(prop));
+        private void Notify([CallerMemberName] string prop = null)
+            => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(prop));
+
+        // ───────────────────────────────────────────────────────────────────────
+        //  IDisposable
+        // ───────────────────────────────────────────────────────────────────────
 
         public void Dispose()
         {
@@ -1473,10 +1463,14 @@ namespace SinaiPlayer.Lib.Services
             _timelineTimer?.Dispose();
             _timelineTimer = null;
 
+            _positionPollTimer?.Stop();
+            _positionPollTimer = null;
+
             UnhookPlayerEvents();
 
             _smtc.ButtonPressed -= OnSmtcButton;
-            _smtc.PlaybackPositionChangeRequested -= OnSmtcSeek;
+            _smtc.PlaybackRateChangeRequested -= OnSmtcRateChange;
+            //_smtc.PositionChangeRequested -= OnSmtcSeek;
             _smtc.ShuffleEnabledChangeRequested -= OnSmtcShuffle;
             _smtc.AutoRepeatModeChangeRequested -= OnSmtcRepeat;
 
@@ -1492,10 +1486,8 @@ namespace SinaiPlayer.Lib.Services
 
             _smtcThumbnailStream = null;
 
-            DisposeCurrentMedia();
+            DisposeFfmpegSource();
             _player.Dispose();
-            // Deliberately NOT disposing the static _libVLC here — it's process-wide.
-            // Dispose it once in App.xaml.cs OnSuspending/exit if you need a clean shutdown.
         }
     }
 }

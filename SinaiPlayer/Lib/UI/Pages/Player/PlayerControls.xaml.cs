@@ -33,11 +33,11 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
 
         private MediaPlayerService Player => MediaPlayerService.Instance;
 
-        private WindowManager _windowManager; 
+        private WindowManager _windowManager;
 
         private DateTime _lastLiveSeekUtc = DateTime.MinValue;
         private static readonly TimeSpan LiveSeekThrottle = TimeSpan.FromMilliseconds(80);
-         
+
         private DispatcherTimer _longPressDelayTimer;
         private DispatcherTimer _fastSeekRepeatTimer;
         private bool _isLongPressing;
@@ -47,11 +47,17 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
         private static readonly TimeSpan FastSeekRepeatInterval = TimeSpan.FromMilliseconds(200);
         private const double FastSeekStepSeconds = 5.0;
         private bool _ignoreSliderValueChange;
-        private bool _isDraggingSlider; 
+        private bool _isDraggingSlider;
         private ExpandedViewMode _expandedViewMode = ExpandedViewMode.None;
         private bool _isSyncingToggles;
 
-        public event EventHandler<ExpandedViewMode> ExpandedViewModeChanged; 
+        public event EventHandler<ExpandedViewMode> ExpandedViewModeChanged;
+
+        /// <summary>Raised when the user picks a zoom level from the More-options flyout (1.0 = no zoom).</summary>
+        public event EventHandler<double> ZoomRequested;
+
+        private double _currentZoom = 1.0;
+        private const double ZoomButtonStep = 1.25;
 
         public PlayerControls()
         {
@@ -60,6 +66,10 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             InfoMenuFlyoutItem.Text = LocalizationHelper.GetString("Info");
             PlaybackSpeedMenuFlyoutItem.Text = LocalizationHelper.GetString("Speed");
             StopMenuFlyoutItem.Text = LocalizationHelper.GetString("Stop");
+            ZoomInMenuFlyoutItem.Text = GetStringOrDefault("ZoomIn", "Zoom in");
+            ZoomOutMenuFlyoutItem.Text = GetStringOrDefault("ZoomOut", "Zoom out");
+            ResetZoomMenuFlyoutItem.Text = GetStringOrDefault("ResetZoom", "Reset zoom");
+            UpdateZoomDisplay(1.0);
 
             _windowManager = new WindowManager();
             _windowManager.FullScreenChanged += OnFullScreenChanged;
@@ -130,7 +140,7 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             UpdateLoadingUI();
             UpdatePlayPauseButton();
             UpdateNextButton();
-            UpdatePreviousButton(); 
+            UpdatePreviousButton();
             UpdateTotalTime();
             UpdateElapsedTime();
         }
@@ -159,7 +169,7 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
         {
             Previous_Button.IsEnabled = Player.CanGoPrevious;
         }
-         
+
 
 
         private void UpdateTotalTime()
@@ -370,7 +380,7 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
 
             Player.SetVolume(newValue);
         }
-         
+
 
         private void ToggleFullScreen_Button_Click(object sender, RoutedEventArgs e)
         {
@@ -457,6 +467,49 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
         private void PlaybackSpeed2PointOxFlyoutItem_Click(object sender, RoutedEventArgs e)
         {
             Player.SetPlaybackRate(2.0);
+        }
+
+        //////////////////////////////
+        // VIDEO ZOOM
+        /////////////////////////////
+
+        private static string GetStringOrDefault(string key, string fallback)
+        {
+            var value = LocalizationHelper.GetString(key);
+            return string.IsNullOrEmpty(value) ? fallback : value;
+        }
+
+        /// <summary>Called by the page whenever the background's zoom changes (wheel, keyboard, flyout).</summary>
+        public void UpdateZoomDisplay(double zoom)
+        {
+            _currentZoom = zoom;
+
+            var label = GetStringOrDefault("Zoom", "Zoom");
+            ZoomMenuFlyoutItem.Text = zoom > 1.001
+                ? $"{label} ({Math.Round(zoom * 100)}%)"
+                : label;
+        }
+
+        private void MoreMenuFlyout_Opening(object sender, object e)
+        {
+            // Zoom only applies to video.
+            ZoomMenuFlyoutItem.IsEnabled = Player.CurrentMedia?.Type is Enums.MediaType.Video;
+        }
+
+        private void ZoomIn_MenuFlyoutItem_Click(object sender, RoutedEventArgs e)
+            => ZoomRequested?.Invoke(this, _currentZoom * ZoomButtonStep);
+
+        private void ZoomOut_MenuFlyoutItem_Click(object sender, RoutedEventArgs e)
+            => ZoomRequested?.Invoke(this, _currentZoom / ZoomButtonStep);
+
+        private void ZoomPreset_MenuFlyoutItem_Click(object sender, RoutedEventArgs e)
+        {
+            if (sender is FrameworkElement fe &&
+                double.TryParse(fe.Tag as string, System.Globalization.NumberStyles.Float,
+                                System.Globalization.CultureInfo.InvariantCulture, out var zoom))
+            {
+                ZoomRequested?.Invoke(this, zoom);
+            }
         }
 
         //////////////////////////////

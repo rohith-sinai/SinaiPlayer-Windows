@@ -63,7 +63,7 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             Player.PropertyChanged += PlayerPropertyChanged;
             VolumeSlider.Value = PreferenceUtils.GetVolume();
 
-            RefreshContentUI();
+            ReloadAllUI();
         }
 
         private void MiniPlayerPanel_Unloaded(object sender, RoutedEventArgs e)
@@ -77,10 +77,10 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             switch (e.PropertyName)
             {
                 case nameof(Player.CurrentMedia):
-                    RefreshContentUI();
+                    RefreshContentUI(); 
                     break;
                 case nameof(Player.QueueChanged):
-                    RefreshContentUI();
+                    RefreshContentUI(); 
                     break;
                 case nameof(Player.CurrentPosition):
                     UpdateElapsedTime();
@@ -91,57 +91,66 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
             }
         }
 
+        private void ReloadAllUI()
+        {
+            RefreshContentUI();
+            UpdateElapsedTime();
+            UpdateTotalTime();
+        }
+
         private void RefreshContentUI()
         {
             if (Player.CurrentMedia != null)
             {
                 if (Player.CurrentMedia.Type == Enums.MediaType.Video)
                 {
-                    //VideoPlayerView.Opacity = 1.0;
-                    //VideoPlayerView.IsHitTestVisible = true;
+                    VideoPlayerView.Opacity = 1.0;
+                    VideoPlayerView.IsHitTestVisible = true;
                     AttachVideoView();
                 }
                 else
                 {
-                    //VideoPlayerView.Opacity = 0.0;
-                    //VideoPlayerView.IsHitTestVisible = false;
-                    //VideoPlayerView.MediaPlayer = null;
+                    VideoPlayerView.Opacity = 0.0;
+                    VideoPlayerView.IsHitTestVisible = false;
+                    VideoPlayerView.SetMediaPlayer(null);
                 }
             }
         }
 
         private void AttachVideoView()
         {
-            //if (VideoPlayerView.Opacity <= 0.0)
-                //return;
+            if (VideoPlayerView.Opacity <= 0.0)
+                return;
 
-            //try
-            //{
-                //var swapChainOptions = VideoPlayerView.SwapChainOptions;
-                //var mediaPlayer = Player.AttachVideoSurface(swapChainOptions);
-                //VideoPlayerView.MediaPlayer = mediaPlayer;
-            //}
-            //catch (Exception ex)
-            //{
-                //System.Diagnostics.Debug.WriteLine("MiniPlayerPanel AttachVideoView failed: " + ex);
-            //}
+            try
+            {
+                // The service owns the single MediaPlayer (FFmpegInteropX feeds it); the element
+                // only renders its video frames.
+                if (!ReferenceEquals(VideoPlayerView.MediaPlayer, Player.MediaPlayerInstance))
+                    VideoPlayerView.SetMediaPlayer(Player.MediaPlayerInstance);
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine("PlayerBackgroundContainer AttachVideoView failed: " + ex);
+            }
         }
 
         private void VideoPlayerView_Loaded(object sender, RoutedEventArgs e)
         {
-            //if (Player.CurrentMedia?.Type == Enums.MediaType.Video)
-                //AttachVideoView();
+            if (Player.CurrentMedia != null && Player.CurrentMedia.Type == Enums.MediaType.Video)
+                AttachVideoView();
         }
 
         private void VideoPlayerView_Unloaded(object sender, RoutedEventArgs e)
         {
-            //try
-            //{
-                //VideoPlayerView.MediaPlayer = null;
-            //}
-            //catch
-            //{
-            //}
+            try
+            {
+                // Detach only this element. Playback keeps running in the service's MediaPlayer.
+                VideoPlayerView.SetMediaPlayer(null);
+            }
+            catch
+            {
+            }
         }
 
         private void ContentButton_Click(object sender, RoutedEventArgs e)
