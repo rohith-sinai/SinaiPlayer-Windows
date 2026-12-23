@@ -336,9 +336,6 @@
 <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
   <value>Qo‘shiq ijro etilayotganda ijrochining animatsiyali rasmlarini ko‘rsatish</value>
 </data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-  <value>Musiqa muqovalari va boshqa ma’lumotlarni internetdan yuklash</value>
-</data>
 <data name="SettingsCardThemeModeHeader" xml:space="preserve">
   <value>Mavzu rejimi</value>
 </data>
@@ -459,4 +456,18 @@
 <data name="RemovedItems" xml:space="preserve">
   <value>{0} ta element olib tashlandi</value>
 </data>
+<data name="ManageApiKey" xml:space="preserve"><value>API kalitimni boshqarish</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Musiqa metamaʼlumotlarini avtomatik olish</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb veb-saytidan albom muqovalari, ijrochilar rasmlari, obunachilar, tarjimayi hollar va boshqa maʼlumotlarni onlayn yuklab olish uchun API kalitini taqdim etishingiz kerak</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Ishga tushganda ochiladigan varaq</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Oxirgi yopilgan</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Chiqishda navbatni eslab qolish</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Orqaga tugmasi bosilganda videoni toʻxtatish</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Klaviatura yorliqlari</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} soniya</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Klaviaturaning chap/oʻng strelka tugmalari bilan oʻtkazib yuborish vaqti</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Klaviaturaning yuqori/pastki strelka tugmalari bilan ovoz balandligini oʻzgartirish foizi</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Keshni tozalash</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Manba kodini olish</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>API kalitingizni bu yerga joylashtiring</value></data>
 </root>

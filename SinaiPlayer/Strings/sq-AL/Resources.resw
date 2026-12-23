@@ -1,42 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-<data name="Add" xml:space="preserve"><value>Shto</value></data><data name="AddToPlaylist" xml:space="preserve"><value>Shto në listën e dëgjimit</value></data><data name="Album" xml:space="preserve"><value>Album</value></data><data name="AlbumInfoEditor" xml:space="preserve"><value>Redaktuesi i informacionit të albumit</value></data><data name="Albums" xml:space="preserve"><value>Albumet</value></data><data name="Artist" xml:space="preserve"><value>Artisti</value></data><data name="Artists" xml:space="preserve"><value>Artistët</value></data><data name="Back" xml:space="preserve"><value>Prapa</value></data><data name="Cancel" xml:space="preserve"><value>Anulo</value></data><data name="Close" xml:space="preserve"><value>Mbyll</value></data><data name="CreatePlaylist" xml:space="preserve"><value>Krijo listë dëgjimi</value></data><data name="DateAdded" xml:space="preserve"><value>Data e shtimit</value></data><data name="Delete" xml:space="preserve"><value>Fshi</value></data><data name="Done" xml:space="preserve"><value>U krye</value></data><data name="Edit" xml:space="preserve"><value>Redakto</value></data><data name="ItemMissingDialogMessage" xml:space="preserve"><value>{0} që po përpiqeni të hapni mungon ose është fshirë përgjithmonë.</value></data><data name="Info" xml:space="preserve"><value>Informacion</value></data><data name="Last" xml:space="preserve"><value>I fundit</value></data><data name="Music" xml:space="preserve"><value>Muzikë</value></data><data name="NewPlaylist" xml:space="preserve"><value>Listë e re dëgjimi</value></data><data name="Next" xml:space="preserve"><value>Tjetri</value></data><data name="Now" xml:space="preserve"><value>Tani</value></data><data name="NowPlaying" xml:space="preserve"><value>Duke u luajtur tani</value></data><data name="Pause" xml:space="preserve"><value>Pauzë</value></data><data name="Play" xml:space="preserve"><value>Luaj</value></data><data name="Playlists" xml:space="preserve"><value>Listat e dëgjimit</value></data><data name="Previous" xml:space="preserve"><value>I mëparshmi</value></data><data name="ReleaseYear" xml:space="preserve"><value>Viti i publikimit</value></data><data name="Remove" xml:space="preserve"><value>Hiq</value></data><data name="RemoveFromPlaylist" xml:space="preserve"><value>Hiq nga lista e dëgjimit</value></data><data name="Repeat" xml:space="preserve"><value>Përsërit</value></data><data name="RepeatNone" xml:space="preserve"><value>Mos përsërit</value></data><data name="RepeatOff" xml:space="preserve"><value>Përsëritja çaktivizuar</value></data><data name="RepeatOn" xml:space="preserve"><value>Përsëritja aktivizuar</value></data><data name="RepeatOne" xml:space="preserve"><value>Përsërit një</value></data><data name="Save" xml:space="preserve"><value>Ruaj</value></data><data name="SaveQueue" xml:space="preserve"><value>Ruaj radhën</value></data><data name="Search" xml:space="preserve"><value>Kërko</value></data><data name="SelectOrder" xml:space="preserve"><value>Zgjidh renditjen</value></data><data name="Settings" xml:space="preserve"><value>Cilësimet</value></data><data name="ShowAlbum" xml:space="preserve"><value>Shfaq albumin</value></data><data name="ShowArtist" xml:space="preserve"><value>Shfaq artistin</value></data><data name="Shuffle" xml:space="preserve"><value>Përziej</value></data><data name="ShuffleAll" xml:space="preserve"><value>Përziej të gjitha</value></data><data name="Song" xml:space="preserve"><value>Këngë</value></data><data name="SongInfo" xml:space="preserve"><value>Informacioni i këngës</value></data><data name="SongInfoEditor" xml:space="preserve"><value>Redaktuesi i informacionit të këngës</value></data><data name="Songs" xml:space="preserve"><value>Këngët</value></data><data name="SortBy" xml:space="preserve"><value>Rendit sipas</value></data><data name="Speed" xml:space="preserve"><value>Shpejtësia</value></data><data name="Stop" xml:space="preserve"><value>Ndalo</value></data><data name="Title" xml:space="preserve"><value>Titulli</value></data><data name="VideoInfo" xml:space="preserve"><value>Informacioni i videos</value></data><data name="Videos" xml:space="preserve"><value>Videot</value></data><data name="ItemMissingDialogTitle" xml:space="preserve"><value>Nuk mund të gjendet</value></data><data name="DeleteDialogTitle" xml:space="preserve"><value>Fshi {0}</value></data><data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>A po ju pëlqen Sinai Player?</value></data><data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player funksionon tërësisht me donacionet që marrim nga fansat tanë. Nëse ju pëlqen ky aplikacion, ju lutemi na mbështesni me një kontribut të vogël. Kjo na ndihmon të mbulojmë kostot e serverëve, të krijojmë vazhdimisht veçori të reja dhe t’ju ofrojmë një përvojë pa reklama.</value></data><data name="Donate" xml:space="preserve"><value>Dhuro</value></data><data name="RateUs" xml:space="preserve"><value>Vlerësoje</value></data><data name="Later" xml:space="preserve"><value>Më vonë</value></data><data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Profili i zhvilluesit</value></data><data name="Position" xml:space="preserve"><value>Pozicioni</value></data><data name="Index" xml:space="preserve"><value>Indeksi</value></data><data name="SongArtist" xml:space="preserve"><value>Artisti i këngës</value></data><data name="AlbumArtist" xml:space="preserve"><value>Artisti i albumit</value></data><data name="Genre" xml:space="preserve"><value>Zhanri</value></data><data name="Composer" xml:space="preserve"><value>Kompozitori</value></data><data name="Genres" xml:space="preserve"><value>Zhanret</value></data><data name="Composers" xml:space="preserve"><value>Kompozitorët</value></data><data name="Unknown" xml:space="preserve"><value>I panjohur</value></data><data name="DontShowThisAgain" xml:space="preserve"><value>Mos e shfaq më</value></data><data name="SongNumber" xml:space="preserve"><value>Numri i këngës</value></data><data name="Format" xml:space="preserve"><value>Formati</value></data><data name="FileSize" xml:space="preserve"><value>Madhësia e skedarit</value></data><data name="BitRate" xml:space="preserve"><value>Shpejtësia e biteve</value></data><data name="FileLocation" xml:space="preserve"><value>Vendndodhja e skedarit</value></data><data name="File" xml:space="preserve"><value>Skedari</value></data><data name="Folder" xml:space="preserve"><value>Dosja</value></data><data name="Folders" xml:space="preserve"><value>Dosjet</value></data><data name="ShowInFolder" xml:space="preserve"><value>Shfaq në dosje</value></data><data name="Duration" xml:space="preserve"><value>Kohëzgjatja</value></data><data name="UnknownArtist" xml:space="preserve"><value>Artist i panjohur</value></data><data name="UnknownAlbum" xml:space="preserve"><value>Album i panjohur</value></data><data name="AppName" xml:space="preserve"><value>Sinai Player</value></data><data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data><data name="Version" xml:space="preserve"><value>Versioni</value></data><data name="DeveloperProfile" xml:space="preserve"><value>Profili i zhvilluesit</value></data><data name="OpenSourceLicenses" xml:space="preserve"><value>Licencat e burimit të hapur</value></data><data name="PrivacyPolicy" xml:space="preserve"><value>Politika e privatësisë</value></data><data name="SendFeedback" xml:space="preserve"><value>Dërgo përshtypje</value></data><data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Të gjitha të drejtat e rezervuara.</value></data><data name="About" xml:space="preserve"><value>Rreth</value></data><data name="General" xml:space="preserve"><value>Të përgjithshme</value></data><data name="Metadata" xml:space="preserve"><value>Metad të dhënat</value></data><data name="Light" xml:space="preserve"><value>E çelët</value></data><data name="Dark" xml:space="preserve"><value>E errët</value></data><data name="System" xml:space="preserve"><value>Sistemi</value></data><data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Shfaq imazhe të animuara të artistit gjatë luajtjes së këngës</value></data><data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Ngarko kopertinat e muzikës dhe informacione të tjera nga interneti</value></data><data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Modaliteti i temës</value></data><data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Dosjet e medias</value></data><data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Zgjidhni ku të kërkohen skedarët muzikorë dhe video</value></data><data name="AddFolder" xml:space="preserve"><value>Shto dosje</value></data><data name="DeletedFile" xml:space="preserve"><value>Skedar i fshirë</value></data><data name="UnTitled" xml:space="preserve"><value>Pa titull {0}</value></data><data name="Item" xml:space="preserve"><value>Element</value></data><data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Nuk ka këngë ose video</value></data><data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Ky {0} '{1}' do të fshihet përgjithmonë nga pajisja juaj</value></data><data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} do të fshihen përgjithmonë nga pajisja juaj</value></data><data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Këta skedarë do të fshihen përgjithmonë nga pajisja juaj</value></data><data name="SearchResultsHeader" xml:space="preserve"><value>Rezultatet për "{0}"</value></data><data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Fshi listën e dëgjimit</value></data><data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Kjo listë dëgjimi '{0}' do të fshihet</value></data><data name="PlaylistInfoEditor" xml:space="preserve"><value>Redaktuesi i informacionit të listës së dëgjimit</value></data><data name="Modify" xml:space="preserve"><value>Ndrysho</value></data><data name="Video" xml:space="preserve"><value>Video</value></data><data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Heq '{0}' nga kjo listë dëgjimi</value></data><data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Hiq nga {0}</value></data><data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Hiq dosjen</value></data><data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Hiq "{0}" nga skanimi i skedarëve të medias</value></data><data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Koleksion jashtë linje</value></data><data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Zgjidhni dosjet që përmbajnë median tuaj dhe krijoni bibliotekën personale</value></data><data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Përvojë gjithëpërfshirëse</value></data><data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Ofron metadata për median e blerë në mënyrë dixhitale, të kopjuar nga CD-të ose të shkarkuar</value></data><data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Cilësi pa humbje</value></data><data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Mbështet një gamë të gjerë formatesh audio dhe video dhe i luan pa probleme</value></data><data name="IntroPageHeading" xml:space="preserve"><value>Mirë se vini në Sinai Player</value></data><data name="Continue" xml:space="preserve"><value>Vazhdo</value></data><data name="QueueList" xml:space="preserve"><value>Radha e luajtjes</value></data><data name="EmptyViewTitle" xml:space="preserve"><value>Nuk u gjet asgjë</value></data><data name="EmptyViewSubTitle" xml:space="preserve"><value>Duket se nuk u gjetën {0} në dosjet e zgjedhura. Zgjidhni një dosje tjetër</value></data><data name="ImportFolders" xml:space="preserve"><value>Importo dosjet</value></data><data name="AddingItems" xml:space="preserve"><value>Duke shtuar elemente ({0}/{1})</value></data><data name="RemovingItems" xml:space="preserve"><value>Duke hequr elemente ({0}/{1})</value></data><data name="CheckingForNewItems" xml:space="preserve"><value>Po kontrollohen elementet e reja</value></data><data name="AddedItems" xml:space="preserve"><value>U shtuan {0} elemente</value></data><data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Nuk ka lista dëgjimi</value></data><data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Listat e dëgjimit që krijoni do të shfaqen këtu</value></data><data name="RemovedItems" xml:space="preserve"><value>U hoqën {0} elemente</value></data></root>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Shto</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Shto në listën e dëgjimit</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Redaktuesi i informacionit të albumit</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albumet</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Artisti</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Artistët</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Prapa</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulo</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Mbyll</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Krijo listë dëgjimi</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Data e shtimit</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Fshi</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>U krye</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Redakto</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0} që po përpiqeni të hapni mungon ose është fshirë përgjithmonë.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informacion</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>I fundit</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Muzikë</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Listë e re dëgjimi</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Tjetri</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Tani</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Duke u luajtur tani</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pauzë</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Luaj</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Listat e dëgjimit</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>I mëparshmi</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Viti i publikimit</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Hiq</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Hiq nga lista e dëgjimit</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Përsërit</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Mos përsërit</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Përsëritja çaktivizuar</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Përsëritja aktivizuar</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Përsërit një</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Ruaj</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Ruaj radhën</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Kërko</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Zgjidh renditjen</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Cilësimet</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Shfaq albumin</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Shfaq artistin</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Përziej</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Përziej të gjitha</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Këngë</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Informacioni i këngës</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Redaktuesi i informacionit të këngës</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Këngët</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Rendit sipas</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Shpejtësia</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Ndalo</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Titulli</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Informacioni i videos</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Videot</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Nuk mund të gjendet</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Fshi {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>A po ju pëlqen Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player funksionon tërësisht me donacionet që marrim nga fansat tanë. Nëse ju pëlqen ky aplikacion, ju lutemi na mbështesni me një kontribut të vogël. Kjo na ndihmon të mbulojmë kostot e serverëve, të krijojmë vazhdimisht veçori të reja dhe t’ju ofrojmë një përvojë pa reklama.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Dhuro</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Vlerësoje</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Më vonë</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Profili i zhvilluesit</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Pozicioni</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Indeksi</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Artisti i këngës</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Artisti i albumit</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Zhanri</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Kompozitori</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Zhanret</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Kompozitorët</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>I panjohur</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Mos e shfaq më</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Numri i këngës</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formati</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Madhësia e skedarit</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Shpejtësia e biteve</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Vendndodhja e skedarit</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Skedari</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Dosja</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Dosjet</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Shfaq në dosje</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Kohëzgjatja</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Artist i panjohur</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Album i panjohur</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versioni</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Profili i zhvilluesit</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Licencat e burimit të hapur</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Politika e privatësisë</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Dërgo përshtypje</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Të gjitha të drejtat e rezervuara.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Rreth</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Të përgjithshme</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metad të dhënat</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>E çelët</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>E errët</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistemi</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Shfaq imazhe të animuara të artistit gjatë luajtjes së këngës</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Modaliteti i temës</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Dosjet e medias</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Zgjidhni ku të kërkohen skedarët muzikorë dhe video</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Shto dosje</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Skedar i fshirë</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Pa titull {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Element</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Nuk ka këngë ose video</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Ky {0} '{1}' do të fshihet përgjithmonë nga pajisja juaj</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} do të fshihen përgjithmonë nga pajisja juaj</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Këta skedarë do të fshihen përgjithmonë nga pajisja juaj</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Rezultatet për "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Fshi listën e dëgjimit</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Kjo listë dëgjimi '{0}' do të fshihet</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Redaktuesi i informacionit të listës së dëgjimit</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Ndrysho</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Heq '{0}' nga kjo listë dëgjimi</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Hiq nga {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Hiq dosjen</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Hiq "{0}" nga skanimi i skedarëve të medias</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Koleksion jashtë linje</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Zgjidhni dosjet që përmbajnë median tuaj dhe krijoni bibliotekën personale</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Përvojë gjithëpërfshirëse</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Ofron metadata për median e blerë në mënyrë dixhitale, të kopjuar nga CD-të ose të shkarkuar</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Cilësi pa humbje</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Mbështet një gamë të gjerë formatesh audio dhe video dhe i luan pa probleme</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Mirë se vini në Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Vazhdo</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Radha e luajtjes</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Nuk u gjet asgjë</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Duket se nuk u gjetën {0} në dosjet e zgjedhura. Zgjidhni një dosje tjetër</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Importo dosjet</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Duke shtuar elemente ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Duke hequr elemente ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Po kontrollohen elementet e reja</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>U shtuan {0} elemente</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Nuk ka lista dëgjimi</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Listat e dëgjimit që krijoni do të shfaqen këtu</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>U hoqën {0} elemente</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Menaxho çelësin tim API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Merr automatikisht metadatat e muzikës</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Duhet të jepni një çelës API për të ngarkuar në internet kopertinat e albumeve, imazhet e artistëve, ndjekësit, biografitë dhe informacione të tjera nga faqja e internetit TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Hap skedën gjatë nisjes</value></data>
+<data name="LastClosed" xml:space="preserve"><value>E fundit e mbyllur</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Mbaj mend radhën kur dal</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Ndalo videon kur shtypet butoni Kthehu</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Shkurtoret e tastierës</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekonda</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Kohëzgjatja e kapërcimit me shigjetat majtas/djathtas të tastierës</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Përqindja e volumit me shigjetat lart/poshtë të tastierës</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Pastro memorien e përkohshme</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Merr kodin burimor</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Ngjitni çelësin tuaj API këtu</value></data>
+</root>

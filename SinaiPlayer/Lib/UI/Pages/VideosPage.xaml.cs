@@ -48,6 +48,7 @@ namespace SinaiPlayer.Lib.UI.Pages
             LargeTitle.Text = LocalizationHelper.GetString("Videos");
             SortComboBox.PlaceholderText = LocalizationHelper.GetString("SelectOrder");
             SortByTextBlock.Text = LocalizationHelper.GetString("SortBy") + ":";
+            
 
             //ApplySortOrder(PreferenceUtils.GetVideosSortsOrder());
             //Init_SortOptionsAndShuffleButton_UI();

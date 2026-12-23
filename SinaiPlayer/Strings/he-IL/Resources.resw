@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>הסרנו {0} פריטים</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>ניהול מפתח ה-API שלי</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>אחזור אוטומטי של מטא-נתונים של מוזיקה</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>עליך לספק מפתח API כדי לטעון באופן מקוון תמונות עטיפות אלבומים, תמונות אמנים, עוקבים, ביוגרפיות ומידע נוסף מאתר TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>הכרטיסייה שתיפתח בעת ההפעלה</value></data>
+<data name="LastClosed" xml:space="preserve"><value>נסגרה לאחרונה</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>זכור את התור בעת היציאה</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>השהה את הסרטון בעת לחיצה על חזרה</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>קיצורי מקלדת</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} שניות</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>משך הדילוג באמצעות מקשי החצים שמאלה/ימינה</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>אחוז עוצמת הקול באמצעות מקשי החצים למעלה/למטה</value></data>
+<data name="ClearCache" xml:space="preserve"><value>נקה מטמון</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>קבל את קוד המקור</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>הדבק כאן את מפתח ה-API שלך</value></data>
 </root>

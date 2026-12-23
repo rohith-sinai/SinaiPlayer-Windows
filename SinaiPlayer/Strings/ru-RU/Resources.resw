@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Мы удалили {0} элементов</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Управление моим API-ключом</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Автоматически получать метаданные музыки</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Чтобы загружать обложки альбомов, изображения исполнителей, подписчиков, биографии и другую информацию с веб-сайта TheAudioDb, необходимо указать API-ключ</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Вкладка, открываемая при запуске</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Последняя закрытая</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Запоминать очередь при выходе</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Приостанавливать видео при нажатии кнопки «Назад»</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Сочетания клавиш</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} сек.</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Длительность перемотки клавишами со стрелками влево/вправо</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Процент изменения громкости клавишами со стрелками вверх/вниз</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Очистить кэш</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Получить исходный код</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Вставьте свой API-ключ сюда</value></data>
 </root>

@@ -1,4 +1,4 @@
-﻿using Windows.UI.Xaml; 
+﻿using Windows.UI.Xaml;
 using Newtonsoft.Json;
 using SinaiPlayer.Lib.Models;
 using SinaiPlayer.Lib.Repos;
@@ -8,8 +8,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Windows.Storage;
-using Windows.Storage.AccessCache; 
-using Windows.Storage.Pickers; 
+using Windows.Storage.AccessCache;
+using Windows.Storage.Pickers;
 
 namespace SinaiPlayer.Lib.Utils
 {
@@ -27,9 +27,12 @@ namespace SinaiPlayer.Lib.Utils
             ".mp4", ".mkv", ".avi", ".mov", ".wmv"
         };
 
+        // Raised whenever the saved folder list changes (added/removed).
+        public static event EventHandler FoldersChanged;
+
         public static List<MediaFolder> GetFolders()
         {
-            var json = ApplicationData.Current .LocalSettings.Values[Key] as string;
+            var json = ApplicationData.Current.LocalSettings.Values[Key] as string;
 
             if (string.IsNullOrEmpty(json))
             {
@@ -44,8 +47,10 @@ namespace SinaiPlayer.Lib.Utils
         // Each caller below decides exactly what library work is actually needed.
         private static void PersistFolders(List<MediaFolder> folders)
         {
-            ApplicationData.Current.LocalSettings.Values[Key] = 
+            ApplicationData.Current.LocalSettings.Values[Key] =
                 JsonConvert.SerializeObject(folders);
+
+            FoldersChanged?.Invoke(null, EventArgs.Empty);
         }
 
         private static async Task AddFolder(string token, string title, string path)
@@ -109,7 +114,7 @@ namespace SinaiPlayer.Lib.Utils
 
         public static async void OpenFolderPicker(object sender, RoutedEventArgs e)
         {
-            var folderPicker = new FolderPicker(); 
+            var folderPicker = new FolderPicker();
 
             folderPicker.SuggestedStartLocation = PickerLocationId.MusicLibrary;
             foreach (var item in AudioExtensions)
@@ -120,7 +125,7 @@ namespace SinaiPlayer.Lib.Utils
             {
                 folderPicker.FileTypeFilter.Add(item);
             }
-             
+
 
             var folder = await folderPicker.PickSingleFolderAsync();
 
@@ -133,6 +138,6 @@ namespace SinaiPlayer.Lib.Utils
             string token = StorageApplicationPermissions.FutureAccessList.Add(folder);
 
             await AddFolder(token, folder.DisplayName, folder.Path);
-        } 
+        }
     }
 }

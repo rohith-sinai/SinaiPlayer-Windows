@@ -336,9 +336,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Takiy ruwaqpa rikch'ayninkuna</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Meta willakuyta maskay</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Rikch'aypa modo</value>
   </data>
@@ -459,4 +456,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>{0} imakunata qichuyku</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>API llaviyta kamachiy</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Takiq metadatonkunata kikillanmanta apamuy</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb web p'anqamanta albumkunapa qatan rikch'ayninkunata, takiqkunapa rikch'ayninkunata, qatikunata, kawsay willakuykunata hinaspa huk willakuykunata internet nisqapi chaskinaykipaqmi API llavita qunayki</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Qallariypi kichana pestaña</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Qhipa wichq'asqa</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Lluqsispa takikunapa sinrinta yuyariy</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Qhipaman ñit'iypi videota sayachiy</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Tecladopa utqay ñankuna</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} segundokuna</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Tecladopa lluq'i/pana flechankunawan p'itiy pachakuna</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Tecladopa hanaq/uray flechankunawan uyarina kallpapa porcentaje nisqan</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Cache nisqata pichay</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Qallariy codigota chaskiy</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>API llaviykita kaypi k'askachiy</value></data>
 </root>

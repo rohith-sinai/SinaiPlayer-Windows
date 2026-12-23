@@ -495,5 +495,29 @@ namespace SinaiPlayer.Lib.Utils
                     break;
             }
         }
+
+        public static async void Show_ApiKeyDialog()
+        {
+            var dialogContent = new TheAudioDbApiKeyDialogContent();
+            ContentDialog dialog = new ContentDialog();
+
+            dialog.Title = LocalizationHelper.GetString("ManageApiKey");
+            dialog.PrimaryButtonText = LocalizationHelper.GetString("Save");
+            dialog.CloseButtonText = LocalizationHelper.GetString("Cancel");
+            dialog.DefaultButton = ContentDialogButton.Primary;
+            dialog.Content = dialogContent;
+
+            var result = await dialog.ShowAsync();
+
+            if (result == ContentDialogResult.Primary)
+            {
+                string apiKey = dialogContent.ApiKey;
+
+                if (string.IsNullOrEmpty(apiKey))
+                    return;
+                 
+                PreferenceUtils.SetFetchMetadataApiKey(apiKey);
+            }
+        }
     }
 }

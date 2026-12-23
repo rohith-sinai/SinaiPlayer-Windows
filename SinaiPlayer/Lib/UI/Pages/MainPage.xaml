@@ -73,7 +73,7 @@
                         </muxc:NavigationViewItem.Content>
                     </muxc:NavigationViewItem>
                     <muxc:NavigationViewItemSeparator />
-                    <muxc:NavigationViewItem x:Name="NavItemSettings" Tag="Settings" Tapped="Settings_Tapped">
+                    <muxc:NavigationViewItem x:Name="NavItemSettings" Tapped="Settings_Tapped">
                         <muxc:NavigationViewItem.Icon>
                             <muxc:AnimatedIcon x:Name='AnimatedIcon'>
                                 <muxc:AnimatedIcon.Source>

@@ -30,7 +30,7 @@ namespace SinaiPlayer.Lib.Services.Requests
         /// </param>
         public async Task<AudioDbArtist> LoadAsync(bool includeImages = true)
         {
-            if (!PreferenceUtils.GetIsEnabledFetchMetadata())
+            if (!PreferenceUtils.GetIsEnabledFetchMetadata() || PreferenceUtils.GetFetchMetadataApiKey() == null || PreferenceUtils.GetFetchMetadataApiKey() == "")
                 return null;
 
             Details = await TheAudioDbService.Instance.GetArtistAsync(Id, Name, includeImages);

@@ -98,7 +98,7 @@ namespace SinaiPlayer.Lib.Models
 
     /// <summary>
     /// Everything TheAudioDB knows about an artist. Text fields are always available; the image
-    /// properties (Thumb, Logo, Artworks ...) are filled by TheAudioDbService depending on the
+    /// properties (Thumb, Fanarts, Artworks ...) are filled by TheAudioDbService depending on the
     /// <c>AudioDbImages</c> flags the caller asked for.
     /// </summary>
     public sealed class AudioDbArtist
@@ -150,8 +150,8 @@ namespace SinaiPlayer.Lib.Models
         public string Fanart3Url => this["strArtistFanart3"];
         public string Fanart4Url => this["strArtistFanart4"];
 
-        // Fixed slots, so slot N is always the same picture in the disk cache (Images/N.jpg):
-        // 0-3 = fanart 1-4, 4 = wide thumb. Missing pictures leave a null gap.
+        // Fixed slots, so slot N is always the same picture in the disk cache (images/N.jpeg):
+        // 1-4 = fanart 1-4, 5 = wide thumb. Missing pictures leave a null gap.
         internal string[] SlideshowSlotUrls => new[]
         {
             Fanart1Url, Fanart2Url, Fanart3Url, Fanart4Url, WideThumbUrl
@@ -159,13 +159,9 @@ namespace SinaiPlayer.Lib.Models
 
         public IEnumerable<string> SlideshowImageUrls => SlideshowSlotUrls.Where(u => !string.IsNullOrWhiteSpace(u));
 
-        // ---- Downloaded + cached images (filled by the service) ----
+        // ---- Downloaded + cached images (filled by the service). Logo/banner/etc. are URLs only. ----
         public MediaArtwork Thumb { get; internal set; }
         public MediaArtwork WideThumb { get; internal set; }
-        public MediaArtwork Logo { get; internal set; }
-        public MediaArtwork Banner { get; internal set; }
-        public MediaArtwork Cutout { get; internal set; }
-        public MediaArtwork Clearart { get; internal set; }
 
         /// <summary>Fanart 1-4 only.</summary>
         public List<MediaArtwork> Fanarts { get; internal set; } = new List<MediaArtwork>();
@@ -237,13 +233,6 @@ namespace SinaiPlayer.Lib.Models
 
         // ---- Downloaded + cached images (filled by the service) ----
         public MediaArtwork Thumb { get; internal set; }
-        public MediaArtwork Back { get; internal set; }
-        public MediaArtwork CdArt { get; internal set; }
-        public MediaArtwork Spine { get; internal set; }
-        public MediaArtwork Case3D { get; internal set; }
-        public MediaArtwork Flat3D { get; internal set; }
-        public MediaArtwork Face3D { get; internal set; }
-        public MediaArtwork Thumb3D { get; internal set; }
 
         internal AudioDbAlbum Copy() => (AudioDbAlbum)MemberwiseClone();
     }

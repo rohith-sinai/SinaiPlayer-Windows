@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Mostra una presentació d'imatges de l'artista durant la reproducció</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Obtén portades d'àlbums i altra informació en línia</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Tema</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Hem eliminat {0} elements</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Gestiona la meva clau API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Recupera automàticament les metadades musicals</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Has de proporcionar una clau API per carregar en línia les portades dels àlbums, les imatges dels artistes, els seguidors, les biografies i altra informació des del lloc web TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Obre aquesta pestanya en iniciar</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Darrera pestanya tancada</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Recorda la cua en sortir</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Pausa el vídeo en prémer el botó enrere</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Dreceres de teclat</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} segons</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Segons per saltar amb les fletxes esquerra/dreta del teclat</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Percentatge de volum amb les fletxes amunt/avall del teclat</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Esborra la memòria cau</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Obtén el codi font</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Enganxa aquí la teva clau API</value></data>
 </root>

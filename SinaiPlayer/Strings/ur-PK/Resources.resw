@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>ہم نے {0} آئٹمز ہٹا دیے ہیں</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>میری API کلید کا انتظام کریں</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>موسیقی کا میٹا ڈیٹا خودکار طور پر حاصل کریں</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb ویب سائٹ سے البم کور آرٹ، فنکاروں کی تصاویر، فالوورز، سوانح عمری اور دیگر معلومات آن لائن لوڈ کرنے کے لیے آپ کو API کلید فراہم کرنا ہوگی</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>آغاز پر کھلنے والا ٹیب</value></data>
+<data name="LastClosed" xml:space="preserve"><value>آخری بار بند کیا گیا</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>باہر نکلتے وقت قطار یاد رکھیں</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>واپس دبانے پر ویڈیو روک دیں</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>کی بورڈ شارٹ کٹس</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} سیکنڈ</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>کی بورڈ کے بائیں/دائیں تیر والے بٹنوں سے آگے یا پیچھے جانے کا وقت</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>کی بورڈ کے اوپر/نیچے تیر والے بٹنوں سے آواز کی سطح کا فیصد</value></data>
+<data name="ClearCache" xml:space="preserve"><value>کیش صاف کریں</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>سورس کوڈ حاصل کریں</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>اپنی API کلید یہاں پیسٹ کریں</value></data>
 </root>

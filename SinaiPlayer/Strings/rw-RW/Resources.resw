@@ -1,462 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<data name="Add" xml:space="preserve">
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
     <value>Ongeraho</value>
-</data>
-<data name="AddToPlaylist" xml:space="preserve">
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
     <value>Ongeraho ku rutonde rw'indirimbo</value>
-</data>
-<data name="Album" xml:space="preserve">
+  </data>
+  <data name="Album" xml:space="preserve">
     <value>Alubumu</value>
-</data>
-<data name="AlbumInfoEditor" xml:space="preserve">
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
     <value>Hindura amakuru ya alubumu</value>
-</data>
-<data name="Albums" xml:space="preserve">
+  </data>
+  <data name="Albums" xml:space="preserve">
     <value>Alubumu</value>
-</data>
-<data name="Artist" xml:space="preserve">
+  </data>
+  <data name="Artist" xml:space="preserve">
     <value>Umuhanzi</value>
-</data>
-<data name="Artists" xml:space="preserve">
+  </data>
+  <data name="Artists" xml:space="preserve">
     <value>Abahanzi</value>
-</data>
-<data name="Back" xml:space="preserve">
+  </data>
+  <data name="Back" xml:space="preserve">
     <value>Subira inyuma</value>
-</data>
-<data name="Cancel" xml:space="preserve">
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>Hagarika</value>
-</data>
-<data name="Close" xml:space="preserve">
+  </data>
+  <data name="Close" xml:space="preserve">
     <value>Funga</value>
-</data>
-<data name="CreatePlaylist" xml:space="preserve">
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
     <value>Kora urutonde rw'indirimbo</value>
-</data>
-<data name="DateAdded" xml:space="preserve">
+  </data>
+  <data name="DateAdded" xml:space="preserve">
     <value>Itariki byongeweho</value>
-</data>
-<data name="Delete" xml:space="preserve">
+  </data>
+  <data name="Delete" xml:space="preserve">
     <value>Siba</value>
-</data>
-<data name="Done" xml:space="preserve">
+  </data>
+  <data name="Done" xml:space="preserve">
     <value>Byarangiye</value>
-</data>
-<data name="Edit" xml:space="preserve">
+  </data>
+  <data name="Edit" xml:space="preserve">
     <value>Hindura</value>
-</data>
-<data name="ItemMissingDialogMessage" xml:space="preserve">
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
     <value>{0} ugerageza gufungura ntikiboneka cyangwa yarasibwe burundu.</value>
-</data>
-<data name="Info" xml:space="preserve">
+  </data>
+  <data name="Info" xml:space="preserve">
     <value>Amakuru</value>
-</data>
-<data name="Last" xml:space="preserve">
+  </data>
+  <data name="Last" xml:space="preserve">
     <value>Giheruka</value>
-</data>
-<data name="Music" xml:space="preserve">
+  </data>
+  <data name="Music" xml:space="preserve">
     <value>Umuziki</value>
-</data>
-<data name="NewPlaylist" xml:space="preserve">
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
     <value>Urutonde rushya rw'indirimbo</value>
-</data>
-<data name="Next" xml:space="preserve">
+  </data>
+  <data name="Next" xml:space="preserve">
     <value>Ibikurikira</value>
-</data>
-<data name="Now" xml:space="preserve">
+  </data>
+  <data name="Now" xml:space="preserve">
     <value>Ubu</value>
-</data>
-<data name="NowPlaying" xml:space="preserve">
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
     <value>Birimo gucurangwa</value>
-</data>
-<data name="Pause" xml:space="preserve">
+  </data>
+  <data name="Pause" xml:space="preserve">
     <value>Hagarika by'agateganyo</value>
-</data>
-<data name="Play" xml:space="preserve">
+  </data>
+  <data name="Play" xml:space="preserve">
     <value>Cura</value>
-</data>
-<data name="Playlists" xml:space="preserve">
+  </data>
+  <data name="Playlists" xml:space="preserve">
     <value>Urutonde rw'indirimbo</value>
-</data>
-<data name="Previous" xml:space="preserve">
+  </data>
+  <data name="Previous" xml:space="preserve">
     <value>Ibibanjirije</value>
-</data>
-<data name="ReleaseYear" xml:space="preserve">
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
     <value>Umwaka yasohokeyemo</value>
-</data>
-<data name="Remove" xml:space="preserve">
+  </data>
+  <data name="Remove" xml:space="preserve">
     <value>Kuraho</value>
-</data>
-<data name="RemoveFromPlaylist" xml:space="preserve">
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
     <value>Kuraho ku rutonde rw'indirimbo</value>
-</data>
-<data name="Repeat" xml:space="preserve">
+  </data>
+  <data name="Repeat" xml:space="preserve">
     <value>Subiramo</value>
-</data>
-<data name="RepeatNone" xml:space="preserve">
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
     <value>Nta gusubiramo</value>
-</data>
-<data name="RepeatOff" xml:space="preserve">
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
     <value>Gusubiramo byazimijwe</value>
-</data>
-<data name="RepeatOn" xml:space="preserve">
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
     <value>Gusubiramo byafunguwe</value>
-</data>
-<data name="RepeatOne" xml:space="preserve">
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
     <value>Subiramo indirimbo imwe</value>
-</data>
-<data name="Save" xml:space="preserve">
+  </data>
+  <data name="Save" xml:space="preserve">
     <value>Bika</value>
-</data>
-<data name="SaveQueue" xml:space="preserve">
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
     <value>Bika urutonde rw'ibigiye gucurangwa</value>
-</data>
-<data name="Search" xml:space="preserve">
+  </data>
+  <data name="Search" xml:space="preserve">
     <value>Shakisha</value>
-</data>
-<data name="SelectOrder" xml:space="preserve">
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
     <value>Hitamo uko bikurikirana</value>
-</data>
-<data name="Settings" xml:space="preserve">
+  </data>
+  <data name="Settings" xml:space="preserve">
     <value>Amagenamiterere</value>
-</data>
-<data name="ShowAlbum" xml:space="preserve">
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
     <value>Erekana alubumu</value>
-</data>
-<data name="ShowArtist" xml:space="preserve">
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
     <value>Erekana umuhanzi</value>
-</data>
-<data name="Shuffle" xml:space="preserve">
+  </data>
+  <data name="Shuffle" xml:space="preserve">
     <value>Canga mu buryo buvangavanze</value>
-</data>
-<data name="ShuffleAll" xml:space="preserve">
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
     <value>Canga byose mu buryo buvangavanze</value>
-</data>
-<data name="Song" xml:space="preserve">
+  </data>
+  <data name="Song" xml:space="preserve">
     <value>Indirimbo</value>
-</data>
-<data name="SongInfo" xml:space="preserve">
+  </data>
+  <data name="SongInfo" xml:space="preserve">
     <value>Amakuru y'indirimbo</value>
-</data>
-<data name="SongInfoEditor" xml:space="preserve">
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
     <value>Hindura amakuru y'indirimbo</value>
-</data>
-<data name="Songs" xml:space="preserve">
+  </data>
+  <data name="Songs" xml:space="preserve">
     <value>Indirimbo</value>
-</data>
-<data name="SortBy" xml:space="preserve">
+  </data>
+  <data name="SortBy" xml:space="preserve">
     <value>Tondeka ukurikije</value>
-</data>
-<data name="Speed" xml:space="preserve">
+  </data>
+  <data name="Speed" xml:space="preserve">
     <value>Umuvuduko</value>
-</data>
-<data name="Stop" xml:space="preserve">
+  </data>
+  <data name="Stop" xml:space="preserve">
     <value>Hagarika</value>
-</data>
-<data name="Title" xml:space="preserve">
+  </data>
+  <data name="Title" xml:space="preserve">
     <value>Umutwe</value>
-</data>
-<data name="VideoInfo" xml:space="preserve">
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
     <value>Amakuru ya videwo</value>
-</data>
-<data name="Videos" xml:space="preserve">
+  </data>
+  <data name="Videos" xml:space="preserve">
     <value>Videwo</value>
-</data>
-<data name="ItemMissingDialogTitle" xml:space="preserve">
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
     <value>Ikintu ntikiboneka</value>
-</data>
-<data name="DeleteDialogTitle" xml:space="preserve">
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
     <value>Siba {0}</value>
-</data>
-<data name="FeedbackPromptDialogTitle" xml:space="preserve">
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
     <value>Shyigikira Sinai Player</value>
-</data>
-<data name="FeedbackPromptDialogMessage" xml:space="preserve">
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
     <value>Sinai Player ikora yose ishingiye ku nkunga itangwa n'abayikunda. Niba ukunda gukoresha iyi porogaramu, turagusaba kudushyigikira utanga inkunga nto. Idufasha kwishyura ibiciro bya seriveri zacu, gukora ibintu bishya buri gihe no kuguha porogaramu idafite amatangazo yamamaza.</value>
-</data>
-<data name="Donate" xml:space="preserve">
+  </data>
+  <data name="Donate" xml:space="preserve">
     <value>Tanga inkunga</value>
-</data>
-<data name="RateUs" xml:space="preserve">
+  </data>
+  <data name="RateUs" xml:space="preserve">
     <value>Tanga amanota</value>
-</data>
-<data name="Later" xml:space="preserve">
+  </data>
+  <data name="Later" xml:space="preserve">
     <value>Nyuma</value>
-</data>
-<data name="DeveloperProfileDialogTitle" xml:space="preserve">
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
     <value>Umwirondoro w'uwakoze porogaramu</value>
-</data>
-<data name="Position" xml:space="preserve">
+  </data>
+  <data name="Position" xml:space="preserve">
     <value>Umwanya</value>
-</data>
-<data name="Index" xml:space="preserve">
+  </data>
+  <data name="Index" xml:space="preserve">
     <value>Umubare w'urutonde</value>
-</data>
-<data name="SongArtist" xml:space="preserve">
+  </data>
+  <data name="SongArtist" xml:space="preserve">
     <value>Umuhanzi w'indirimbo</value>
-</data>
-<data name="AlbumArtist" xml:space="preserve">
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
     <value>Umuhanzi wa alubumu</value>
-</data>
-<data name="Genre" xml:space="preserve">
+  </data>
+  <data name="Genre" xml:space="preserve">
     <value>Ubwoko bw'umuziki</value>
-</data>
-<data name="Composer" xml:space="preserve">
+  </data>
+  <data name="Composer" xml:space="preserve">
     <value>Uhimba umuziki</value>
-</data>
-<data name="Genres" xml:space="preserve">
+  </data>
+  <data name="Genres" xml:space="preserve">
     <value>Amoko y'umuziki</value>
-</data>
-<data name="Composers" xml:space="preserve">
+  </data>
+  <data name="Composers" xml:space="preserve">
     <value>Abahimba umuziki</value>
-</data>
-<data name="Unknown" xml:space="preserve">
+  </data>
+  <data name="Unknown" xml:space="preserve">
     <value>Kitazwi</value>
-</data>
-<data name="DontShowThisAgain" xml:space="preserve">
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
     <value>Ntukongere kubyerekana</value>
-</data>
-<data name="SongNumber" xml:space="preserve">
+  </data>
+  <data name="SongNumber" xml:space="preserve">
     <value>Numero y'indirimbo</value>
-</data>
-<data name="Format" xml:space="preserve">
+  </data>
+  <data name="Format" xml:space="preserve">
     <value>Imiterere ya dosiye</value>
-</data>
-<data name="FileSize" xml:space="preserve">
+  </data>
+  <data name="FileSize" xml:space="preserve">
     <value>Ingano ya dosiye</value>
-</data>
-<data name="BitRate" xml:space="preserve">
+  </data>
+  <data name="BitRate" xml:space="preserve">
     <value>Igipimo cya biti</value>
-</data>
-<data name="FileLocation" xml:space="preserve">
+  </data>
+  <data name="FileLocation" xml:space="preserve">
     <value>Aho dosiye iherereye</value>
-</data>
-<data name="File" xml:space="preserve">
+  </data>
+  <data name="File" xml:space="preserve">
     <value>Dosiye</value>
-</data>
-<data name="Folder" xml:space="preserve">
+  </data>
+  <data name="Folder" xml:space="preserve">
     <value>Ububiko</value>
-</data>
-<data name="Folders" xml:space="preserve">
+  </data>
+  <data name="Folders" xml:space="preserve">
     <value>Ububiko</value>
-</data>
-<data name="ShowInFolder" xml:space="preserve">
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
     <value>Erekana mu bubiko</value>
-</data>
-<data name="Duration" xml:space="preserve">
+  </data>
+  <data name="Duration" xml:space="preserve">
     <value>Igihe bimara</value>
-</data>
-<data name="UnknownArtist" xml:space="preserve">
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
     <value>Umuhanzi utazwi</value>
-</data>
-<data name="UnknownAlbum" xml:space="preserve">
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
     <value>Alubumu itazwi</value>
-</data>
-<data name="AppName" xml:space="preserve">
+  </data>
+  <data name="AppName" xml:space="preserve">
     <value>Sinai Player</value>
-</data>
-<data name="DeveloperName" xml:space="preserve">
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
     <value>Rohith Sinai</value>
-</data>
-<data name="Version" xml:space="preserve">
+  </data>
+  <data name="Version" xml:space="preserve">
     <value>Verisiyo</value>
-</data>
-<data name="DeveloperProfile" xml:space="preserve">
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
     <value>Umwirondoro w'uwakoze porogaramu</value>
-</data>
-<data name="OpenSourceLicenses" xml:space="preserve">
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
     <value>Impushya za porogaramu zifunguye</value>
-</data>
-<data name="PrivacyPolicy" xml:space="preserve">
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
     <value>Amabwiriza yerekeye ubuzima bwite</value>
-</data>
-<data name="SendFeedback" xml:space="preserve">
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
     <value>Ohereza igitekerezo</value>
-</data>
-<data name="SettingsExpanderAboutDescription" xml:space="preserve">
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
     <value>© 2026. Uburenganzira bwose burabitswe.</value>
-</data>
-<data name="About" xml:space="preserve">
+  </data>
+  <data name="About" xml:space="preserve">
     <value>Ibyerekeye</value>
-</data>
-<data name="General" xml:space="preserve">
+  </data>
+  <data name="General" xml:space="preserve">
     <value>Rusange</value>
-</data>
-<data name="Metadata" xml:space="preserve">
+  </data>
+  <data name="Metadata" xml:space="preserve">
     <value>Amakuru arambuye</value>
-</data>
-<data name="Light" xml:space="preserve">
+  </data>
+  <data name="Light" xml:space="preserve">
     <value>Urumuri</value>
-</data>
-<data name="Dark" xml:space="preserve">
+  </data>
+  <data name="Dark" xml:space="preserve">
     <value>Umwijima</value>
-</data>
-<data name="System" xml:space="preserve">
+  </data>
+  <data name="System" xml:space="preserve">
     <value>Sisitemu</value>
-</data>
-<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Amashusho y'umuhanzi anyurana</value>
-</data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Shaka amakuru arambuye</value>
-</data>
-<data name="SettingsCardThemeModeHeader" xml:space="preserve">
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Uburyo bw'imiterere</value>
-</data>
-<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
     <value>Ububiko bw'amadosiye y'itangazamakuru</value>
-</data>
-<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
     <value>Hitamo ububiko bugomba gusuzumwa kugira ngo haboneke amadosiye y'itangazamakuru</value>
-</data>
-<data name="AddFolder" xml:space="preserve">
+  </data>
+  <data name="AddFolder" xml:space="preserve">
     <value>Ongeraho ububiko</value>
-</data>
-<data name="DeletedFile" xml:space="preserve">
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
     <value>Dosiye yasibwe</value>
-</data>
-<data name="UnTitled" xml:space="preserve">
+  </data>
+  <data name="UnTitled" xml:space="preserve">
     <value>{0} itagira umutwe</value>
-</data>
-<data name="Item" xml:space="preserve">
+  </data>
+  <data name="Item" xml:space="preserve">
     <value>Ikintu</value>
-</data>
-<data name="EmptyPlaylistSubTitle" xml:space="preserve">
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
     <value>Nta ndirimbo ziri kuri uru rutonde.</value>
-</data>
-<data name="DeleteDialogMessageSingular" xml:space="preserve">
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
     <value>{0} '{1}' izasibwa burundu mu gikoresho cyawe.</value>
-</data>
-<data name="DeleteDialogMessagePlural" xml:space="preserve">
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
     <value>{0} bizasibwa burundu mu gikoresho cyawe.</value>
-</data>
-<data name="DeleteDialogMessageDefault" xml:space="preserve">
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
     <value>Amadosiye azasibwa burundu mu gikoresho cyawe.</value>
-</data>
-<data name="SearchResultsHeader" xml:space="preserve">
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
     <value>Ibisubizo bya "{0}"</value>
-</data>
-<data name="DeletePlaylistDialogTitle" xml:space="preserve">
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
     <value>Siba urutonde rw'indirimbo</value>
-</data>
-<data name="DeletePlaylistDialogMessage" xml:space="preserve">
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
     <value>Uru rutonde rw'indirimbo '{0}' ruzasibwa.</value>
-</data>
-<data name="PlaylistInfoEditor" xml:space="preserve">
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
     <value>Hindura amakuru y'urutonde rw'indirimbo</value>
-</data>
-<data name="Modify" xml:space="preserve">
+  </data>
+  <data name="Modify" xml:space="preserve">
     <value>Hindura</value>
-</data>
-<data name="Video" xml:space="preserve">
+  </data>
+  <data name="Video" xml:space="preserve">
     <value>Videwo</value>
-</data>
-<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
     <value>Kuraho '{0}' kuri uru rutonde rw'indirimbo</value>
-</data>
-<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
     <value>Kuraho kuri {0}</value>
-</data>
-<data name="RemoveFolderDialogTitle" xml:space="preserve">
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
     <value>Kuraho ububiko</value>
-</data>
-<data name="RemoveFolderDialogMessage" xml:space="preserve">
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
     <value>Kuraho "{0}" mu bubiko busuzumwa kugira ngo haboneke amadosiye y'itangazamakuru</value>
-</data>
-<data name="IntroPageFeatureOneTitle" xml:space="preserve">
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
     <value>Umuziki wo mu rwego rwo hejuru</value>
-</data>
-<data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
     <value>Ishimire indirimbo ukunda ukoresheje porogaramu yoroshye kandi ikoreshwa mu buryo bworoshye.</value>
-</data>
-<data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
     <value>Tunganya isomero ryawe ry'umuziki</value>
-</data>
-<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
     <value>Genzura kandi utunganye indirimbo na alubumu byawe mu buryo bworoshye.</value>
-</data>
-<data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
     <value>Yihuze n'ibyo ukunda</value>
-</data>
-<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
     <value>Hindura imikoreshereze ya porogaramu ukurikije ibyo ukunda.</value>
-</data>
-<data name="IntroPageHeading" xml:space="preserve">
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
     <value>Murakaza neza muri Sinai Player</value>
-</data>
-<data name="Continue" xml:space="preserve">
+  </data>
+  <data name="Continue" xml:space="preserve">
     <value>Komeza</value>
-</data>
-<data name="QueueList" xml:space="preserve">
+  </data>
+  <data name="QueueList" xml:space="preserve">
     <value>Urutonde rw'ibigiye gucurangwa</value>
-</data>
-<data name="EmptyViewTitle" xml:space="preserve">
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
     <value>Nta kintu gihari</value>
-</data>
-<data name="EmptyViewSubTitle" xml:space="preserve">
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
     <value>Birasa n'aho nta {0} ziboneka mu bubiko wahisemo. Hitamo ubundi bubiko.</value>
-</data>
-<data name="ImportFolders" xml:space="preserve">
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
     <value>Injiza ububiko</value>
-</data>
-<data name="AddingItems" xml:space="preserve">
+  </data>
+  <data name="AddingItems" xml:space="preserve">
     <value>Birimo kongerwamo ibintu ({0}/{1})</value>
-</data>
-<data name="RemovingItems" xml:space="preserve">
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
     <value>Birimo gukurwamo ibintu ({0}/{1})</value>
-</data>
-<data name="CheckingForNewItems" xml:space="preserve">
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
     <value>Birimo gushakisha ibintu bishya</value>
-</data>
-<data name="AddedItems" xml:space="preserve">
+  </data>
+  <data name="AddedItems" xml:space="preserve">
     <value>Twongeyemo ibintu {0}</value>
-</data>
-<data name="EmptyPlaylistViewTitle" xml:space="preserve">
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
     <value>Uru rutonde rw'indirimbo nta kirurimo</value>
-</data>
-<data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
     <value>Ongeraho indirimbo kuri uru rutonde kugira ngo utangire.</value>
-</data>
-<data name="RemovedItems" xml:space="preserve">
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
     <value>Twakuyemo ibintu {0}</value>
-</data>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Genzura urufunguzo rwanjye rwa API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Shaka amakuru arambuye y'umuziki mu buryo bwikora</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Ugomba gutanga urufunguzo rwa API kugira ngo ubashe kubona amashusho y'ibifuniko bya alubumu, amafoto y'abahanzi, abakurikira, ubuzima bwabo n'andi makuru kuri interineti uvuye ku rubuga rwa TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Agace gafunguka igihe utangiye</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Agaheruka gufungwa</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Ibuka urutonde rw'indirimbo igihe usohotse</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Hagarika amashusho by'agateganyo iyo ukanze gusubira inyuma</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Uburyo bwihuse bwo gukoresha inyuguti zo kuri mudasobwa</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>Amasegonda {0}</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Amasegonda yo gusimbuka ukoresheje imyambi y'ibumoso/iburyo</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Ingano y'ijwi ukoresheje imyambi yo hejuru/hasi</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Siba ububiko bw'agateganyo</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Shaka kode y'inkomoko</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Shyira urufunguzo rwawe rwa API hano</value></data>
 </root>

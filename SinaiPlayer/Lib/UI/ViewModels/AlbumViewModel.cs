@@ -103,7 +103,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
             if (firstSong != null)
             {
-                if (PreferenceUtils.GetIsEnabledFetchMetadata() && Title != LocalizationHelper.GetString("UnknownAlbum"))
+                if (PreferenceUtils.GetIsEnabledFetchMetadata() && PreferenceUtils.GetFetchMetadataApiKey() != null && PreferenceUtils.GetFetchMetadataApiKey() != "" && Title != LocalizationHelper.GetString("UnknownAlbum"))
                 {
                     var artwork = await TheAudioDbService.Instance.GetAlbumThumbAsync(Item.Id, Item.Name, Item.Artist);
 
@@ -140,7 +140,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
         public async Task LoadInfoAsync()
         {
-            if (!PreferenceUtils.GetIsEnabledFetchMetadata())
+            if (!PreferenceUtils.GetIsEnabledFetchMetadata() || PreferenceUtils.GetFetchMetadataApiKey() == null || PreferenceUtils.GetFetchMetadataApiKey() == "")
                 return;
 
             if (isWikiLoaded)

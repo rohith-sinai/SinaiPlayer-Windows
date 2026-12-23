@@ -1011,6 +1011,11 @@ namespace SinaiPlayer.Lib.UI.Pages.Player
                 _windowManager.ExitFullScreen();
             }
 
+            if(PreferenceUtils.GetIsEnabledNowPlayingPauseOnBack())
+            {
+                Player.Pause();
+            }
+
             NavigationUtils.GoBack();
         }
 

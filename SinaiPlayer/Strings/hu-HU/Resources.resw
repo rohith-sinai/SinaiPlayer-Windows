@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>{0} elemet eltávolítottunk</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>API-kulcsom kezelése</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Zenei metaadatok automatikus lekérése</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>API-kulcsot kell megadnod ahhoz, hogy online betölthesd az albumborítókat, az előadók képeit, követőit, életrajzait és egyéb információit a TheAudioDb webhelyről</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Indításkor megnyíló lap</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Utoljára bezárt</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Leállításkor a lejátszási sor megjegyzése</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Videó szüneteltetése a Vissza gomb megnyomásakor</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Billentyűparancsok</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} másodperc</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Ugrás időtartama a bal/jobb nyílbillentyűkkel</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Hangerőváltoztatás százaléka a fel/le nyílbillentyűkkel</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Gyorsítótár törlése</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Forráskód lekérése</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Illeszd be ide az API-kulcsodat</value></data>
 </root>

@@ -29,10 +29,7 @@ namespace SinaiPlayer.Lib.Services.Rest
         /// <summary>Artist fanart 1-4 + wide thumb (the now-playing slideshow).</summary>
         Slideshow = 2,
 
-        /// <summary>Artist: logo, banner, cutout, clearart. Album: back, cd art, spine, 3D images.</summary>
-        Extras = 4,
-
-        All = Thumb | Slideshow | Extras
+        All = Thumb | Slideshow
     }
 
     /// <summary>
@@ -55,9 +52,9 @@ namespace SinaiPlayer.Lib.Services.Rest
         public static TheAudioDbService Instance { get; } = new TheAudioDbService();
 
         // TheAudioDB public test key (rate limited to roughly 30 requests / minute).
-        private const string ApiKey = "123";
+        private string ApiKey => PreferenceUtils.GetFetchMetadataApiKey();
 
-        private const string BaseUrl = "https://www.theaudiodb.com/api/v1/json/" + ApiKey + "/";
+        private string BaseUrl => "https://www.theaudiodb.com/api/v1/json/" + ApiKey + "/";
 
         private static readonly TimeSpan ProfileMaxAge = TimeSpan.FromDays(30);
 
@@ -159,11 +156,11 @@ namespace SinaiPlayer.Lib.Services.Rest
 
         /// <summary>
         /// The album's full TheAudioDB profile plus whichever pictures were asked for
-        /// (Thumb = cover, Extras = back, cd art, spine, 3D images; Slideshow does nothing here).
+        /// (Thumb = cover; Slideshow does nothing for albums).
         /// </summary>
         public async Task<AudioDbAlbum> GetAlbumAsync(
             string albumId, string albumName, string artistName,
-            AudioDbImages images = AudioDbImages.Thumb | AudioDbImages.Extras)
+            AudioDbImages images = AudioDbImages.Thumb)
         {
             if (string.IsNullOrWhiteSpace(albumId) || string.IsNullOrWhiteSpace(albumName))
                 return null;
@@ -192,15 +189,15 @@ namespace SinaiPlayer.Lib.Services.Rest
         }
 
         /// <summary>
-        /// The online album cover. Saved as Albums/{id}/Extras/thumb.jpg - deliberately NOT as cover.jpg,
-        /// which belongs to the artwork read from the local files.
+        /// The album cover. Saved as albums/{id}/thumb/thumb.jpeg - the same slot the local artwork uses,
+        /// so call this only when the local files have no artwork (AlbumViewModel does).
         /// </summary>
         public async Task<MediaArtwork> GetAlbumThumbAsync(string albumId, string albumName, string artistName)
         {
             if (string.IsNullOrWhiteSpace(albumId))
                 return null;
 
-            var cached = await MediaCacheManager.Instance.LoadAlbumImageAsync(albumId, "thumb");
+            var cached = await MediaCacheManager.Instance.LoadAlbumArtworkAsync(albumId);
 
             if (cached != null)
                 return cached;
@@ -433,7 +430,7 @@ namespace SinaiPlayer.Lib.Services.Rest
         }
 
         // =====================================================================
-        // ARTIST PICTURES  (all cached to disk)
+        // ARTIST PICTURES  (thumb + fan art, cached to disk)
         // =====================================================================
 
         private async Task LoadArtistImagesAsync(string artistId, AudioDbArtist artist, AudioDbImages wanted)
@@ -441,12 +438,12 @@ namespace SinaiPlayer.Lib.Services.Rest
             var cache = MediaCacheManager.Instance;
 
             // Start everything first so downloads run in parallel (the imageGate limits them).
-            Task<MediaArtwork> thumb = null, logo = null, banner = null, cutout = null, clearart = null;
+            Task<MediaArtwork> thumb = null;
             var slides = new Task<MediaArtwork>[5];
 
             if (wanted.HasFlag(AudioDbImages.Thumb))
             {
-                // cover.jpg - the same file the artist grid reads.
+                // artists/{id}/images/thumb/thumb.jpeg - the same file the artist grid reads.
                 thumb = GetPictureAsync("artist:" + artistId + ":thumb", artist.ThumbUrl,
                     () => cache.LoadArtistArtworkAsync(artistId),
                     art => cache.SaveArtistArtworkAsync(artistId, art));
@@ -461,27 +458,15 @@ namespace SinaiPlayer.Lib.Services.Rest
                     if (string.IsNullOrWhiteSpace(urls[i]))
                         continue;
 
-                    int slot = i; // Images/{slot}.jpg
+                    int number = i + 1; // artists/{id}/images/{number}.jpeg (1-4 fanart, 5 wide thumb)
 
-                    slides[i] = GetPictureAsync("artist:" + artistId + ":slide" + slot, urls[i],
-                        () => cache.LoadArtistSlideshowArtworkAsync(artistId, slot),
-                        art => cache.SaveArtistSlideshowArtworkAsync(artistId, slot, art));
+                    slides[i] = GetPictureAsync("artist:" + artistId + ":image" + number, urls[i],
+                        () => cache.LoadArtistSlideshowArtworkAsync(artistId, number),
+                        art => cache.SaveArtistSlideshowArtworkAsync(artistId, number, art));
                 }
             }
 
-            if (wanted.HasFlag(AudioDbImages.Extras))
-            {
-                logo = ArtistExtra(artistId, "logo", artist.LogoUrl);
-                banner = ArtistExtra(artistId, "banner", artist.BannerUrl);
-                cutout = ArtistExtra(artistId, "cutout", artist.CutoutUrl);
-                clearart = ArtistExtra(artistId, "clearart", artist.ClearartUrl);
-            }
-
             artist.Thumb = thumb == null ? null : await thumb;
-            artist.Logo = logo == null ? null : await logo;
-            artist.Banner = banner == null ? null : await banner;
-            artist.Cutout = cutout == null ? null : await cutout;
-            artist.Clearart = clearart == null ? null : await clearart;
 
             var results = new MediaArtwork[5];
 
@@ -499,61 +484,21 @@ namespace SinaiPlayer.Lib.Services.Rest
                 cache.CacheArtistSlideshowArtworks(artistId, new List<MediaArtwork>(artist.Artworks));
         }
 
-        private Task<MediaArtwork> ArtistExtra(string artistId, string name, string url)
-        {
-            if (string.IsNullOrWhiteSpace(url))
-                return null;
-
-            var cache = MediaCacheManager.Instance;
-
-            return GetPictureAsync("artist:" + artistId + ":" + name, url,
-                () => cache.LoadArtistImageAsync(artistId, name),
-                art => cache.SaveArtistImageAsync(artistId, name, art));
-        }
-
         // =====================================================================
-        // ALBUM PICTURES  (all cached to disk)
+        // ALBUM PICTURES  (thumb, cached to disk)
         // =====================================================================
 
         private async Task LoadAlbumImagesAsync(string albumId, AudioDbAlbum album, AudioDbImages wanted)
         {
-            Task<MediaArtwork> thumb = null, back = null, cdArt = null, spine = null,
-                               case3D = null, flat3D = null, face3D = null, thumb3D = null;
-
-            if (wanted.HasFlag(AudioDbImages.Thumb))
-                thumb = AlbumPicture(albumId, "thumb", album.ThumbUrl);
-
-            if (wanted.HasFlag(AudioDbImages.Extras))
-            {
-                back = AlbumPicture(albumId, "back", album.BackUrl);
-                cdArt = AlbumPicture(albumId, "cdart", album.CdArtUrl);
-                spine = AlbumPicture(albumId, "spine", album.SpineUrl);
-                case3D = AlbumPicture(albumId, "case3d", album.Case3DUrl);
-                flat3D = AlbumPicture(albumId, "flat3d", album.Flat3DUrl);
-                face3D = AlbumPicture(albumId, "face3d", album.Face3DUrl);
-                thumb3D = AlbumPicture(albumId, "thumb3d", album.Thumb3DUrl);
-            }
-
-            album.Thumb = thumb == null ? null : await thumb;
-            album.Back = back == null ? null : await back;
-            album.CdArt = cdArt == null ? null : await cdArt;
-            album.Spine = spine == null ? null : await spine;
-            album.Case3D = case3D == null ? null : await case3D;
-            album.Flat3D = flat3D == null ? null : await flat3D;
-            album.Face3D = face3D == null ? null : await face3D;
-            album.Thumb3D = thumb3D == null ? null : await thumb3D;
-        }
-
-        private Task<MediaArtwork> AlbumPicture(string albumId, string name, string url)
-        {
-            if (string.IsNullOrWhiteSpace(url))
-                return null;
+            if (!wanted.HasFlag(AudioDbImages.Thumb))
+                return;
 
             var cache = MediaCacheManager.Instance;
 
-            return GetPictureAsync("album:" + albumId + ":" + name, url,
-                () => cache.LoadAlbumImageAsync(albumId, name),
-                art => cache.SaveAlbumImageAsync(albumId, name, art));
+            // albums/{id}/thumb/thumb.jpeg
+            album.Thumb = await GetPictureAsync("album:" + albumId + ":thumb", album.ThumbUrl,
+                () => cache.LoadAlbumArtworkAsync(albumId),
+                art => cache.SaveAlbumArtworkAsync(albumId, art));
         }
 
         // =====================================================================

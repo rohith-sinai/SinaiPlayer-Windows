@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Ми видалили {0} елементів</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Керувати моїм ключем API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Автоматично отримувати метадані музики</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Щоб завантажувати обкладинки альбомів, зображення виконавців, підписників, біографії та іншу інформацію із сайту TheAudioDb, потрібно надати ключ API</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Вкладка, що відкривається під час запуску</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Остання закрита</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Запам’ятовувати чергу під час виходу</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Призупиняти відео після натискання кнопки «Назад»</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Сполучення клавіш</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} секунд</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Тривалість перемотування клавішами зі стрілками ліворуч/праворуч</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Відсоток зміни гучності клавішами зі стрілками вгору/вниз</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Очистити кеш</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Отримати вихідний код</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Вставте свій ключ API сюди</value></data>
 </root>

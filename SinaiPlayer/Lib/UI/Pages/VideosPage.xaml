@@ -38,14 +38,14 @@
                 <Button Background="Transparent" BorderThickness="0" Padding="0"  Style="{StaticResource TextBlockButtonStyle}" Foreground="{ThemeResource TextBoxForegroundHeaderThemeBrush}" Click="ShuffleAll_Button_Click">
                     <StackPanel Orientation="Horizontal">
                         <FontIcon Glyph="&#xE8B1;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="16" Margin="0,0,8,0" VerticalAlignment="Center"/>
-                        <TextBlock x:Name="ShuffleButtonTextBlock" Text="Shuffle all" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="ShuffleButtonTextBlock" VerticalAlignment="Center"/>
                     </StackPanel>
                 </Button>
 
                 <!--Sort-->
                 <TextBlock x:Name="SortByTextBlock" VerticalAlignment="Center" Margin="30,0,0,1" FontSize="14" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
                 <!--Sort Option ComboBox-->
-                <ComboBox x:Name="SortComboBox" PlaceholderText="Select order" Background="Transparent" BorderThickness="0" VerticalAlignment="Center" Height="24" Padding="0" Margin="8,0,0,0" Foreground="{ThemeResource AccentAAFillColorDefaultBrush}" FontSize="14" SelectionChanged="SortComboBox_SelectionChanged" />
+                <ComboBox x:Name="SortComboBox" Background="Transparent" BorderThickness="0" VerticalAlignment="Center" Height="24" Padding="0" Margin="8,0,0,0" Foreground="{ThemeResource AccentAAFillColorDefaultBrush}" FontSize="14" SelectionChanged="SortComboBox_SelectionChanged" />
 
             </StackPanel>
 

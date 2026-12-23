@@ -1,182 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<data name="Add" xml:space="preserve"><value>Żid</value></data>
-<data name="AddToPlaylist" xml:space="preserve"><value>Żid mal-playlist</value></data>
-<data name="Album" xml:space="preserve"><value>Album</value></data>
-<data name="AlbumInfoEditor" xml:space="preserve"><value>Editur tal-informazzjoni tal-album</value></data>
-<data name="Albums" xml:space="preserve"><value>Albums</value></data>
-<data name="Artist" xml:space="preserve"><value>Artist</value></data>
-<data name="Artists" xml:space="preserve"><value>Artisti</value></data>
-<data name="Back" xml:space="preserve"><value>Lura</value></data>
-<data name="Cancel" xml:space="preserve"><value>Ikkanċella</value></data>
-<data name="Close" xml:space="preserve"><value>Agħlaq</value></data>
-<data name="CreatePlaylist" xml:space="preserve"><value>Oħloq playlist</value></data>
-<data name="DateAdded" xml:space="preserve"><value>Data miżjuda</value></data>
-<data name="Delete" xml:space="preserve"><value>Ħassar</value></data>
-<data name="Done" xml:space="preserve"><value>Lest</value></data>
-<data name="Edit" xml:space="preserve"><value>Editja</value></data>
-<data name="ItemMissingDialogMessage" xml:space="preserve"><value>Il-{0} li qed tipprova tiftaħ mhuwiex disponibbli jew tħassar b'mod permanenti.</value></data>
-<data name="Info" xml:space="preserve"><value>Informazzjoni</value></data>
-<data name="Last" xml:space="preserve"><value>Preċedenti</value></data>
-<data name="Music" xml:space="preserve"><value>Mużika</value></data>
-<data name="NewPlaylist" xml:space="preserve"><value>Playlist ġdida</value></data>
-<data name="Next" xml:space="preserve"><value>Li jmiss</value></data>
-<data name="Now" xml:space="preserve"><value>Issa</value></data>
-<data name="NowPlaying" xml:space="preserve"><value>Qed tindaqq issa</value></data>
-<data name="Pause" xml:space="preserve"><value>Waqqaf temporanjament</value></data>
-<data name="Play" xml:space="preserve"><value>Daqq</value></data>
-<data name="Playlists" xml:space="preserve"><value>Playlists</value></data>
-<data name="Previous" xml:space="preserve"><value>Ta' qabel</value></data>
-<data name="ReleaseYear" xml:space="preserve"><value>Sena tal-ħruġ</value></data>
-<data name="Remove" xml:space="preserve"><value>Neħħi</value></data>
-<data name="RemoveFromPlaylist" xml:space="preserve"><value>Neħħi mil-playlist</value></data>
-<data name="Repeat" xml:space="preserve"><value>Irrepeti</value></data>
-<data name="RepeatNone" xml:space="preserve"><value>L-ebda ripetizzjoni</value></data>
-<data name="RepeatOff" xml:space="preserve"><value>Ir-ripetizzjoni mitfija</value></data>
-<data name="RepeatOn" xml:space="preserve"><value>Ir-ripetizzjoni mixgħula</value></data>
-<data name="RepeatOne" xml:space="preserve"><value>Irrepeti wieħed</value></data>
-<data name="Save" xml:space="preserve"><value>Issejvja</value></data>
-<data name="SaveQueue" xml:space="preserve"><value>Issejvja l-kju</value></data>
-<data name="Search" xml:space="preserve"><value>Fittex</value></data>
-<data name="SelectOrder" xml:space="preserve"><value>Agħżel l-ordni</value></data>
-<data name="Settings" xml:space="preserve"><value>Settings</value></data>
-<data name="ShowAlbum" xml:space="preserve"><value>Uri l-album</value></data>
-<data name="ShowArtist" xml:space="preserve"><value>Uri l-artist</value></data>
-<data name="Shuffle" xml:space="preserve"><value>Daqq f'ordni każwali</value></data>
-<data name="ShuffleAll" xml:space="preserve"><value>Daqq kollox f'ordni każwali</value></data>
-<data name="Song" xml:space="preserve"><value>Kanzunetta</value></data>
-<data name="SongInfo" xml:space="preserve"><value>Informazzjoni tal-kanzunetta</value></data>
-<data name="SongInfoEditor" xml:space="preserve"><value>Editur tal-informazzjoni tal-kanzunetta</value></data>
-<data name="Songs" xml:space="preserve"><value>Kanzunetti</value></data>
-<data name="SortBy" xml:space="preserve"><value>Issortja skont</value></data>
-<data name="Speed" xml:space="preserve"><value>Veloċità</value></data>
-<data name="Stop" xml:space="preserve"><value>Waqqaf</value></data>
-<data name="Title" xml:space="preserve"><value>Titlu</value></data>
-<data name="VideoInfo" xml:space="preserve"><value>Informazzjoni tal-vidjo</value></data>
-<data name="Videos" xml:space="preserve"><value>Vidjows</value></data>
-<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Ma jistax jinstab</value></data>
-<data name="DeleteDialogTitle" xml:space="preserve"><value>Ħassar {0}</value></data>
-<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Qed tieħu gost tuża Sinai Player?</value></data>
-<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player jaħdem kollu kemm hu permezz tad-donazzjonijiet li nirċievu mill-partitarji tagħna. Jekk tieħu gost tuża din l-app, jekk jogħġbok appoġġjana b'donazzjoni żgħira. Din tgħinna nħallsu l-ispejjeż tas-servers tagħna, niżviluppaw karatteristiċi ġodda kontinwament u nipprovdulek esperjenza mingħajr reklami.</value></data>
-<data name="Donate" xml:space="preserve"><value>Agħti donazzjoni</value></data>
-<data name="RateUs" xml:space="preserve"><value>Irrata l-app</value></data>
-<data name="Later" xml:space="preserve"><value>Iktar tard</value></data>
-<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Profil tal-iżviluppatur</value></data>
-<data name="Position" xml:space="preserve"><value>Pożizzjoni</value></data>
-<data name="Index" xml:space="preserve"><value>Indiċi</value></data>
-<data name="SongArtist" xml:space="preserve"><value>Artist tal-kanzunetta</value></data>
-<data name="AlbumArtist" xml:space="preserve"><value>Artist tal-album</value></data>
-<data name="Genre" xml:space="preserve"><value>Ġeneru</value></data>
-<data name="Composer" xml:space="preserve"><value>Kompożitur</value></data>
-<data name="Genres" xml:space="preserve"><value>Ġeneri</value></data>
-<data name="Composers" xml:space="preserve"><value>Kompożituri</value></data>
-<data name="Unknown" xml:space="preserve"><value>Mhux magħruf</value></data>
-<data name="DontShowThisAgain" xml:space="preserve"><value>Terġax turini dan</value></data>
-<data name="SongNumber" xml:space="preserve"><value>Numru tal-kanzunetta</value></data>
-<data name="Format" xml:space="preserve"><value>Format</value></data>
-<data name="FileSize" xml:space="preserve"><value>Daqs tal-fajl</value></data>
-<data name="BitRate" xml:space="preserve"><value>Rata tal-bits</value></data>
-<data name="FileLocation" xml:space="preserve"><value>Post tal-fajl</value></data>
-<data name="File" xml:space="preserve"><value>Fajl</value></data>
-<data name="Folder" xml:space="preserve"><value>Folder</value></data>
-<data name="Folders" xml:space="preserve"><value>Folders</value></data>
-<data name="ShowInFolder" xml:space="preserve"><value>Uri fil-folder</value></data>
-<data name="Duration" xml:space="preserve"><value>Tul ta' żmien</value></data>
-<data name="UnknownArtist" xml:space="preserve"><value>Artist mhux magħruf</value></data>
-<data name="UnknownAlbum" xml:space="preserve"><value>Album mhux magħruf</value></data>
-<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
-<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
-<data name="Version" xml:space="preserve"><value>Verżjoni</value></data>
-<data name="DeveloperProfile" xml:space="preserve"><value>Profil tal-iżviluppatur</value></data>
-<data name="OpenSourceLicenses" xml:space="preserve"><value>Liċenzji ta' sors miftuħ</value></data>
-<data name="PrivacyPolicy" xml:space="preserve"><value>Politika tal-privatezza</value></data>
-<data name="SendFeedback" xml:space="preserve"><value>Ibgħat feedback</value></data>
-<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Id-drittijiet kollha riżervati.</value></data>
-<data name="About" xml:space="preserve"><value>Dwar</value></data>
-<data name="General" xml:space="preserve"><value>Ġenerali</value></data>
-<data name="Metadata" xml:space="preserve"><value>Metadejta</value></data>
-<data name="Light" xml:space="preserve"><value>Ċar</value></data>
-<data name="Dark" xml:space="preserve"><value>Skur</value></data>
-<data name="System" xml:space="preserve"><value>Sistema</value></data>
-<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Uri stampi animati tal-artist waqt li tkun qed tindaqq kanzunetta</value></data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Niżżel mill-internet l-arti tal-albums u informazzjoni oħra tal-mużika</value></data>
-<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Modalità tat-tema</value></data>
-<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Folders tal-midja</value></data>
-<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Agħżel fejn għandek tfittex il-fajls tal-mużika u tal-vidjows</value></data>
-<data name="AddFolder" xml:space="preserve"><value>Żid folder</value></data>
-<data name="DeletedFile" xml:space="preserve"><value>Fajl imħassar</value></data>
-<data name="UnTitled" xml:space="preserve"><value>Mingħajr titlu {0}</value></data>
-<data name="Item" xml:space="preserve"><value>Element</value></data>
-<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>L-ebda kanzunetta jew vidjo</value></data>
-<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Dan {0} '{1}' se jitħassar b'mod permanenti mit-tagħmir tiegħek</value></data>
-<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} se jitħassru b'mod permanenti mit-tagħmir tiegħek</value></data>
-<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Dawn il-fajls se jitħassru b'mod permanenti mit-tagħmir tiegħek</value></data>
-<data name="SearchResultsHeader" xml:space="preserve"><value>Riżultati għal "{0}"</value></data>
-<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Ħassar il-playlist</value></data>
-<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Din il-playlist '{0}' se titħassar</value></data>
-<data name="PlaylistInfoEditor" xml:space="preserve"><value>Editur tal-informazzjoni tal-playlist</value></data>
-<data name="Modify" xml:space="preserve"><value>Immodifika</value></data>
-<data name="Video" xml:space="preserve"><value>Vidjo</value></data>
-<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Neħħi '{0}' minn din il-playlist</value></data>
-<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Neħħi minn {0}</value></data>
-<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Neħħi l-folder</value></data>
-<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Neħħi "{0}" mill-iskannjar tal-fajls tal-midja</value></data>
-<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Kollezzjoni offline</value></data>
-<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Agħżel il-folders li fihom il-midja tiegħek u oħloq il-librerija personali tiegħek</value></data>
-<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Esperjenza immersiva</value></data>
-<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Jipprovdi metadejta tal-midja li tkun xtrajt b'mod diġitali, ikkupjajt mis-CDs jew niżżilt</value></data>
-<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Kwalità mingħajr telf</value></data>
-<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Jappoġġja firxa wiesgħa ta' formati tal-awdjo u tal-vidjo u jdoqqhom bla xkiel</value></data>
-<data name="IntroPageHeading" xml:space="preserve"><value>Merħba f'Sinai Player</value></data>
-<data name="Continue" xml:space="preserve"><value>Kompli</value></data>
-<data name="QueueList" xml:space="preserve"><value>Lista tal-kju</value></data>
-<data name="EmptyViewTitle" xml:space="preserve"><value>Ma nstab xejn</value></data>
-<data name="EmptyViewSubTitle" xml:space="preserve"><value>Jidher li ma nstab l-ebda {0} fil-folders li għażilt. Agħżel folder ieħor</value></data>
-<data name="ImportFolders" xml:space="preserve"><value>Importa folders</value></data>
-<data name="AddingItems" xml:space="preserve"><value>Qed jiżdiedu l-elementi ({0}/{1})</value></data>
-<data name="RemovingItems" xml:space="preserve"><value>Qed jitneħħew l-elementi ({0}/{1})</value></data>
-<data name="CheckingForNewItems" xml:space="preserve"><value>Qed niċċekkjaw għal elementi ġodda</value></data>
-<data name="AddedItems" xml:space="preserve"><value>Żidna {0} elementi</value></data>
-<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>L-ebda playlist</value></data>
-<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Il-playlists li toħloq se jidhru hawn</value></data>
-<data name="RemovedItems" xml:space="preserve"><value>Neħħejna {0} elementi</value></data>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Żid</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Żid mal-playlist</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Editur tal-informazzjoni tal-album</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albums</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Artist</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Artisti</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Lura</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Ikkanċella</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Agħlaq</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Oħloq playlist</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Data miżjuda</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Ħassar</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Lest</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editja</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Il-{0} li qed tipprova tiftaħ mhuwiex disponibbli jew tħassar b'mod permanenti.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informazzjoni</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Preċedenti</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Mużika</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Playlist ġdida</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Li jmiss</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Issa</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Qed tindaqq issa</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Waqqaf temporanjament</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Daqq</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Playlists</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Ta' qabel</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Sena tal-ħruġ</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Neħħi</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Neħħi mil-playlist</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Irrepeti</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>L-ebda ripetizzjoni</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Ir-ripetizzjoni mitfija</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Ir-ripetizzjoni mixgħula</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Irrepeti wieħed</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Issejvja</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Issejvja l-kju</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Fittex</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Agħżel l-ordni</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Uri l-album</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Uri l-artist</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Daqq f'ordni każwali</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Daqq kollox f'ordni każwali</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Kanzunetta</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Informazzjoni tal-kanzunetta</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Editur tal-informazzjoni tal-kanzunetta</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Kanzunetti</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Issortja skont</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Veloċità</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Waqqaf</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Titlu</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Informazzjoni tal-vidjo</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Vidjows</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Ma jistax jinstab</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Ħassar {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Qed tieħu gost tuża Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player jaħdem kollu kemm hu permezz tad-donazzjonijiet li nirċievu mill-partitarji tagħna. Jekk tieħu gost tuża din l-app, jekk jogħġbok appoġġjana b'donazzjoni żgħira. Din tgħinna nħallsu l-ispejjeż tas-servers tagħna, niżviluppaw karatteristiċi ġodda kontinwament u nipprovdulek esperjenza mingħajr reklami.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Agħti donazzjoni</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Irrata l-app</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Iktar tard</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Profil tal-iżviluppatur</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Pożizzjoni</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Indiċi</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Artist tal-kanzunetta</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Artist tal-album</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Ġeneru</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Kompożitur</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Ġeneri</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Kompożituri</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Mhux magħruf</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Terġax turini dan</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Numru tal-kanzunetta</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Daqs tal-fajl</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Rata tal-bits</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Post tal-fajl</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fajl</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Folders</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Uri fil-folder</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Tul ta' żmien</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Artist mhux magħruf</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Album mhux magħruf</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Verżjoni</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Profil tal-iżviluppatur</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Liċenzji ta' sors miftuħ</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Politika tal-privatezza</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Ibgħat feedback</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Id-drittijiet kollha riżervati.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Dwar</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Ġenerali</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metadejta</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Ċar</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Skur</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Uri stampi animati tal-artist waqt li tkun qed tindaqq kanzunetta</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Modalità tat-tema</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Folders tal-midja</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Agħżel fejn għandek tfittex il-fajls tal-mużika u tal-vidjows</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Żid folder</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Fajl imħassar</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Mingħajr titlu {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Element</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>L-ebda kanzunetta jew vidjo</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Dan {0} '{1}' se jitħassar b'mod permanenti mit-tagħmir tiegħek</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} se jitħassru b'mod permanenti mit-tagħmir tiegħek</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Dawn il-fajls se jitħassru b'mod permanenti mit-tagħmir tiegħek</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Riżultati għal "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Ħassar il-playlist</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Din il-playlist '{0}' se titħassar</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Editur tal-informazzjoni tal-playlist</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Immodifika</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Vidjo</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Neħħi '{0}' minn din il-playlist</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Neħħi minn {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Neħħi l-folder</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Neħħi "{0}" mill-iskannjar tal-fajls tal-midja</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Kollezzjoni offline</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Agħżel il-folders li fihom il-midja tiegħek u oħloq il-librerija personali tiegħek</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Esperjenza immersiva</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Jipprovdi metadejta tal-midja li tkun xtrajt b'mod diġitali, ikkupjajt mis-CDs jew niżżilt</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Kwalità mingħajr telf</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Jappoġġja firxa wiesgħa ta' formati tal-awdjo u tal-vidjo u jdoqqhom bla xkiel</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Merħba f'Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Kompli</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Lista tal-kju</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Ma nstab xejn</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Jidher li ma nstab l-ebda {0} fil-folders li għażilt. Agħżel folder ieħor</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Importa folders</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Qed jiżdiedu l-elementi ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Qed jitneħħew l-elementi ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Qed niċċekkjaw għal elementi ġodda</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Żidna {0} elementi</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>L-ebda playlist</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Il-playlists li toħloq se jidhru hawn</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Neħħejna {0} elementi</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Immaniġġja ċ-ċavetta API tiegħi</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Irkupra awtomatikament il-metadejta tal-mużika</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Trid tipprovdi ċavetta API biex tniżżel il-qoxriet tal-albums, l-immaġnijiet tal-artisti, is-segwaċi, il-bijografiji u informazzjoni oħra online mill-websajt TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Tab li jinfetaħ mal-istartjar</value></data>
+<data name="LastClosed" xml:space="preserve"><value>L-aħħar wieħed magħluq</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Ftakar il-kju mal-ħruġ</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Waqqaf il-vidjo meta tingħafas il-buttuna lura</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Shortcuts tat-tastiera</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekondi</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>It-tul tal-qbiż bit-tasti tal-vleġeġ tax-xellug/lemin</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Il-perċentwal tal-volum bit-tasti tal-vleġeġ 'il fuq/'l isfel</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Ħassar il-cache</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Ikseb il-kodiċi tas-sors</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Waħħal iċ-ċavetta API tiegħek hawn</value></data>
 </root>

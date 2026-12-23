@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Chúng tôi đã xóa {0} mục</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Quản lý khóa API của tôi</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Tự động lấy siêu dữ liệu nhạc</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Bạn phải cung cấp khóa API để tải ảnh bìa album, hình ảnh nghệ sĩ, số người theo dõi, tiểu sử và các thông tin khác trực tuyến từ trang web TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Mở tab khi khởi động</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Đóng gần đây nhất</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Ghi nhớ hàng đợi khi thoát</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Tạm dừng video khi nhấn nút quay lại</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Phím tắt bàn phím</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} giây</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Thời lượng tua bằng phím mũi tên trái/phải</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Phần trăm âm lượng bằng phím mũi tên lên/xuống</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Xóa bộ nhớ đệm</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Lấy mã nguồn</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Dán khóa API của bạn vào đây</value></data>
 </root>

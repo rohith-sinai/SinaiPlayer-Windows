@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Nous avons supprimé {0} éléments</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Gérer ma clé API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Récupérer automatiquement les métadonnées musicales</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Vous devez fournir une clé API pour télécharger en ligne les pochettes d’album, les images d’artistes, les abonnés, les biographies et d’autres informations depuis le site TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Ouvrir cet onglet au démarrage</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Dernier onglet fermé</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Mémoriser la file d’attente à la fermeture</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Mettre la vidéo en pause lorsque vous appuyez sur Retour</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Raccourcis clavier</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} secondes</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Durée du saut avec les flèches gauche/droite du clavier</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Pourcentage du volume avec les flèches haut/bas du clavier</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Vider le cache</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Obtenir le code source</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Collez votre clé API ici</value></data>
 </root>

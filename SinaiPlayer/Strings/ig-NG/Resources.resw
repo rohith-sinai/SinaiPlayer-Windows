@@ -1,182 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<data name="Add" xml:space="preserve"><value>Tinye</value></data>
-<data name="AddToPlaylist" xml:space="preserve"><value>Tinye na ndepụta egwu</value></data>
-<data name="Album" xml:space="preserve"><value>Album</value></data>
-<data name="AlbumInfoEditor" xml:space="preserve"><value>Dezie ozi album</value></data>
-<data name="Albums" xml:space="preserve"><value>Album</value></data>
-<data name="Artist" xml:space="preserve"><value>Onye na-abụ egwu</value></data>
-<data name="Artists" xml:space="preserve"><value>Ndị na-abụ egwu</value></data>
-<data name="Back" xml:space="preserve"><value>Azụ</value></data>
-<data name="Cancel" xml:space="preserve"><value>Kagbuo</value></data>
-<data name="Close" xml:space="preserve"><value>Mechie</value></data>
-<data name="CreatePlaylist" xml:space="preserve"><value>Mepụta ndepụta egwu</value></data>
-<data name="DateAdded" xml:space="preserve"><value>Ụbọchị agbakwunyere</value></data>
-<data name="Delete" xml:space="preserve"><value>Hichapụ</value></data>
-<data name="Done" xml:space="preserve"><value>Emechaala</value></data>
-<data name="Edit" xml:space="preserve"><value>Dezie</value></data>
-<data name="ItemMissingDialogMessage" xml:space="preserve"><value>{0} ị na-achọ imepe adịghịzi ma ọ bụ ehichapụla ya kpamkpam.</value></data>
-<data name="Info" xml:space="preserve"><value>Ozi</value></data>
-<data name="Last" xml:space="preserve"><value>Ikpeazụ</value></data>
-<data name="Music" xml:space="preserve"><value>Egwu</value></data>
-<data name="NewPlaylist" xml:space="preserve"><value>Ndepụta egwu ọhụrụ</value></data>
-<data name="Next" xml:space="preserve"><value>Ọzọ</value></data>
-<data name="Now" xml:space="preserve"><value>Ugbu a</value></data>
-<data name="NowPlaying" xml:space="preserve"><value>Egwu a na-akpọ ugbu a</value></data>
-<data name="Pause" xml:space="preserve"><value>Kwụsịtụ</value></data>
-<data name="Play" xml:space="preserve"><value>Kpọọ</value></data>
-<data name="Playlists" xml:space="preserve"><value>Ndepụta egwu</value></data>
-<data name="Previous" xml:space="preserve"><value>Nke gara aga</value></data>
-<data name="ReleaseYear" xml:space="preserve"><value>Afọ e wepụtara ya</value></data>
-<data name="Remove" xml:space="preserve"><value>Wepụ</value></data>
-<data name="RemoveFromPlaylist" xml:space="preserve"><value>Wepụ na ndepụta egwu</value></data>
-<data name="Repeat" xml:space="preserve"><value>Megharịa</value></data>
-<data name="RepeatNone" xml:space="preserve"><value>Emela ka ihe ọ bụla megharịa</value></data>
-<data name="RepeatOff" xml:space="preserve"><value>Megharịa agbanyụrụ</value></data>
-<data name="RepeatOn" xml:space="preserve"><value>Megharịa agbanyere</value></data>
-<data name="RepeatOne" xml:space="preserve"><value>Megharịa otu egwu</value></data>
-<data name="Save" xml:space="preserve"><value>Chekwaa</value></data>
-<data name="SaveQueue" xml:space="preserve"><value>Chekwaa usoro egwu</value></data>
-<data name="Search" xml:space="preserve"><value>Chọọ</value></data>
-<data name="SelectOrder" xml:space="preserve"><value>Họrọ usoro nhazi</value></data>
-<data name="Settings" xml:space="preserve"><value>Ntọala</value></data>
-<data name="ShowAlbum" xml:space="preserve"><value>Gosi album</value></data>
-<data name="ShowArtist" xml:space="preserve"><value>Gosi onye na-abụ egwu</value></data>
-<data name="Shuffle" xml:space="preserve"><value>Gwakọta usoro egwu</value></data>
-<data name="ShuffleAll" xml:space="preserve"><value>Gwakọta egwu niile</value></data>
-<data name="Song" xml:space="preserve"><value>Egwu</value></data>
-<data name="SongInfo" xml:space="preserve"><value>Ozi egwu</value></data>
-<data name="SongInfoEditor" xml:space="preserve"><value>Dezie ozi egwu</value></data>
-<data name="Songs" xml:space="preserve"><value>Egwu</value></data>
-<data name="SortBy" xml:space="preserve"><value>Hazie site na</value></data>
-<data name="Speed" xml:space="preserve"><value>Ọsọ</value></data>
-<data name="Stop" xml:space="preserve"><value>Kwụsị</value></data>
-<data name="Title" xml:space="preserve"><value>Aha</value></data>
-<data name="VideoInfo" xml:space="preserve"><value>Ozi vidio</value></data>
-<data name="Videos" xml:space="preserve"><value>Vidio</value></data>
-<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Ahụghị ihe ahụ</value></data>
-<data name="DeleteDialogTitle" xml:space="preserve"><value>Hichapụ {0}</value></data>
-<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Kwado Sinai Player</value></data>
-<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player na-arụ ọrụ kpamkpam site na onyinye ndị anyị na-enweta n'aka ndị na-akwado anyị. Ọ bụrụ na ọ na-atọ gị ụtọ iji ngwa a, biko kwado anyị site n'inye obere onyinye. Nke a na-enyere anyị aka ịkwụ ụgwọ sava anyị, imepụta atụmatụ ọhụrụ mgbe niile, ma nye gị ngwa na-enweghị mgbasa ozi.</value></data>
-<data name="Donate" xml:space="preserve"><value> Nye onyinye</value></data>
-<data name="RateUs" xml:space="preserve"><value>Nye anyị akara</value></data>
-<data name="Later" xml:space="preserve"><value>Emechaa</value></data>
-<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Profaịlụ onye nrụpụta</value></data>
-<data name="Position" xml:space="preserve"><value>Ọnọdụ</value></data>
-<data name="Index" xml:space="preserve"><value>Nọmba ndepụta</value></data>
-<data name="SongArtist" xml:space="preserve"><value>Onye na-abụ egwu</value></data>
-<data name="AlbumArtist" xml:space="preserve"><value>Onye na-abụ egwu album</value></data>
-<data name="Genre" xml:space="preserve"><value>Ụdị egwu</value></data>
-<data name="Composer" xml:space="preserve"><value>Onye dere egwu</value></data>
-<data name="Genres" xml:space="preserve"><value>Ụdị egwu</value></data>
-<data name="Composers" xml:space="preserve"><value>Ndị dere egwu</value></data>
-<data name="Unknown" xml:space="preserve"><value>Amaghị</value></data>
-<data name="DontShowThisAgain" xml:space="preserve"><value>Egosiwakwala nke a ọzọ</value></data>
-<data name="SongNumber" xml:space="preserve"><value>Nọmba egwu</value></data>
-<data name="Format" xml:space="preserve"><value>Ụdị faịlụ</value></data>
-<data name="FileSize" xml:space="preserve"><value>Nha faịlụ</value></data>
-<data name="BitRate" xml:space="preserve"><value>Ọsọ bit</value></data>
-<data name="FileLocation" xml:space="preserve"><value>Ebe faịlụ dị</value></data>
-<data name="File" xml:space="preserve"><value>Faịlụ</value></data>
-<data name="Folder" xml:space="preserve"><value>Mpịakọta</value></data>
-<data name="Folders" xml:space="preserve"><value>Mpịakọta</value></data>
-<data name="ShowInFolder" xml:space="preserve"><value>Gosi n'ime mpịakọta</value></data>
-<data name="Duration" xml:space="preserve"><value>Ogologo oge</value></data>
-<data name="UnknownArtist" xml:space="preserve"><value>Onye na-abụ egwu amaghị</value></data>
-<data name="UnknownAlbum" xml:space="preserve"><value>Album amaghị</value></data>
-<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
-<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
-<data name="Version" xml:space="preserve"><value>Ụdị</value></data>
-<data name="DeveloperProfile" xml:space="preserve"><value>Profaịlụ onye nrụpụta</value></data>
-<data name="OpenSourceLicenses" xml:space="preserve"><value>Ikikere ngwanrọ mepere emepe</value></data>
-<data name="PrivacyPolicy" xml:space="preserve"><value>Iwu nzuzo</value></data>
-<data name="SendFeedback" xml:space="preserve"><value>Ziga nzaghachi</value></data>
-<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Ikike niile echekwabara.</value></data>
-<data name="About" xml:space="preserve"><value>Gbasara</value></data>
-<data name="General" xml:space="preserve"><value>Izugbe</value></data>
-<data name="Metadata" xml:space="preserve"><value>Ozi nkọwa</value></data>
-<data name="Light" xml:space="preserve"><value>Ìhè</value></data>
-<data name="Dark" xml:space="preserve"><value>Ọchịchịrị</value></data>
-<data name="System" xml:space="preserve"><value>Sistemu</value></data>
-<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Ihe ngosi foto onye na-abụ egwu</value></data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Nweta ozi nkọwa</value></data>
-<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Ụdị isiokwu</value></data>
-<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Mpịakọta mgbasa ozi</value></data>
-<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Họrọ mpịakọta ndị a ga-enyocha maka faịlụ mgbasa ozi.</value></data>
-<data name="AddFolder" xml:space="preserve"><value>Tinye mpịakọta</value></data>
-<data name="DeletedFile" xml:space="preserve"><value>Faịlụ ehichapụrụ</value></data>
-<data name="UnTitled" xml:space="preserve"><value>Enweghị aha {0}</value></data>
-<data name="Item" xml:space="preserve"><value>Ihe</value></data>
-<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Ndepụta egwu a enweghị egwu ọ bụla.</value></data>
-<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>A ga-ehichapụ {0} '{1}' a kpamkpam na ngwaọrụ gị.</value></data>
-<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>A ga-ehichapụ {0} ndị a kpamkpam na ngwaọrụ gị.</value></data>
-<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>A ga-ehichapụ faịlụ ndị a kpamkpam na ngwaọrụ gị.</value></data>
-<data name="SearchResultsHeader" xml:space="preserve"><value>Nsonaazụ maka "{0}"</value></data>
-<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Hichapụ ndepụta egwu</value></data>
-<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>A ga-ehichapụ ndepụta egwu '{0}' a.</value></data>
-<data name="PlaylistInfoEditor" xml:space="preserve"><value>Dezie ozi ndepụta egwu</value></data>
-<data name="Modify" xml:space="preserve"><value>Gbanwee</value></data>
-<data name="Video" xml:space="preserve"><value>Vidio</value></data>
-<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Wepụ '{0}' na ndepụta egwu a</value></data>
-<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Wepụ na {0}</value></data>
-<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Wepụ mpịakọta</value></data>
-<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Wepụ "{0}" na nyocha faịlụ mgbasa ozi</value></data>
-<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Kpọọ egwu gị</value></data>
-<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Kpọọ egwu kacha amasị gị ma nwee ọṅụ n'ịchọgharị nchịkọta egwu gị.</value></data>
-<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Hazie egwu gị</value></data>
-<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Debe egwu gị n'usoro site na iji ndepụta egwu na mpịakọta.</value></data>
-<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Hazie ahụmịhe gị</value></data>
-<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Gbanwee ọdịdị na atụmatụ ngwa ahụ ka ha kwekọọ n'ihe masịrị gị.</value></data>
-<data name="IntroPageHeading" xml:space="preserve"><value>Nnọọ na Sinai Player</value></data>
-<data name="Continue" xml:space="preserve"><value>Gaa n'ihu</value></data>
-<data name="QueueList" xml:space="preserve"><value>Ndepụta usoro egwu</value></data>
-<data name="EmptyViewTitle" xml:space="preserve"><value>Ọ dịghị ihe a hụrụ</value></data>
-<data name="EmptyViewSubTitle" xml:space="preserve"><value>Ọ dị ka ahụghị {0} ọ bụla n'ime mpịakọta ị họọrọ. Họrọ mpịakọta ọzọ.</value></data>
-<data name="ImportFolders" xml:space="preserve"><value>Webata mpịakọta</value></data>
-<data name="AddingItems" xml:space="preserve"><value>A na-etinye ihe ({0}/{1})</value></data>
-<data name="RemovingItems" xml:space="preserve"><value>A na-ewepụ ihe ({0}/{1})</value></data>
-<data name="CheckingForNewItems" xml:space="preserve"><value>A na-enyocha ihe ọhụrụ</value></data>
-<data name="AddedItems" xml:space="preserve"><value>Anyị etinyela ihe {0}</value></data>
-<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Ndepụta egwu ahụ enweghị ihe ọ bụla</value></data>
-<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Tinye egwu na ndepụta egwu a ka ịmalite ige ntị.</value></data>
-<data name="RemovedItems" xml:space="preserve"><value>Anyị ewepụla ihe {0}</value></data>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Tinye</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Tinye na ndepụta egwu</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Dezie ozi album</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Onye na-abụ egwu</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Ndị na-abụ egwu</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Azụ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Kagbuo</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Mechie</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Mepụta ndepụta egwu</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Ụbọchị agbakwunyere</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Hichapụ</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Emechaala</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Dezie</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0} ị na-achọ imepe adịghịzi ma ọ bụ ehichapụla ya kpamkpam.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Ozi</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Ikpeazụ</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Egwu</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Ndepụta egwu ọhụrụ</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Ọzọ</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Ugbu a</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Egwu a na-akpọ ugbu a</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Kwụsịtụ</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Kpọọ</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Ndepụta egwu</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Nke gara aga</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Afọ e wepụtara ya</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Wepụ</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Wepụ na ndepụta egwu</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Megharịa</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Emela ka ihe ọ bụla megharịa</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Megharịa agbanyụrụ</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Megharịa agbanyere</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Megharịa otu egwu</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Chekwaa</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Chekwaa usoro egwu</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Chọọ</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Họrọ usoro nhazi</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Ntọala</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Gosi album</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Gosi onye na-abụ egwu</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Gwakọta usoro egwu</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Gwakọta egwu niile</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Egwu</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Ozi egwu</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Dezie ozi egwu</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Egwu</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Hazie site na</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Ọsọ</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Kwụsị</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Aha</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Ozi vidio</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Vidio</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Ahụghị ihe ahụ</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Hichapụ {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Kwado Sinai Player</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player na-arụ ọrụ kpamkpam site na onyinye ndị anyị na-enweta n'aka ndị na-akwado anyị. Ọ bụrụ na ọ na-atọ gị ụtọ iji ngwa a, biko kwado anyị site n'inye obere onyinye. Nke a na-enyere anyị aka ịkwụ ụgwọ sava anyị, imepụta atụmatụ ọhụrụ mgbe niile, ma nye gị ngwa na-enweghị mgbasa ozi.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value> Nye onyinye</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Nye anyị akara</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Emechaa</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Profaịlụ onye nrụpụta</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Ọnọdụ</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Nọmba ndepụta</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Onye na-abụ egwu</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Onye na-abụ egwu album</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Ụdị egwu</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Onye dere egwu</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Ụdị egwu</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Ndị dere egwu</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Amaghị</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Egosiwakwala nke a ọzọ</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Nọmba egwu</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Ụdị faịlụ</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Nha faịlụ</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Ọsọ bit</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Ebe faịlụ dị</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Faịlụ</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Mpịakọta</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Mpịakọta</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Gosi n'ime mpịakọta</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Ogologo oge</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Onye na-abụ egwu amaghị</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Album amaghị</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Ụdị</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Profaịlụ onye nrụpụta</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Ikikere ngwanrọ mepere emepe</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Iwu nzuzo</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Ziga nzaghachi</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Ikike niile echekwabara.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Gbasara</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Izugbe</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Ozi nkọwa</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Ìhè</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Ọchịchịrị</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistemu</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Ihe ngosi foto onye na-abụ egwu</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Ụdị isiokwu</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Mpịakọta mgbasa ozi</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Họrọ mpịakọta ndị a ga-enyocha maka faịlụ mgbasa ozi.</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Tinye mpịakọta</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Faịlụ ehichapụrụ</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Enweghị aha {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Ihe</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Ndepụta egwu a enweghị egwu ọ bụla.</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>A ga-ehichapụ {0} '{1}' a kpamkpam na ngwaọrụ gị.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>A ga-ehichapụ {0} ndị a kpamkpam na ngwaọrụ gị.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>A ga-ehichapụ faịlụ ndị a kpamkpam na ngwaọrụ gị.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Nsonaazụ maka "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Hichapụ ndepụta egwu</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>A ga-ehichapụ ndepụta egwu '{0}' a.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Dezie ozi ndepụta egwu</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Gbanwee</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Vidio</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Wepụ '{0}' na ndepụta egwu a</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Wepụ na {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Wepụ mpịakọta</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Wepụ "{0}" na nyocha faịlụ mgbasa ozi</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Kpọọ egwu gị</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Kpọọ egwu kacha amasị gị ma nwee ọṅụ n'ịchọgharị nchịkọta egwu gị.</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Hazie egwu gị</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Debe egwu gị n'usoro site na iji ndepụta egwu na mpịakọta.</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Hazie ahụmịhe gị</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Gbanwee ọdịdị na atụmatụ ngwa ahụ ka ha kwekọọ n'ihe masịrị gị.</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Nnọọ na Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Gaa n'ihu</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Ndepụta usoro egwu</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Ọ dịghị ihe a hụrụ</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Ọ dị ka ahụghị {0} ọ bụla n'ime mpịakọta ị họọrọ. Họrọ mpịakọta ọzọ.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Webata mpịakọta</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>A na-etinye ihe ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>A na-ewepụ ihe ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>A na-enyocha ihe ọhụrụ</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Anyị etinyela ihe {0}</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Ndepụta egwu ahụ enweghị ihe ọ bụla</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Tinye egwu na ndepụta egwu a ka ịmalite ige ntị.</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Anyị ewepụla ihe {0}</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Jikwaa igodo API m</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Nweta metadata egwu na-akpaghị aka</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Ị ga-enye igodo API iji budata ihe mkpuchi ọba egwu, foto ndị egwu, ndị na-eso ha, akụkọ ndụ na ozi ndị ọzọ n'ịntanetị site na webụsaịtị TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Taabụ a ga-emeghe mgbe mmalite</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Emechiri ikpeazụ</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Chetakwa ahịrị egwu mgbe ị na-apụ</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Kwụsịtụ vidiyo mgbe ị pịa azụ</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Ụzọ mkpirisi ahụigodo</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekọnd</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Oge ịwụfe site na igodo akụ aka ekpe/aka nri</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Pasent olu site na igodo akụ elu/ala</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Kpochapụ ebe nchekwa nwa oge</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Nweta koodu isi mmalite</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Tapawa igodo API gị ebe a</value></data>
 </root>

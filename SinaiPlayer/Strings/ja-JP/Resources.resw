@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>{0} 個のアイテムを削除しました</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>APIキーを管理</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>音楽のメタデータを自動的に取得する</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDbのウェブサイトからアルバムカバー画像、アーティスト画像、フォロワー数、プロフィールなどの情報をオンラインで取得するには、APIキーが必要です</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>起動時に開くタブ</value></data>
+<data name="LastClosed" xml:space="preserve"><value>最後に閉じたタブ</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>終了時に再生キューを記憶する</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>戻るボタンを押したときに動画を一時停止する</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>キーボードショートカット</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} 秒</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>キーボードの左右矢印キーでスキップする秒数</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>キーボードの上下矢印キーによる音量調整率</value></data>
+<data name="ClearCache" xml:space="preserve"><value>キャッシュをクリア</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>ソースコードを取得</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>ここにAPIキーを貼り付けてください</value></data>
 </root>

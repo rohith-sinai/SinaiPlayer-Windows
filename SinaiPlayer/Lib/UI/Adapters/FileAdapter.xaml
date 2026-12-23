@@ -1,0 +1,36 @@
+﻿<UserControl
+    x:Class="SinaiPlayer.Lib.UI.Adapters.FileAdapter"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:SinaiPlayer.Lib.UI.Adapters"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    d:DesignHeight="300"
+    d:DesignWidth="400">
+
+    <!-- Same column layout as FolderAdapter so folders and files line up -->
+    <Grid Height="48">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" MaxWidth="400"/>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" MaxWidth="100" />
+        </Grid.ColumnDefinitions>
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="48"/>
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Grid Grid.Column="0" Width="36" Height="36"> 
+                
+            </Grid>
+
+            <TextBlock Text="{x:Bind ViewModel.Title, Mode=OneWay}" Grid.Column="1" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+        </Grid>
+
+        <TextBlock Text="{x:Bind ViewModel.SubTitle, Mode=OneWay}" Grid.Column="1" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+        <TextBlock Text="{x:Bind ViewModel.Duration, Mode=OneWay}" Grid.Column="2" VerticalAlignment="Center"/>
+    </Grid>
+</UserControl>

@@ -1,465 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-	<xsd:schema id="root"
-		xmlns=""
-		xmlns:xsd="http://www.w3.org/2001/XMLSchema"
-		xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-		<data name="Add">
-		<value>Yokk</value>
-	</data>
-	<data name="AddToPlaylist">
-		<value>Yokk ci limu way</value>
-	</data>
-	<data name="Album">
-		<value>Album</value>
-	</data>
-	<data name="AlbumInfoEditor">
-		<value>Jubbantukaay xibaaru album</value>
-	</data>
-	<data name="Albums">
-		<value>Albums</value>
-	</data>
-	<data name="Artist">
-		<value>Waykat</value>
-	</data>
-	<data name="Artists">
-		<value>Waykat yi</value>
-	</data>
-	<data name="Back">
-		<value>Dellu</value>
-	</data>
-	<data name="Cancel">
-		<value>Neenal</value>
-	</data>
-	<data name="Close">
-		<value>Tëj</value>
-	</data>
-	<data name="CreatePlaylist">
-		<value>Sos limu way</value>
-	</data>
-	<data name="DateAdded">
-		<value>Bes bi ñu ko yokk</value>
-	</data>
-	<data name="Delete">
-		<value>Far</value>
-	</data>
-	<data name="Done">
-		<value>Jeex na</value>
-	</data>
-	<data name="Edit">
-		<value>Soppi</value>
-	</data>
-	<data name="ItemMissingDialogMessage">
-		<value>{0} bi nga bëgg ubbi amul fi walla ñu far ko ba fàww.</value>
-	</data>
-	<data name="Info">
-		<value>Xibaar</value>
-	</data>
-	<data name="Last">
-		<value>Mujj</value>
-	</data>
-	<data name="Music">
-		<value>Woy</value>
-	</data>
-	<data name="NewPlaylist">
-		<value>Limu way bu bees</value>
-	</data>
-	<data name="Next">
-		<value>Li ci topp</value>
-	</data>
-	<data name="Now">
-		<value>Léegi</value>
-	</data>
-	<data name="NowPlaying">
-		<value>Mi ngi dox léegi</value>
-	</data>
-	<data name="Pause">
-		<value>Tëyeel</value>
-	</data>
-	<data name="Play">
-		<value>Tambali</value>
-	</data>
-	<data name="Playlists">
-		<value>Limu way yi</value>
-	</data>
-	<data name="Previous">
-		<value>Li jiitu</value>
-	</data>
-	<data name="ReleaseYear">
-		<value>Atum génn</value>
-	</data>
-	<data name="Remove">
-		<value>Dindi</value>
-	</data>
-	<data name="RemoveFromPlaylist">
-		<value>Dindi ci limu way</value>
-	</data>
-	<data name="Repeat">
-		<value>Défaraat</value>
-	</data>
-	<data name="RepeatNone">
-		<value>Bul défar</value>
-	</data>
-	<data name="RepeatOff">
-		<value>Défar gi tëj na</value>
-	</data>
-	<data name="RepeatOn">
-		<value>Défar gi ubbeeku na</value>
-	</data>
-	<data name="RepeatOne">
-		<value>Défar benn woy</value>
-	</data>
-	<data name="Save">
-		<value>Aar</value>
-	</data>
-	<data name="SaveQueue">
-		<value>Aar limu woy yi</value>
-	</data>
-	<data name="Search">
-		<value>Seet</value>
-	</data>
-	<data name="SelectOrder">
-		<value>Tànn ni ñu war a tolloo</value>
-	</data>
-	<data name="Settings">
-		<value>Jekkal</value>
-	</data>
-	<data name="ShowAlbum">
-		<value>Wone album bi</value>
-	</data>
-	<data name="ShowArtist">
-		<value>Wone waykat bi</value>
-	</data>
-	<data name="Shuffle">
-		<value>Jaxasoo</value>
-	</data>
-	<data name="ShuffleAll">
-		<value>Jaxasoo lépp</value>
-	</data>
-	<data name="Song">
-		<value>Woy</value>
-	</data>
-	<data name="SongInfo">
-		<value>Xibaaru woy</value>
-	</data>
-	<data name="SongInfoEditor">
-		<value>Jubbantukaay xibaaru woy</value>
-	</data>
-	<data name="Songs">
-		<value>Woy yi</value>
-	</data>
-	<data name="SortBy">
-		<value>Tollale ci</value>
-	</data>
-	<data name="Speed">
-		<value>Gaawug</value>
-	</data>
-	<data name="Stop">
-		<value>Taxaw</value>
-	</data>
-	<data name="Title">
-		<value>Bopp</value>
-	</data>
-	<data name="VideoInfo">
-		<value>Xibaaru wideyo</value>
-	</data>
-	<data name="Videos">
-		<value>Wideyo yi</value>
-	</data>
-	<data name="ItemMissingDialogTitle">
-		<value>Gisuma ko</value>
-	</data>
-	<data name="DeleteDialogTitle">
-		<value>Far {0}</value>
-	</data>
-	<data name="FeedbackPromptDialogTitle">
-		<value>Ndax bëgg nga Sinai Player?</value>
-	</data>
-	<data name="FeedbackPromptDialogMessage">
-		<value>Sinai Player dafay dox ci ndimbal yi nu jot ci sunuy xarit. Su fekkee ne bëgg nga jëfandikoo app bii, dimbali nu ak ndimbal bu ndaw. Loolu dina nu jàppale ci fay xaalisu serveur, yokk ay jëfandikoo yu bees te jox la app bu amul publicité.</value>
-	</data>
-	<data name="Donate">
-		<value>Joxe ndimbal</value>
-	</data>
-	<data name="RateUs">
-		<value>Jox nu sa xalaat</value>
-	</data>
-	<data name="Later">
-		<value>Ci kanam</value>
-	</data>
-	<data name="DeveloperProfileDialogTitle">
-		<value>Xibaaru defarkat bi</value>
-	</data>
-	<data name="Position">
-		<value>Taxawaay</value>
-	</data>
-	<data name="Index">
-		<value>Nimero</value>
-	</data>
-	<data name="SongArtist">
-		<value>Waykatu woy bi</value>
-	</data>
-	<data name="AlbumArtist">
-		<value>Waykatu album bi</value>
-	</data>
-	<data name="Genre">
-		<value>Xeetu woy</value>
-	</data>
-	<data name="Composer">
-		<value>Bindkatu woy</value>
-	</data>
-	<data name="Genres">
-		<value>Xeeti woy yi</value>
-	</data>
-	<data name="Composers">
-		<value>Bindkat yi</value>
-	</data>
-	<data name="Unknown">
-		<value>Xamuñu ko</value>
-	</data>
-	<data name="DontShowThisAgain">
-		<value>Bul ma ko woneeti</value>
-	</data>
-	<data name="SongNumber">
-		<value>Nimero woy</value>
-	</data>
-	<data name="Format">
-		<value>Melokaan</value>
-	</data>
-	<data name="FileSize">
-		<value>Dayo fichier bi</value>
-	</data>
-	<data name="BitRate">
-		<value>Dooley bit</value>
-	</data>
-	<data name="FileLocation">
-		<value>Barab bu fichier bi nekk</value>
-	</data>
-	<data name="File">
-		<value>Fichier</value>
-	</data>
-	<data name="Folder">
-		<value>Dencukaay</value>
-	</data>
-	<data name="Folders">
-		<value>Dencukaay yi</value>
-	</data>
-	<data name="ShowInFolder">
-		<value>Wone ci dencukaay bi</value>
-	</data>
-	<data name="Duration">
-		<value>Diir</value>
-	</data>
-	<data name="UnknownArtist">
-		<value>Waykat bu ñu xamul</value>
-	</data>
-	<data name="UnknownAlbum">
-		<value>Album bu ñu xamul</value>
-	</data>
-	<data name="AppName">
-		<value>Sinai Player</value>
-	</data>
-	<data name="DeveloperName">
-		<value>Rohith Sinai</value>
-	</data>
-	<data name="Version">
-		<value>Xeetu program</value>
-	</data>
-	<data name="DeveloperProfile">
-		<value>Xibaaru defarkat bi</value>
-	</data>
-	<data name="OpenSourceLicenses">
-		<value>Yaatuwaayu Open Source</value>
-	</data>
-	<data name="PrivacyPolicy">
-		<value>Yooni sàmm kumpa</value>
-	</data>
-	<data name="SendFeedback">
-		<value>Yónnee sa xalaat</value>
-	</data>
-	<data name="SettingsExpanderAboutDescription">
-		<value>© 2026. Sañ-sañ yépp ñoo ngi ci boroom yi.</value>
-	</data>
-	<data name="About">
-		<value>Ci mbirum</value>
-	</data>
-	<data name="General">
-		<value>Lu ëpp solo</value>
-	</data>
-	<data name="Metadata">
-		<value>Xibaar yu yees</value>
-	</data>
-	<data name="Light">
-		<value>Leer</value>
-	</data>
-	<data name="Dark">
-		<value>Lëndëm</value>
-	</data>
-	<data name="System">
-		<value>Sistem</value>
-	</data>
-	<data name="SettingsCardArtistSlideshowHeader">
-		<value>Wone nataali waykat yu soppeeku bi woy bi di dox</value>
-	</data>
-	<data name="SettingsCardFetchMetadataHeader">
-		<value>Yeb nataali woy yi ak yeneen xibaar ci internet</value>
-	</data>
-	<data name="SettingsCardThemeModeHeader">
-		<value>Melokaanu mbind mi</value>
-	</data>
-	<data name="SettingsExpandedMediaFoldersHeader">
-		<value>Dencukaayi media</value>
-	</data>
-	<data name="SettingsExpandedMediaFoldersDescription">
-		<value>Tànn fu ñuy seet fichieri woy ak wideyo</value>
-	</data>
-	<data name="AddFolder">
-		<value>Yokk dencukaay</value>
-	</data>
-	<data name="DeletedFile">
-		<value>Fichier bu ñu far</value>
-	</data>
-	<data name="UnTitled">
-		<value>{0} amul bopp</value>
-	</data>
-	<data name="Item">
-		<value>Mbiri benn</value>
-	</data>
-	<data name="EmptyPlaylistSubTitle">
-		<value>Amul woy walla wideyo</value>
-	</data>
-	<data name="DeleteDialogMessageSingular">
-		<value>{0} '{1}' dinañu ko far ci sa aparey ba fàww.</value>
-	</data>
-	<data name="DeleteDialogMessagePlural">
-		<value>{0} dinañu ko far ci sa aparey ba fàww.</value>
-	</data>
-	<data name="DeleteDialogMessageDefault">
-		<value>Fichier yii dinañu leen far ci sa aparey ba fàww.</value>
-	</data>
-	<data name="SearchResultsHeader">
-		<value>Njureef yi ci "{0}"</value>
-	</data>
-	<data name="DeletePlaylistDialogTitle">
-		<value>Far limu way bi</value>
-	</data>
-	<data name="DeletePlaylistDialogMessage">
-		<value>Limu way bii '{0}' dinañu ko far.</value>
-	</data>
-	<data name="PlaylistInfoEditor">
-		<value>Jubbantukaay xibaaru limu way</value>
-	</data>
-	<data name="Modify">
-		<value>Soppi</value>
-	</data>
-	<data name="Video">
-		<value>Wideyo</value>
-	</data>
-	<data name="RemoveItemFromPlaylistDialogMessage">
-		<value>Dindi '{0}' ci limu way bii</value>
-	</data>
-	<data name="RemoveItemFromPlaylistDialogTitle">
-		<value>Dindi ci {0}</value>
-	</data>
-	<data name="RemoveFolderDialogTitle">
-		<value>Dindi dencukaay</value>
-	</data>
-	<data name="RemoveFolderDialogMessage">
-		<value>Dindi "{0}" ci dencukaay yi ñuy seet fichieri media</value>
-	</data>
-	<data name="IntroPageFeatureOneTitle">
-		<value>Teere bu amul internet</value>
-	</data>
-	<data name="IntroPageFeatureOneSubTitle">
-		<value>Tànn dencukaay yi am sa fichieri media te sos sa bibliootek bu bopp</value>
-	</data>
-	<data name="IntroPageFeatureTwoTitle">
-		<value>Yëg-yëgu bu xóot</value>
-	</data>
-	<data name="IntroPageFeatureTwoSubTitle">
-		<value>Jox xibaar ci media yi nga jënd ci internet, yi nga ripp ci CD walla yi nga yeb</value>
-	</data>
-	<data name="IntroPageFeatureThreeTitle">
-		<value>Dayo bu mat sëkk</value>
-	</data>
-	<data name="IntroPageFeatureThreeSubTitle">
-		<value>Dafay nangu bari xeeti fichieri son ak wideyo te di leen doxal bu baax</value>
-	</data>
-	<data name="IntroPageHeading">
-		<value>Dalal ak jàmm ci Sinai Player</value>
-	</data>
-	<data name="Continue">
-		<value>Kontine</value>
-	</data>
-	<data name="QueueList">
-		<value>Limu woy yi ci topp</value>
-	</data>
-	<data name="EmptyViewTitle">
-		<value>Gisuñu dara</value>
-	</data>
-	<data name="EmptyViewSubTitle">
-		<value>Dafa mel ni amul {0} ci dencukaay yi nga tànn. Tànnal beneen.</value>
-	</data>
-	<data name="ImportFolders">
-		<value>Yeb dencukaay yi</value>
-	</data>
-	<data name="AddingItems">
-		<value>Yokk mbir yi ({0}/{1})</value>
-	</data>
-	<data name="RemovingItems">
-		<value>Dindi mbir yi ({0}/{1})</value>
-	</data>
-	<data name="CheckingForNewItems">
-		<value>Seet mbir yu bees</value>
-	</data>
-	<data name="AddedItems">
-		<value>Yokk nañu {0} mbir</value>
-	</data>
-	<data name="EmptyPlaylistViewTitle">
-		<value>Amul limu way</value>
-	</data>
-	<data name="EmptyPlaylistViewSubTitle">
-		<value>Limu way yi nga sos dinañu fee feeñ</value>
-	</data>
-	<data name="RemovedItems">
-		<value>Dindi nañu {0} mbir</value>
-	</data>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Yokk</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Yokk ci limu way</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Jubbantukaay xibaaru album</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albums</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Waykat</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Waykat yi</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Dellu</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Neenal</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tëj</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Sos limu way</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Bes bi ñu ko yokk</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Far</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Jeex na</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Soppi</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0} bi nga bëgg ubbi amul fi walla ñu far ko ba fàww.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Xibaar</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Mujj</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Woy</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Limu way bu bees</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Li ci topp</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Léegi</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Mi ngi dox léegi</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Tëyeel</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Tambali</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Limu way yi</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Li jiitu</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Atum génn</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Dindi</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Dindi ci limu way</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Défaraat</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Bul défar</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Défar gi tëj na</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Défar gi ubbeeku na</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Défar benn woy</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Aar</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Aar limu woy yi</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Seet</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Tànn ni ñu war a tolloo</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Jekkal</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Wone album bi</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Wone waykat bi</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Jaxasoo</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Jaxasoo lépp</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Woy</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Xibaaru woy</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Jubbantukaay xibaaru woy</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Woy yi</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Tollale ci</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Gaawug</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Taxaw</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Bopp</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Xibaaru wideyo</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Wideyo yi</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Gisuma ko</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Far {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Ndax bëgg nga Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player dafay dox ci ndimbal yi nu jot ci sunuy xarit. Su fekkee ne bëgg nga jëfandikoo app bii, dimbali nu ak ndimbal bu ndaw. Loolu dina nu jàppale ci fay xaalisu serveur, yokk ay jëfandikoo yu bees te jox la app bu amul publicité.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Joxe ndimbal</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Jox nu sa xalaat</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Ci kanam</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Xibaaru defarkat bi</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Taxawaay</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Nimero</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Waykatu woy bi</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Waykatu album bi</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Xeetu woy</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Bindkatu woy</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Xeeti woy yi</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Bindkat yi</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Xamuñu ko</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Bul ma ko woneeti</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Nimero woy</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Melokaan</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Dayo fichier bi</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Dooley bit</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Barab bu fichier bi nekk</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Dencukaay</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Dencukaay yi</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Wone ci dencukaay bi</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Diir</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Waykat bu ñu xamul</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Album bu ñu xamul</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Xeetu program</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Xibaaru defarkat bi</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Yaatuwaayu Open Source</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Yooni sàmm kumpa</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Yónnee sa xalaat</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Sañ-sañ yépp ñoo ngi ci boroom yi.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Ci mbirum</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Lu ëpp solo</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Xibaar yu yees</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Leer</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Lëndëm</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Wone nataali waykat yu soppeeku bi woy bi di dox</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Melokaanu mbind mi</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Dencukaayi media</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Tànn fu ñuy seet fichieri woy ak wideyo</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Yokk dencukaay</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Fichier bu ñu far</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>{0} amul bopp</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Mbiri benn</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Amul woy walla wideyo</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>{0} '{1}' dinañu ko far ci sa aparey ba fàww.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} dinañu ko far ci sa aparey ba fàww.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Fichier yii dinañu leen far ci sa aparey ba fàww.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Njureef yi ci "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Far limu way bi</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Limu way bii '{0}' dinañu ko far.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Jubbantukaay xibaaru limu way</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Soppi</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Wideyo</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Dindi '{0}' ci limu way bii</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Dindi ci {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Dindi dencukaay</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Dindi "{0}" ci dencukaay yi ñuy seet fichieri media</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Teere bu amul internet</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Tànn dencukaay yi am sa fichieri media te sos sa bibliootek bu bopp</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Yëg-yëgu bu xóot</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Jox xibaar ci media yi nga jënd ci internet, yi nga ripp ci CD walla yi nga yeb</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Dayo bu mat sëkk</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Dafay nangu bari xeeti fichieri son ak wideyo te di leen doxal bu baax</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Dalal ak jàmm ci Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Kontine</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Limu woy yi ci topp</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Gisuñu dara</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Dafa mel ni amul {0} ci dencukaay yi nga tànn. Tànnal beneen.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Yeb dencukaay yi</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Yokk mbir yi ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Dindi mbir yi ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Seet mbir yu bees</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Yokk nañu {0} mbir</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Amul limu way</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Limu way yi nga sos dinañu fee feeñ</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Dindi nañu {0} mbir</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Saytu sama caabi API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Jël ay xibaar yu jëm ci misik bi ci anam bu otomatik</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>War nga joxe ab caabi API ngir yeb nataali kaw album yi, nataali artist yi, toppkat yi, nettali dund yi ak yeneen xibaar ci internet ci dalu TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Tab bi ñuy ubbi ci tambali</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Bi ñu tëjoon mujj</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Fattaliku listu xaar bi ci génn</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Taxawal wideyo bi bu ñu bës ci dellu ginnaaw</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Yoon yu gaaw ci clavier bi</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekon</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Diiru jàll ci fleche yu càmmooñ/dex ci clavier bi</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Porseŋtu doole baat bi ci fleche yu kaw/suuf ci clavier bi</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Far cache bi</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Amal code bu njëkk bi</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Tafal sa caabi API fii</value></data>
 </root>

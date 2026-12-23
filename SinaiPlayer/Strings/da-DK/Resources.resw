@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Vis animerede kunstnerbilleder, mens sangen afspilles</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Indlæs musikillustrationer og andre oplysninger fra internettet</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Tema</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Vi har fjernet {0} elementer</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Administrer min API-nøgle</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Hent automatisk musikmetadata</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Du skal angive en API-nøgle for at hente albumcovere, kunstnerbilleder, følgere, biografier og andre oplysninger online fra TheAudioDb-webstedet</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Åbn fane ved start</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Sidst lukket</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Husk køen ved afslutning</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Sæt video på pause, når der trykkes på tilbage</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Tastaturgenveje</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekunder</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Antal sekunder, der springes over med venstre/højre piletast</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Lydstyrkeprocent for op/ned-piletasterne</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Ryd cache</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Hent kildekode</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Indsæt din API-nøgle her</value></data>
 </root>

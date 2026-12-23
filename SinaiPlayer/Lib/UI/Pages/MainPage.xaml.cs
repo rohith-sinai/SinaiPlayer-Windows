@@ -28,6 +28,7 @@ using muxc = Microsoft.UI.Xaml.Controls;
 using Windows.UI.Core;
 using Windows.ApplicationModel.Core;
 using System.Collections.Specialized;
+using System.Diagnostics;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -121,15 +122,19 @@ namespace SinaiPlayer.Lib.UI.Pages
         private void NavView_Loaded(object sender, RoutedEventArgs e)
         {
             
-            var tag = PreferenceUtils.GetLastNavTab();
+             
+
+            var tag = PreferenceUtils.GetStartupTab() != "Last" 
+                ? PreferenceUtils.GetStartupTab() 
+                : PreferenceUtils.GetLastNavTab();
 
             switch (tag)
-            {
+            { 
                 case "Videos":
                     NavView.SelectedItem = NavView.MenuItems[1];
                     ContentFrame.Navigate(typeof(VideosPage));
                     break;
-                     
+
                 case "Playlists":
                     NavView.SelectedItem = NavView.MenuItems[3];
                     ContentFrame.Navigate(typeof(PlaylistsPage));
@@ -140,58 +145,55 @@ namespace SinaiPlayer.Lib.UI.Pages
                     NavView.SelectedItem = NavView.MenuItems[0];
                     ContentFrame.Navigate(typeof(MusicPage));
                     break;
-
             }
 
             UpdateUI();
         }
 
         // Handle item selection
+
         private void NavView_ItemInvoked(muxc.NavigationView sender, muxc.NavigationViewItemInvokedEventArgs args)
         {
-            if (args.IsSettingsInvoked)
-            {
-                ContentFrame.Navigate(typeof(SettingsPage));
+            if (args.InvokedItemContainer is not muxc.NavigationViewItem item)
                 return;
-            }
 
-            else if (args.InvokedItemContainer != null)
+            string tag = item.Tag?.ToString();
+
+            if (string.IsNullOrEmpty(tag))
+                return;
+
+            switch (tag)
             {
-                string tag = args.InvokedItemContainer.Tag?.ToString();
+                case "Music":
+                    PreferenceUtils.SetLastNavTab(tag);
+                    ContentFrame.Navigate(typeof(MusicPage));
+                    break;
 
-                if (string.IsNullOrEmpty(tag))
-                    return;
+                case "Videos":
+                    PreferenceUtils.SetLastNavTab(tag);
+                    ContentFrame.Navigate(typeof(VideosPage));
+                    break;
 
-                switch (tag)
-                {
-                    case "Music":
-                        PreferenceUtils.SetLastNavTab(tag);
-                        ContentFrame.Navigate(typeof(MusicPage));
-                        break;
+                case "Player":
+                    NavigationUtils.Navigate_NowPlayingPage();
+                    break;
 
-                    case "Videos":
-                        PreferenceUtils.SetLastNavTab(tag);
-                        ContentFrame.Navigate(typeof(VideosPage));
-                        break;
-
-                    case "Player":
-                        NavigationUtils.Navigate_NowPlayingPage();
-                        break;
-
-                    case "Playlists":
-                        PreferenceUtils.SetLastNavTab(tag);
-                        ContentFrame.Navigate(typeof(PlaylistsPage));
-                        break;
-
-                    case "Settings":
-                        ContentFrame.Navigate(typeof(SinaiPlayer.Lib.UI.Pages.SettingsPage));
-                        break;
-                }
+                case "Playlists":
+                    PreferenceUtils.SetLastNavTab(tag);
+                    ContentFrame.Navigate(typeof(PlaylistsPage));
+                    break; 
             }
         }
 
+
         private void Settings_Tapped(object sender, TappedRoutedEventArgs e)
         {
+            if (ContentFrame == null)
+                return;
+
+            if (ContentFrame.Content is SettingsPage)
+                return;
+
             ContentFrame.Navigate(typeof(SettingsPage));
         }
 

@@ -1,182 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<data name="Add" xml:space="preserve"><value>Přidat</value></data>
-<data name="AddToPlaylist" xml:space="preserve"><value>Přidat do seznamu skladeb</value></data>
-<data name="Album" xml:space="preserve"><value>Album</value></data>
-<data name="AlbumInfoEditor" xml:space="preserve"><value>Editor informací o albu</value></data>
-<data name="Albums" xml:space="preserve"><value>Alba</value></data>
-<data name="Artist" xml:space="preserve"><value>Interpret</value></data>
-<data name="Artists" xml:space="preserve"><value>Interpreti</value></data>
-<data name="Back" xml:space="preserve"><value>Zpět</value></data>
-<data name="Cancel" xml:space="preserve"><value>Zrušit</value></data>
-<data name="Close" xml:space="preserve"><value>Zavřít</value></data>
-<data name="CreatePlaylist" xml:space="preserve"><value>Vytvořit seznam skladeb</value></data>
-<data name="DateAdded" xml:space="preserve"><value>Datum přidání</value></data>
-<data name="Delete" xml:space="preserve"><value>Odstranit</value></data>
-<data name="Done" xml:space="preserve"><value>Hotovo</value></data>
-<data name="Edit" xml:space="preserve"><value>Upravit</value></data>
-<data name="ItemMissingDialogMessage" xml:space="preserve"><value>Položka {0}, kterou se pokoušíte otevřít, chybí nebo byla trvale odstraněna.</value></data>
-<data name="Info" xml:space="preserve"><value>Informace</value></data>
-<data name="Last" xml:space="preserve"><value>Poslední</value></data>
-<data name="Music" xml:space="preserve"><value>Hudba</value></data>
-<data name="NewPlaylist" xml:space="preserve"><value>Nový seznam skladeb</value></data>
-<data name="Next" xml:space="preserve"><value>Další</value></data>
-<data name="Now" xml:space="preserve"><value>Nyní</value></data>
-<data name="NowPlaying" xml:space="preserve"><value>Nyní se přehrává</value></data>
-<data name="Pause" xml:space="preserve"><value>Pozastavit</value></data>
-<data name="Play" xml:space="preserve"><value>Přehrát</value></data>
-<data name="Playlists" xml:space="preserve"><value>Seznamy skladeb</value></data>
-<data name="Previous" xml:space="preserve"><value>Předchozí</value></data>
-<data name="ReleaseYear" xml:space="preserve"><value>Rok vydání</value></data>
-<data name="Remove" xml:space="preserve"><value>Odebrat</value></data>
-<data name="RemoveFromPlaylist" xml:space="preserve"><value>Odebrat ze seznamu skladeb</value></data>
-<data name="Repeat" xml:space="preserve"><value>Opakování</value></data>
-<data name="RepeatNone" xml:space="preserve"><value>Bez opakování</value></data>
-<data name="RepeatOff" xml:space="preserve"><value>Opakování vypnuto</value></data>
-<data name="RepeatOn" xml:space="preserve"><value>Opakování zapnuto</value></data>
-<data name="RepeatOne" xml:space="preserve"><value>Opakovat jednu skladbu</value></data>
-<data name="Save" xml:space="preserve"><value>Uložit</value></data>
-<data name="SaveQueue" xml:space="preserve"><value>Uložit frontu</value></data>
-<data name="Search" xml:space="preserve"><value>Hledat</value></data>
-<data name="SelectOrder" xml:space="preserve"><value>Vybrat pořadí</value></data>
-<data name="Settings" xml:space="preserve"><value>Nastavení</value></data>
-<data name="ShowAlbum" xml:space="preserve"><value>Zobrazit album</value></data>
-<data name="ShowArtist" xml:space="preserve"><value>Zobrazit interpreta</value></data>
-<data name="Shuffle" xml:space="preserve"><value>Náhodné přehrávání</value></data>
-<data name="ShuffleAll" xml:space="preserve"><value>Přehrát vše náhodně</value></data>
-<data name="Song" xml:space="preserve"><value>Skladba</value></data>
-<data name="SongInfo" xml:space="preserve"><value>Informace o skladbě</value></data>
-<data name="SongInfoEditor" xml:space="preserve"><value>Editor informací o skladbě</value></data>
-<data name="Songs" xml:space="preserve"><value>Skladby</value></data>
-<data name="SortBy" xml:space="preserve"><value>Seřadit podle</value></data>
-<data name="Speed" xml:space="preserve"><value>Rychlost</value></data>
-<data name="Stop" xml:space="preserve"><value>Zastavit</value></data>
-<data name="Title" xml:space="preserve"><value>Název</value></data>
-<data name="VideoInfo" xml:space="preserve"><value>Informace o videu</value></data>
-<data name="Videos" xml:space="preserve"><value>Videa</value></data>
-<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Nelze najít</value></data>
-<data name="DeleteDialogTitle" xml:space="preserve"><value>Odstranit {0}</value></data>
-<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Líbí se vám Sinai Player?</value></data>
-<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Provoz Sinai Player je plně financován z darů našich fanoušků. Pokud se vám tato aplikace líbí, podpořte nás prosím malým příspěvkem. Pomůže nám pokrýt náklady na servery, neustále přidávat nové funkce a poskytovat vám aplikaci bez reklam.</value></data>
-<data name="Donate" xml:space="preserve"><value>Přispět</value></data>
-<data name="RateUs" xml:space="preserve"><value>Ohodnotit nás</value></data>
-<data name="Later" xml:space="preserve"><value>Později</value></data>
-<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Profil vývojáře</value></data>
-<data name="Position" xml:space="preserve"><value>Pozice</value></data>
-<data name="Index" xml:space="preserve"><value>Index</value></data>
-<data name="SongArtist" xml:space="preserve"><value>Interpret skladby</value></data>
-<data name="AlbumArtist" xml:space="preserve"><value>Interpret alba</value></data>
-<data name="Genre" xml:space="preserve"><value>Žánr</value></data>
-<data name="Composer" xml:space="preserve"><value>Skladatel</value></data>
-<data name="Genres" xml:space="preserve"><value>Žánry</value></data>
-<data name="Composers" xml:space="preserve"><value>Skladatelé</value></data>
-<data name="Unknown" xml:space="preserve"><value>Neznámé</value></data>
-<data name="DontShowThisAgain" xml:space="preserve"><value>Již nezobrazovat</value></data>
-<data name="SongNumber" xml:space="preserve"><value>Číslo skladby</value></data>
-<data name="Format" xml:space="preserve"><value>Formát</value></data>
-<data name="FileSize" xml:space="preserve"><value>Velikost souboru</value></data>
-<data name="BitRate" xml:space="preserve"><value>Datový tok</value></data>
-<data name="FileLocation" xml:space="preserve"><value>Umístění souboru</value></data>
-<data name="File" xml:space="preserve"><value>Soubor</value></data>
-<data name="Folder" xml:space="preserve"><value>Složka</value></data>
-<data name="Folders" xml:space="preserve"><value>Složky</value></data>
-<data name="ShowInFolder" xml:space="preserve"><value>Zobrazit ve složce</value></data>
-<data name="Duration" xml:space="preserve"><value>Délka</value></data>
-<data name="UnknownArtist" xml:space="preserve"><value>Neznámý interpret</value></data>
-<data name="UnknownAlbum" xml:space="preserve"><value>Neznámé album</value></data>
-<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
-<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
-<data name="Version" xml:space="preserve"><value>Verze</value></data>
-<data name="DeveloperProfile" xml:space="preserve"><value>Profil vývojáře</value></data>
-<data name="OpenSourceLicenses" xml:space="preserve"><value>Licence open source</value></data>
-<data name="PrivacyPolicy" xml:space="preserve"><value>Zásady ochrany osobních údajů</value></data>
-<data name="SendFeedback" xml:space="preserve"><value>Odeslat zpětnou vazbu</value></data>
-<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Všechna práva vyhrazena.</value></data>
-<data name="About" xml:space="preserve"><value>O aplikaci</value></data>
-<data name="General" xml:space="preserve"><value>Obecné</value></data>
-<data name="Metadata" xml:space="preserve"><value>Metadata</value></data>
-<data name="Light" xml:space="preserve"><value>Světlý</value></data>
-<data name="Dark" xml:space="preserve"><value>Tmavý</value></data>
-<data name="System" xml:space="preserve"><value>Systémový</value></data>
-<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Zobrazovat animované obrázky interpretů během přehrávání skladby</value></data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Načítat obaly alb a další informace z internetu</value></data>
-<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Režim motivu</value></data>
-<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Složky médií</value></data>
-<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Vyberte, kde hledat hudební a video soubory</value></data>
-<data name="AddFolder" xml:space="preserve"><value>Přidat složku</value></data>
-<data name="DeletedFile" xml:space="preserve"><value>Odstraněný soubor</value></data>
-<data name="UnTitled" xml:space="preserve"><value>Bez názvu {0}</value></data>
-<data name="Item" xml:space="preserve"><value>Položka</value></data>
-<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Žádné skladby ani videa</value></data>
-<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Tato položka {0} „{1}“ bude trvale odstraněna z vašeho zařízení.</value></data>
-<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} bude trvale odstraněno z vašeho zařízení.</value></data>
-<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Tyto soubory budou trvale odstraněny z vašeho zařízení.</value></data>
-<data name="SearchResultsHeader" xml:space="preserve"><value>Výsledky pro „{0}“</value></data>
-<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Odstranit seznam skladeb</value></data>
-<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Tento seznam skladeb „{0}“ bude odstraněn.</value></data>
-<data name="PlaylistInfoEditor" xml:space="preserve"><value>Editor informací o seznamu skladeb</value></data>
-<data name="Modify" xml:space="preserve"><value>Upravit</value></data>
-<data name="Video" xml:space="preserve"><value>Video</value></data>
-<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Odebere položku „{0}“ z tohoto seznamu skladeb.</value></data>
-<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Odebrat z {0}</value></data>
-<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Odebrat složku</value></data>
-<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Odebrat složku „{0}“ z prohledávání mediálních souborů</value></data>
-<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Offline kolekce</value></data>
-<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Vyberte složky obsahující vaše média a vytvořte si vlastní knihovnu</value></data>
-<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Pohlcující zážitek</value></data>
-<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Zobrazuje metadata digitálně zakoupených, zkopírovaných z CD nebo stažených médií</value></data>
-<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Bezztrátová kvalita</value></data>
-<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Podporuje širokou škálu zvukových a video formátů a přehrává je plynule</value></data>
-<data name="IntroPageHeading" xml:space="preserve"><value>Vítejte v aplikaci Sinai Player</value></data>
-<data name="Continue" xml:space="preserve"><value>Pokračovat</value></data>
-<data name="QueueList" xml:space="preserve"><value>Seznam ve frontě</value></data>
-<data name="EmptyViewTitle" xml:space="preserve"><value>Nic nebylo nalezeno</value></data>
-<data name="EmptyViewSubTitle" xml:space="preserve"><value>Zdá se, že ve vybraných složkách nebyly nalezeny žádné položky typu {0}. Vyberte jinou složku.</value></data>
-<data name="ImportFolders" xml:space="preserve"><value>Importovat složky</value></data>
-<data name="AddingItems" xml:space="preserve"><value>Přidávání položek ({0}/{1})</value></data>
-<data name="RemovingItems" xml:space="preserve"><value>Odebírání položek ({0}/{1})</value></data>
-<data name="CheckingForNewItems" xml:space="preserve"><value>Kontrola nových položek</value></data>
-<data name="AddedItems" xml:space="preserve"><value>Bylo přidáno {0} položek</value></data>
-<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Žádné seznamy skladeb</value></data>
-<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Zde se zobrazí seznamy skladeb, které vytvoříte</value></data>
-<data name="RemovedItems" xml:space="preserve"><value>Bylo odebráno {0} položek</value></data>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Přidat do seznamu skladeb</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Editor informací o albu</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Alba</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Interpret</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Interpreti</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Vytvořit seznam skladeb</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Datum přidání</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Odstranit</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Upravit</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Položka {0}, kterou se pokoušíte otevřít, chybí nebo byla trvale odstraněna.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Informace</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Poslední</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Hudba</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Nový seznam skladeb</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Další</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Nyní</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Nyní se přehrává</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pozastavit</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Přehrát</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Seznamy skladeb</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Předchozí</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Rok vydání</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Odebrat</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Odebrat ze seznamu skladeb</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Opakování</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Bez opakování</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Opakování vypnuto</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Opakování zapnuto</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Opakovat jednu skladbu</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Uložit frontu</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Hledat</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Vybrat pořadí</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Zobrazit album</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Zobrazit interpreta</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Náhodné přehrávání</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Přehrát vše náhodně</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Skladba</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Informace o skladbě</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Editor informací o skladbě</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Skladby</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Seřadit podle</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Rychlost</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Zastavit</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Informace o videu</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Videa</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Nelze najít</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Odstranit {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Líbí se vám Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Provoz Sinai Player je plně financován z darů našich fanoušků. Pokud se vám tato aplikace líbí, podpořte nás prosím malým příspěvkem. Pomůže nám pokrýt náklady na servery, neustále přidávat nové funkce a poskytovat vám aplikaci bez reklam.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Přispět</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Ohodnotit nás</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Později</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Profil vývojáře</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Pozice</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Interpret skladby</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Interpret alba</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Žánr</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Skladatel</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Žánry</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Skladatelé</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Neznámé</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Již nezobrazovat</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Číslo skladby</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Formát</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Velikost souboru</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Datový tok</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Umístění souboru</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Soubor</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Složka</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Složky</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Zobrazit ve složce</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Délka</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Neznámý interpret</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Neznámé album</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Verze</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Profil vývojáře</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Licence open source</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Zásady ochrany osobních údajů</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Odeslat zpětnou vazbu</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Všechna práva vyhrazena.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>O aplikaci</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metadata</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Světlý</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Tmavý</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Systémový</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Zobrazovat animované obrázky interpretů během přehrávání skladby</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Režim motivu</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Složky médií</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Vyberte, kde hledat hudební a video soubory</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Přidat složku</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Odstraněný soubor</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Bez názvu {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Položka</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Žádné skladby ani videa</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Tato položka {0} „{1}“ bude trvale odstraněna z vašeho zařízení.</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} bude trvale odstraněno z vašeho zařízení.</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Tyto soubory budou trvale odstraněny z vašeho zařízení.</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Výsledky pro „{0}“</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Odstranit seznam skladeb</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Tento seznam skladeb „{0}“ bude odstraněn.</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Editor informací o seznamu skladeb</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Upravit</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Odebere položku „{0}“ z tohoto seznamu skladeb.</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Odebrat z {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Odebrat složku</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Odebrat složku „{0}“ z prohledávání mediálních souborů</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Offline kolekce</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Vyberte složky obsahující vaše média a vytvořte si vlastní knihovnu</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Pohlcující zážitek</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Zobrazuje metadata digitálně zakoupených, zkopírovaných z CD nebo stažených médií</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Bezztrátová kvalita</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Podporuje širokou škálu zvukových a video formátů a přehrává je plynule</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Vítejte v aplikaci Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Seznam ve frontě</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Nic nebylo nalezeno</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Zdá se, že ve vybraných složkách nebyly nalezeny žádné položky typu {0}. Vyberte jinou složku.</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Importovat složky</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Přidávání položek ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Odebírání položek ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Kontrola nových položek</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Bylo přidáno {0} položek</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Žádné seznamy skladeb</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Zde se zobrazí seznamy skladeb, které vytvoříte</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Bylo odebráno {0} položek</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Spravovat můj klíč API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Automaticky načítat metadata hudby</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Abyste mohli z webu TheAudioDb online načítat obaly alb, obrázky interpretů, sledující, životopisy a další informace, musíte zadat klíč API</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Otevřít kartu při spuštění</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Naposledy zavřeno</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Při ukončení zapamatovat frontu</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Pozastavit video při stisknutí tlačítka Zpět</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Klávesové zkratky</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekund</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Počet sekund přeskočení pomocí šipek vlevo/vpravo</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Procento hlasitosti pomocí šipek nahoru/dolů</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Vymazat mezipaměť</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Získat zdrojový kód</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Sem vložte svůj klíč API</value></data>
 </root>

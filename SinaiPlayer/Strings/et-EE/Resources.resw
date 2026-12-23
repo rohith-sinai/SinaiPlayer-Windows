@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Eemaldasime {0} üksust</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Halda minu API-võtit</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Hangi muusika metaandmed automaatselt</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Albumikaante, artistide piltide, jälgijate, elulugude ja muu teabe veebist TheAudioDb veebisaidilt laadimiseks tuleb esitada API-võti</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Käivitamisel avatav vahekaart</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Viimati suletud</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Jäta väljumisel järjekord meelde</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Peata video tagasinupu vajutamisel</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Klaviatuuri otseteed</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekundit</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Vahelejätmise kestus klaviatuuri vasaku/parema nooleklahviga</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Helitugevuse muutmise protsent üles/alla nooleklahvidega</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Tühjenda vahemälu</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Hangi lähtekood</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Kleebi oma API-võti siia</value></data>
 </root>

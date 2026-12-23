@@ -113,7 +113,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
         private async Task<MediaArtwork> LoadMediaArtwork(PlaylistItemViewModel item)
         {
-            if(item.FileType is Enums.MediaType.Video && item.FilePath != "unknown")
+            if(item.FileType == Enums.MediaType.Video && item.FilePath != "unknown")
             {
                 var request = new VideoThumbnailRequest(item.FileId, item.FilePath);
 
@@ -184,10 +184,10 @@ namespace SinaiPlayer.Lib.UI.ViewModels
             Notify(nameof(Name));
         }
 
-        public void NotifyCountChanged()
-        { 
+        public async void NotifyCountChanged()
+        {
             Notify(nameof(SubTitle));
-            Notify(nameof(DurationLabel));
+            Notify(nameof(DurationLabel)); 
         }
     }
 }

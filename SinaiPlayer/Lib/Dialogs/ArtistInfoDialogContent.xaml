@@ -6,13 +6,14 @@
     xmlns:local="using:SinaiPlayer.Lib.Dialogs"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d">
+    mc:Ignorable="d"
+    MaxHeight="400">
 
     <Grid>
-        <ScrollViewer x:Name="MainContent" HorizontalScrollBarVisibility="Disabled" ZoomMode="Disabled" Visibility="Collapsed" Padding="12">
+        <ScrollViewer x:Name="MainContent" HorizontalScrollBarVisibility="Disabled" ZoomMode="Disabled" Visibility="Collapsed">
 
             <StackPanel MaxWidth="380">
-                <Grid x:Name="ImagesContainer" MaxHeight="350" MaxWidth="380" Margin="0,0,0,20" Visibility="Collapsed">
+                <Grid x:Name="ImagesContainer" MaxHeight="250" MaxWidth="380" Margin="0,0,12,20" Visibility="Collapsed">
                     <FlipView x:Name="ImagesCarousel">
                         <FlipView.ItemTemplate>
                             <DataTemplate>
@@ -22,7 +23,7 @@
                     </FlipView>
                 </Grid>
 
-                <TextBlock x:Name="TextBlock_Bio" Style="{StaticResource CaptionTextBlockStyle}" Opacity="0.7" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"/>
+                <TextBlock x:Name="TextBlock_Bio" Style="{StaticResource BodyTextBlockStyle}" Opacity="0.7" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"  Margin="0,0,20,0"/>
 
             </StackPanel>
 

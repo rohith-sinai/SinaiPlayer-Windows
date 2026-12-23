@@ -1,42 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-<data name="Add" xml:space="preserve"><value>Əlavə et</value></data><data name="AddToPlaylist" xml:space="preserve"><value>Pleylistə əlavə et</value></data><data name="Album" xml:space="preserve"><value>Albom</value></data><data name="AlbumInfoEditor" xml:space="preserve"><value>Albom məlumatları redaktoru</value></data><data name="Albums" xml:space="preserve"><value>Albomlar</value></data><data name="Artist" xml:space="preserve"><value>İfaçı</value></data><data name="Artists" xml:space="preserve"><value>İfaçılar</value></data><data name="Back" xml:space="preserve"><value>Geri</value></data><data name="Cancel" xml:space="preserve"><value>Ləğv et</value></data><data name="Close" xml:space="preserve"><value>Bağla</value></data><data name="CreatePlaylist" xml:space="preserve"><value>Pleylist yarat</value></data><data name="DateAdded" xml:space="preserve"><value>Əlavə edilmə tarixi</value></data><data name="Delete" xml:space="preserve"><value>Sil</value></data><data name="Done" xml:space="preserve"><value>Hazırdır</value></data><data name="Edit" xml:space="preserve"><value>Redaktə et</value></data><data name="ItemMissingDialogMessage" xml:space="preserve"><value>Açmağa çalışdığınız {0} tapılmır və ya həmişəlik silinib.</value></data><data name="Info" xml:space="preserve"><value>Məlumat</value></data><data name="Last" xml:space="preserve"><value>Sonuncu</value></data><data name="Music" xml:space="preserve"><value>Musiqi</value></data><data name="NewPlaylist" xml:space="preserve"><value>Yeni pleylist</value></data><data name="Next" xml:space="preserve"><value>Növbəti</value></data><data name="Now" xml:space="preserve"><value>İndi</value></data><data name="NowPlaying" xml:space="preserve"><value>İndi səslənir</value></data><data name="Pause" xml:space="preserve"><value>Dayandır</value></data><data name="Play" xml:space="preserve"><value>Oynat</value></data><data name="Playlists" xml:space="preserve"><value>Pleylistlər</value></data><data name="Previous" xml:space="preserve"><value>Əvvəlki</value></data><data name="ReleaseYear" xml:space="preserve"><value>Buraxılış ili</value></data><data name="Remove" xml:space="preserve"><value>Sil</value></data><data name="RemoveFromPlaylist" xml:space="preserve"><value>Pleylistdən sil</value></data><data name="Repeat" xml:space="preserve"><value>Təkrar et</value></data><data name="RepeatNone" xml:space="preserve"><value>Təkrar yoxdur</value></data><data name="RepeatOff" xml:space="preserve"><value>Təkrar söndürülüb</value></data><data name="RepeatOn" xml:space="preserve"><value>Təkrar aktivdir</value></data><data name="RepeatOne" xml:space="preserve"><value>Birini təkrar et</value></data><data name="Save" xml:space="preserve"><value>Yadda saxla</value></data><data name="SaveQueue" xml:space="preserve"><value>Növbəni yadda saxla</value></data><data name="Search" xml:space="preserve"><value>Axtar</value></data><data name="SelectOrder" xml:space="preserve"><value>Sıralamanı seç</value></data><data name="Settings" xml:space="preserve"><value>Parametrlər</value></data><data name="ShowAlbum" xml:space="preserve"><value>Albomı göstər</value></data><data name="ShowArtist" xml:space="preserve"><value>İfaçını göstər</value></data><data name="Shuffle" xml:space="preserve"><value>Qarışıq oxut</value></data><data name="ShuffleAll" xml:space="preserve"><value>Hamısını qarışıq oxut</value></data><data name="Song" xml:space="preserve"><value>Mahnı</value></data><data name="SongInfo" xml:space="preserve"><value>Mahnı məlumatları</value></data><data name="SongInfoEditor" xml:space="preserve"><value>Mahnı məlumatları redaktoru</value></data><data name="Songs" xml:space="preserve"><value>Mahnılar</value></data><data name="SortBy" xml:space="preserve"><value>Sırala</value></data><data name="Speed" xml:space="preserve"><value>Sürət</value></data><data name="Stop" xml:space="preserve"><value>Dayandır</value></data><data name="Title" xml:space="preserve"><value>Başlıq</value></data><data name="VideoInfo" xml:space="preserve"><value>Video məlumatları</value></data><data name="Videos" xml:space="preserve"><value>Videolar</value></data><data name="ItemMissingDialogTitle" xml:space="preserve"><value>Bunu tapmaq mümkün olmadı</value></data><data name="DeleteDialogTitle" xml:space="preserve"><value>{0} silinsin</value></data><data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Sinai Player xoşunuza gəlir?</value></data><data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player tamamilə pərəstişkarlarımızın ianələri hesabına fəaliyyət göstərir. Tətbiqdən istifadə etməyi sevirsinizsə, kiçik ianə ilə bizə dəstək olun. Bu, server xərclərini qarşılamağa, daim yeni funksiyalar yaratmağa və reklamsız təcrübə təqdim etməyə kömək edir.</value></data><data name="Donate" xml:space="preserve"><value>İanə et</value></data><data name="RateUs" xml:space="preserve"><value>Bizi qiymətləndir</value></data><data name="Later" xml:space="preserve"><value>Sonra</value></data><data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Tərtibatçı profili</value></data><data name="Position" xml:space="preserve"><value>Mövqe</value></data><data name="Index" xml:space="preserve"><value>İndeks</value></data><data name="SongArtist" xml:space="preserve"><value>Mahnının ifaçısı</value></data><data name="AlbumArtist" xml:space="preserve"><value>Albomun ifaçısı</value></data><data name="Genre" xml:space="preserve"><value>Janr</value></data><data name="Composer" xml:space="preserve"><value>Bəstəkar</value></data><data name="Genres" xml:space="preserve"><value>Janrlar</value></data><data name="Composers" xml:space="preserve"><value>Bəstəkarlar</value></data><data name="Unknown" xml:space="preserve"><value>Naməlum</value></data><data name="DontShowThisAgain" xml:space="preserve"><value>Bir daha göstərmə</value></data><data name="SongNumber" xml:space="preserve"><value>Mahnı nömrəsi</value></data><data name="Format" xml:space="preserve"><value>Format</value></data><data name="FileSize" xml:space="preserve"><value>Fayl ölçüsü</value></data><data name="BitRate" xml:space="preserve"><value>Bit sürəti</value></data><data name="FileLocation" xml:space="preserve"><value>Faylın yeri</value></data><data name="File" xml:space="preserve"><value>Fayl</value></data><data name="Folder" xml:space="preserve"><value>Qovluq</value></data><data name="Folders" xml:space="preserve"><value>Qovluqlar</value></data><data name="ShowInFolder" xml:space="preserve"><value>Qovluqda göstər</value></data><data name="Duration" xml:space="preserve"><value>Müddət</value></data><data name="UnknownArtist" xml:space="preserve"><value>Naməlum ifaçı</value></data><data name="UnknownAlbum" xml:space="preserve"><value>Naməlum albom</value></data><data name="AppName" xml:space="preserve"><value>Sinai Player</value></data><data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data><data name="Version" xml:space="preserve"><value>Versiya</value></data><data name="DeveloperProfile" xml:space="preserve"><value>Tərtibatçı profili</value></data><data name="OpenSourceLicenses" xml:space="preserve"><value>Açıq mənbə lisenziyaları</value></data><data name="PrivacyPolicy" xml:space="preserve"><value>Məxfilik siyasəti</value></data><data name="SendFeedback" xml:space="preserve"><value>Rəy göndər</value></data><data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. Bütün hüquqlar qorunur.</value></data><data name="About" xml:space="preserve"><value>Haqqında</value></data><data name="General" xml:space="preserve"><value>Ümumi</value></data><data name="Metadata" xml:space="preserve"><value>Metaməlumatlar</value></data><data name="Light" xml:space="preserve"><value>Açıq</value></data><data name="Dark" xml:space="preserve"><value>Tünd</value></data><data name="System" xml:space="preserve"><value>Sistem</value></data><data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Mahnı səslənərkən ifaçının animasiyalı şəkillərini göstər</value></data><data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Musiqi üzlüklərini və digər məlumatları internetdən yüklə</value></data><data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Mövzu rejimi</value></data><data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>Media qovluqları</value></data><data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Musiqi və video fayllarının axtarılacağı qovluqları seçin</value></data><data name="AddFolder" xml:space="preserve"><value>Qovluq əlavə et</value></data><data name="DeletedFile" xml:space="preserve"><value>Silinmiş fayl</value></data><data name="UnTitled" xml:space="preserve"><value>Adsız {0}</value></data><data name="Item" xml:space="preserve"><value>Element</value></data><data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Mahnı və ya video yoxdur</value></data><data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Bu {0} '{1}' cihazınızdan həmişəlik silinəcək</value></data><data name="DeleteDialogMessagePlural" xml:space="preserve"><value>{0} cihazınızdan həmişəlik silinəcək</value></data><data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Bu fayllar cihazınızdan həmişəlik silinəcək</value></data><data name="SearchResultsHeader" xml:space="preserve"><value>"{0}" üçün nəticələr</value></data><data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Pleylisti sil</value></data><data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Bu '{0}' pleylisti silinəcək</value></data><data name="PlaylistInfoEditor" xml:space="preserve"><value>Pleylist məlumatları redaktoru</value></data><data name="Modify" xml:space="preserve"><value>Dəyişdir</value></data><data name="Video" xml:space="preserve"><value>Video</value></data><data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>'{0}' bu pleylistdən silinir</value></data><data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>{0}-dən sil</value></data><data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Qovluğu sil</value></data><data name="RemoveFolderDialogMessage" xml:space="preserve"><value>"{0}" qovluğunu media fayllarının skanından çıxar</value></data><data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Oflayn kolleksiya</value></data><data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Medianızın olduğu qovluqları seçin və şəxsi kitabxananızı yaradın</value></data><data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>İmmersiv təcrübə</value></data><data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Rəqəmsal alınmış, CD-dən köçürülmüş və ya endirilmiş medianın metadatasını təqdim edir</value></data><data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>İtkisiz keyfiyyət</value></data><data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Geniş audio və video formatlarını dəstəkləyir və onları rəvan oynadır</value></data><data name="IntroPageHeading" xml:space="preserve"><value>Sinai Player-ə xoş gəlmisiniz</value></data><data name="Continue" xml:space="preserve"><value>Davam et</value></data><data name="QueueList" xml:space="preserve"><value>Növbə siyahısı</value></data><data name="EmptyViewTitle" xml:space="preserve"><value>Heç nə tapılmadı</value></data><data name="EmptyViewSubTitle" xml:space="preserve"><value>Seçilmiş qovluqlarda {0} tapılmadı. Başqa qovluq seçin</value></data><data name="ImportFolders" xml:space="preserve"><value>Qovluqları idxal et</value></data><data name="AddingItems" xml:space="preserve"><value>Elementlər əlavə edilir ({0}/{1})</value></data><data name="RemovingItems" xml:space="preserve"><value>Elementlər silinir ({0}/{1})</value></data><data name="CheckingForNewItems" xml:space="preserve"><value>Yeni elementlər yoxlanılır</value></data><data name="AddedItems" xml:space="preserve"><value>{0} element əlavə etdik</value></data><data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Pleylist yoxdur</value></data><data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Yaratdığınız pleylistlər burada görünəcək</value></data><data name="RemovedItems" xml:space="preserve"><value>{0} element sildik</value></data></root>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Əlavə et</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Pleylistə əlavə et</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albom</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Albom məlumatları redaktoru</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albomlar</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>İfaçı</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>İfaçılar</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Ləğv et</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Bağla</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Pleylist yarat</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Əlavə edilmə tarixi</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Hazırdır</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Redaktə et</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>Açmağa çalışdığınız {0} tapılmır və ya həmişəlik silinib.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Məlumat</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Sonuncu</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Musiqi</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Yeni pleylist</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Növbəti</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>İndi</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>İndi səslənir</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Dayandır</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Pleylistlər</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Əvvəlki</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Buraxılış ili</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Pleylistdən sil</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Təkrar et</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Təkrar yoxdur</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>Təkrar söndürülüb</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>Təkrar aktivdir</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Birini təkrar et</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Yadda saxla</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Növbəni yadda saxla</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Axtar</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Sıralamanı seç</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Parametrlər</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Albomı göstər</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>İfaçını göstər</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Qarışıq oxut</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Hamısını qarışıq oxut</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Mahnı</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Mahnı məlumatları</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Mahnı məlumatları redaktoru</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Mahnılar</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Sırala</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Sürət</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Dayandır</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Başlıq</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Video məlumatları</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Videolar</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Bunu tapmaq mümkün olmadı</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>{0} silinsin</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Sinai Player xoşunuza gəlir?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player tamamilə pərəstişkarlarımızın ianələri hesabına fəaliyyət göstərir. Tətbiqdən istifadə etməyi sevirsinizsə, kiçik ianə ilə bizə dəstək olun. Bu, server xərclərini qarşılamağa, daim yeni funksiyalar yaratmağa və reklamsız təcrübə təqdim etməyə kömək edir.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>İanə et</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Bizi qiymətləndir</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Sonra</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Tərtibatçı profili</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Mövqe</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>İndeks</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Mahnının ifaçısı</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Albomun ifaçısı</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Janr</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Bəstəkar</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Janrlar</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Bəstəkarlar</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Naməlum</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Bir daha göstərmə</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Mahnı nömrəsi</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Fayl ölçüsü</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Bit sürəti</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Faylın yeri</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fayl</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Qovluq</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Qovluqlar</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Qovluqda göstər</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Müddət</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Naməlum ifaçı</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Naməlum albom</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versiya</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Tərtibatçı profili</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Açıq mənbə lisenziyaları</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Məxfilik siyasəti</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Rəy göndər</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. Bütün hüquqlar qorunur.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Haqqında</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Ümumi</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Metaməlumatlar</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Açıq</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Tünd</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Mahnı səslənərkən ifaçının animasiyalı şəkillərini göstər</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Mövzu rejimi</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Media qovluqları</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Musiqi və video fayllarının axtarılacağı qovluqları seçin</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Qovluq əlavə et</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Silinmiş fayl</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Adsız {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Element</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Mahnı və ya video yoxdur</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Bu {0} '{1}' cihazınızdan həmişəlik silinəcək</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>{0} cihazınızdan həmişəlik silinəcək</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Bu fayllar cihazınızdan həmişəlik silinəcək</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>"{0}" üçün nəticələr</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Pleylisti sil</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Bu '{0}' pleylisti silinəcək</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Pleylist məlumatları redaktoru</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Dəyişdir</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>'{0}' bu pleylistdən silinir</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>{0}-dən sil</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Qovluğu sil</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>"{0}" qovluğunu media fayllarının skanından çıxar</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Oflayn kolleksiya</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Medianızın olduğu qovluqları seçin və şəxsi kitabxananızı yaradın</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>İmmersiv təcrübə</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Rəqəmsal alınmış, CD-dən köçürülmüş və ya endirilmiş medianın metadatasını təqdim edir</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>İtkisiz keyfiyyət</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Geniş audio və video formatlarını dəstəkləyir və onları rəvan oynadır</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Sinai Player-ə xoş gəlmisiniz</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Davam et</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Növbə siyahısı</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Heç nə tapılmadı</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Seçilmiş qovluqlarda {0} tapılmadı. Başqa qovluq seçin</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Qovluqları idxal et</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Elementlər əlavə edilir ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Elementlər silinir ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Yeni elementlər yoxlanılır</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>{0} element əlavə etdik</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Pleylist yoxdur</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Yaratdığınız pleylistlər burada görünəcək</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>{0} element sildik</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>API açarımı idarə et</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Musiqi metadatalarını avtomatik əldə et</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb veb-saytından albom üz qabığı şəkillərini, ifaçı şəkillərini, izləyiciləri, bioqrafiyanı və digər məlumatları onlayn yükləmək üçün API açarı təqdim etməlisiniz</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Başlanğıcda açılacaq vərəq</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Son bağlanan</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Çıxarkən növbəni yadda saxla</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Geri düyməsinə basıldıqda videonu dayandır</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Klaviatura qısayolları</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} saniyə</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Klaviaturanın sol/sağ ox düymələri üçün keçid müddəti</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Klaviaturanın yuxarı/aşağı ox düymələri üçün səs səviyyəsinin faizi</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Keşi təmizlə</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Mənbə kodunu əldə et</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>API açarınızı buraya yapışdırın</value></data>
+</root>

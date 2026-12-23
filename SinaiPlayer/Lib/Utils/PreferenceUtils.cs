@@ -11,24 +11,43 @@ namespace SinaiPlayer.Lib.Utils
 
 
         private const string keyTheme = "PREF_THEME";
+
+        private const string keyStartupTab = "PREF_STARTUP_TAB";
+
         private const string keyLastMusicTab = "PREF_LAST_MUSIC_TAB";
+
         private const string keyLastNavPage = "PREF_LAST_NAV_PAGE";
 
         private const string keyVolume = "PREF_VOLUME";
 
         private const string keyFetchMetadata = "PREF_FETCH_METADATA";
 
+        private const string keyFetchMetadataApiKey = "PREF_FETCH_METADATA_API_KEY";
+
         private const string keyShowNowPlayingSlideshow = "PREF_SHOW_NOWPLAYING_SLIDESHOW";
 
+        private const string keyNowPlayingPauseOnBack = "PREF_NOWPLAYING_PAUSE_ON_BACK";
+
         private const string keySongsSortOrder = "PREF_SONGS_SORT_ORDER";
+
         private const string keyArtistsSortOrder = "PREF_ARTISTS_SORT_ORDER";
+
         private const string keyAlbumsSortOrder = "PREF_ALBUMS_SORT_ORDER";
+
         private const string keyVideosSortOrder = "PREF_VIDEOS_SORT_ORDER";
+
         private const string keyPlaylistsSortOrder = "PREF_PLAYLISTS_SORT_ORDER";
+
+        private const string keyFoldersSortOrder = "PREF_FOLDERS_SORT_ORDER";
+
+        private const string keyKeyboardShortcutsVolumePercentage = "PREF_KEYBOARD_SHORTCUTS_VOLUME_PERCENTAGE";
+
+        private const string keyKeyboardShortcutsSkipSeconds = "PREF_KEYBOARD_SHORTCUTS_SKIP_SECONDS";
 
         private const string keyShownIntroPage = "PREF_SHOWN_INTRO_PAGE";
 
         private const string keyShowFeedbackDialog = "PREF_SHOW_FEEDBACK_DIALOG";
+
         private const string keyFeedbackDialogNextShowDate = "PREF_FEEDBACK_DIALOG_NEXT_SHOW_DATE";
 
 
@@ -73,10 +92,7 @@ namespace SinaiPlayer.Lib.Utils
 
             return defaultValue;
         }
-
-        // Feedback Dialog - Next Show Date
-        // Stores the point in time at which the feedback dialog is next allowed to be shown.
-        // Null means "not scheduled yet" (e.g. the app has never reached the check before).
+         
         public static void SetFeedbackDialogNextShowDate(DateTimeOffset value)
         {
             Settings.Values[keyFeedbackDialogNextShowDate] = value;
@@ -115,7 +131,7 @@ namespace SinaiPlayer.Lib.Utils
 
         public static bool GetIsEnabledFetchMetadata()
         {
-            bool defaultValue = true;
+            bool defaultValue = false;
 
             if (Settings.Values.TryGetValue(keyFetchMetadata, out object value))
             {
@@ -127,6 +143,18 @@ namespace SinaiPlayer.Lib.Utils
 
             return defaultValue;
         }
+
+
+        // Fetch Metadata Api Key
+        public static void SetFetchMetadataApiKey(string value)
+        {
+            Settings.Values[keyFetchMetadataApiKey] = value;
+        }
+
+        public static string GetFetchMetadataApiKey()
+        {
+            return Settings.Values[keyFetchMetadataApiKey] as string ?? string.Empty;
+        } 
 
         // NowPlaying Slideshow
         public static void SetNowPlayingSlideshowEnabled(bool value)
@@ -149,6 +177,27 @@ namespace SinaiPlayer.Lib.Utils
             return defaultValue;
         }
 
+        // NowPlaying Pause on back pressed
+        public static void SetNowPlayingPauseOnBackEnabled(bool value)
+        {
+            Settings.Values[keyNowPlayingPauseOnBack] = value;
+        }
+
+        public static bool GetIsEnabledNowPlayingPauseOnBack()
+        {
+            bool defaultValue = false;
+
+            if (Settings.Values.TryGetValue(keyNowPlayingPauseOnBack, out object value))
+            {
+                if (value is bool isEnabled)
+                {
+                    return isEnabled;
+                }
+            }
+
+            return defaultValue;
+        }
+
         // Volume
         public static void SetVolume(double value)
         {
@@ -157,7 +206,7 @@ namespace SinaiPlayer.Lib.Utils
 
         public static double GetVolume()
         {
-            double defaultVolume = 0.6;
+            double defaultVolume = 50;
 
             // Direct type casting is cleaner and safer
             if (Settings.Values.TryGetValue(keyVolume, out var value))
@@ -169,6 +218,17 @@ namespace SinaiPlayer.Lib.Utils
             }
 
             return defaultVolume;
+        }
+
+        // Theme
+        public static void SetStartupTab(string tab)
+        {
+            Settings.Values[keyStartupTab] = tab;
+        }
+
+        public static string GetStartupTab()
+        {
+            return Settings.Values[keyStartupTab] as string ?? "Last";
         }
 
         // LAST NAV TAB
@@ -262,10 +322,66 @@ namespace SinaiPlayer.Lib.Utils
             return ParseSortOrder(Settings.Values[keyPlaylistsSortOrder] as string, SortOption.Title);
         }
 
+        // FOLDERS SORTING
+        // Set Videos Sort Order
+        public static void SetFoldersSortOrder(SortOption option)
+        {
+            Settings.Values[keyFoldersSortOrder] = option.ToString();
+        }
+
+        // Get Videos Sort Order
+        public static SortOption GetFoldersSortsOrder()
+        {
+            return ParseSortOrder(Settings.Values[keyFoldersSortOrder] as string, SortOption.Title);
+        }
 
         private static SortOption ParseSortOrder(string raw, SortOption fallback)
         {
             return Enum.TryParse(raw, out SortOption result) ? result : fallback;
+        }
+
+        // Keyboard Shortcuts Volume Percentage
+        public static void SetKSVolumePercentage(int value)
+        {
+            Settings.Values[keyKeyboardShortcutsVolumePercentage] = value;
+        }
+
+        public static int GetKSVolumePercentage()
+        {
+            int dv = 5;
+
+            // Direct type casting is cleaner and safer
+            if (Settings.Values.TryGetValue(keyKeyboardShortcutsVolumePercentage, out var value))
+            {
+                if (value is int v)
+                {
+                    return v;
+                }
+            }
+
+            return dv;
+        }
+
+        // Keyboard Shortcuts Skip Seconds
+        public static void SetKSSkipSeconds(int value)
+        {
+            Settings.Values[keyKeyboardShortcutsSkipSeconds] = value;
+        }
+
+        public static int GetKSSkipSeconds()
+        {
+            int dv = 10;
+
+            // Direct type casting is cleaner and safer
+            if (Settings.Values.TryGetValue(keyKeyboardShortcutsSkipSeconds, out var value))
+            {
+                if (value is int v)
+                {
+                    return v;
+                }
+            }
+
+            return dv;
         }
     }
 }

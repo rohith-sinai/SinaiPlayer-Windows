@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>წავშალეთ {0} ელემენტი</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>ჩემი API გასაღების მართვა</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>მუსიკის მეტამონაცემების ავტომატურად მიღება</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb ვებსაიტიდან ალბომების ყდის სურათების, შემსრულებლების ფოტოების, გამომწერების, ბიოგრაფიებისა და სხვა ინფორმაციის ონლაინ ჩასატვირთად საჭიროა API გასაღების მითითება</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>გაშვებისას გასახსნელი ჩანართი</value></data>
+<data name="LastClosed" xml:space="preserve"><value>ბოლოს დახურული</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>გასვლისას რიგის დამახსოვრება</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>უკან დაბრუნების ღილაკზე დაჭერისას ვიდეოს შეჩერება</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>კლავიატურის მალსახმობები</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} წამი</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>გამოტოვების ხანგრძლივობა კლავიატურის მარცხენა/მარჯვენა ისრებით</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>ხმის დონის პროცენტი კლავიატურის ზემოთ/ქვემოთ ისრებით</value></data>
+<data name="ClearCache" xml:space="preserve"><value>ქეშის გასუფთავება</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>საწყისი კოდის მიღება</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>ჩასვით თქვენი API გასაღები აქ</value></data>
 </root>

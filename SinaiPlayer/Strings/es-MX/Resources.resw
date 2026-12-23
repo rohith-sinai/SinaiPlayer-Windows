@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Eliminamos {0} elementos</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Administrar mi clave API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Obtener automáticamente los metadatos de música</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Debes proporcionar una clave API para cargar en línea las portadas de álbumes, imágenes de artistas, seguidores, biografías y otra información desde el sitio web TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Abrir pestaña al iniciar</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Última cerrada</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Recordar la cola al salir</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Pausar el video al presionar el botón Atrás</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Atajos de teclado</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} segundos</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Segundos para avanzar o retroceder con las flechas izquierda/derecha</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Porcentaje de volumen con las flechas arriba/abajo</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Borrar caché</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Obtener código fuente</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Pega tu clave API aquí</value></data>
 </root>

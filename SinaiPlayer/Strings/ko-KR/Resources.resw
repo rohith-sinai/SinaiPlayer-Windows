@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>{0}개 항목을 제거했습니다</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>내 API 키 관리</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>음악 메타데이터 자동 가져오기</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb 웹사이트에서 앨범 커버 아트, 아티스트 이미지, 팔로워, 약력 및 기타 정보를 온라인으로 가져오려면 API 키를 제공해야 합니다</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>시작할 때 열 탭</value></data>
+<data name="LastClosed" xml:space="preserve"><value>마지막으로 닫은 탭</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>종료할 때 재생 대기열 기억</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>뒤로 버튼을 누르면 동영상 일시 중지</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>키보드 단축키</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0}초</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>키보드 왼쪽/오른쪽 화살표 키로 건너뛸 시간</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>키보드 위쪽/아래쪽 화살표 키로 조절할 볼륨 비율</value></data>
+<data name="ClearCache" xml:space="preserve"><value>캐시 지우기</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>소스 코드 가져오기</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>여기에 API 키를 붙여넣으세요</value></data>
 </root>

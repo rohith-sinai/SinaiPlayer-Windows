@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Kami telah menghapus {0} item</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Kelola kunci API saya</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Ambil metadata musik secara otomatis</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Anda harus memberikan kunci API untuk memuat sampul album, gambar artis, pengikut, biografi, dan informasi lainnya secara daring dari situs web TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Buka tab saat memulai</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Terakhir ditutup</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Ingat antrean saat keluar</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Jeda video saat tombol kembali ditekan</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Pintasan keyboard</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} detik</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Durasi lompatan menggunakan tombol panah kiri/kanan</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Persentase volume menggunakan tombol panah atas/bawah</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Hapus cache</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Dapatkan kode sumber</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Tempel kunci API Anda di sini</value></data>
 </root>

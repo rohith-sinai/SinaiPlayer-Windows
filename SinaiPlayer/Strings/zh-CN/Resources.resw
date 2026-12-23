@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>我们已删除 {0} 个项目</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>管理我的 API 密钥</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>自动获取音乐元数据</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>你必须提供 API 密钥，才能从 TheAudioDb 网站在线获取专辑封面、艺人图片、关注者、个人简介及其他信息</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>启动时打开的选项卡</value></data>
+<data name="LastClosed" xml:space="preserve"><value>上次关闭的选项卡</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>退出时记住播放队列</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>按下返回键时暂停视频</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>键盘快捷键</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} 秒</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>键盘左右方向键的跳转秒数</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>键盘上下方向键的音量调节百分比</value></data>
+<data name="ClearCache" xml:space="preserve"><value>清除缓存</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>获取源代码</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>在此处粘贴你的 API 密钥</value></data>
 </root>

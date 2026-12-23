@@ -138,7 +138,6 @@
 <data name="Dark" xml:space="preserve"><value>تاریک</value></data>
 <data name="System" xml:space="preserve"><value>سیستم</value></data>
 <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>نمایش تصاویر متحرک هنرمند هنگام پخش آهنگ</value></data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>بارگیری تصاویر آلبوم و سایر معلومات از اینترنت</value></data>
 <data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>حالت پوسته</value></data>
 <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value>پوشه‌های رسانه</value></data>
 <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>انتخاب کنید که فایل‌های موسیقی و ویدیو در کجا جستجو شوند</value></data>
@@ -179,4 +178,18 @@
 <data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>هیچ فهرست پخشی وجود ندارد</value></data>
 <data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>فهرست‌های پخشی که ایجاد می‌کنید در اینجا نمایش داده خواهند شد</value></data>
 <data name="RemovedItems" xml:space="preserve"><value>{0} مورد برداشته شد</value></data>
+<data name="ManageApiKey" xml:space="preserve"><value>مدیریت کلید API مه</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>گرفتن خودکار اطلاعات موسیقی</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>برای بارگیری جلد آلبوم، تصاویر هنرمندان، دنبال‌کنندگان، زندگی‌نامه و سایر اطلاعات از وب‌سایت TheAudioDb به‌صورت آنلاین، باید کلید API ارائه کنید</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>زبانه‌ای که هنگام شروع باز می‌شود</value></data>
+<data name="LastClosed" xml:space="preserve"><value>آخرین بسته‌شده</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>به‌خاطر سپردن صف هنگام خروج</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>توقف ویدیو هنگام فشار دادن دکمه بازگشت</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>میانبرهای صفحه‌کلید</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} ثانیه</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>مدت پرش با کلیدهای جهت‌نمای چپ/راست</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>درصد صدا با کلیدهای جهت‌نمای بالا/پایین</value></data>
+<data name="ClearCache" xml:space="preserve"><value>پاک کردن حافظه پنهان</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>دریافت کد منبع</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>کلید API خود را اینجا جای‌گذاری کنید</value></data>
 </root>

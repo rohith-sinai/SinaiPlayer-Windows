@@ -132,6 +132,12 @@ namespace SinaiPlayer.Lib.Utils
             NavigateMainPageFrame(typeof(PlaylistDetailsPage), playlistId, new DrillInNavigationTransitionInfo());
         }
 
+        public static void Navigate_SettingsPage()
+        { 
+           NavigateMainPageFrame(typeof(AppSettingsPage), null);
+        }
+
+
         public static void Navigate_NowPlayingPage()
         {
             NavigateRootFrame(typeof(NowPlayingPage), null, new EntranceNavigationTransitionInfo());

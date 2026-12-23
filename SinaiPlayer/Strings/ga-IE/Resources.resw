@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Tá {0} mír bainte againn</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Bainistigh m'eochair API</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Faigh meiteashonraí ceoil go huathoibríoch</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Ní mór duit eochair API a sholáthar chun íomhánna clúdaigh albam, íomhánna ealaíontóirí, leantóirí, beathaisnéisí agus faisnéis eile a luchtú ar líne ó shuíomh gréasáin TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Cluaisín le hoscailt ag an am tosaithe</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Dúnadh go deireanach</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Cuimhnigh ar an scuaine nuair a imítear as</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Cuir an físeán ar sos nuair a bhrúitear ar ais</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Aicearraí méarchláir</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} soicind</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Soicindí scipeála do na saigheadeochracha clé/deas</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Céatadán toirte do na saigheadeochracha suas/síos</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Glan an taisce</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Faigh an cód foinseach</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Greamaigh d'eochair API anseo</value></data>
 </root>

@@ -129,7 +129,7 @@ namespace SinaiPlayer.Lib.UI.ViewModels
 
         public async Task LoadInfoAsync(bool fetchImages)
         {
-            if (!PreferenceUtils.GetIsEnabledFetchMetadata())
+            if (!PreferenceUtils.GetIsEnabledFetchMetadata() ||PreferenceUtils.GetFetchMetadataApiKey() == null || PreferenceUtils.GetFetchMetadataApiKey() == "")
                 return;
 
             // Already loaded everything this caller needs.

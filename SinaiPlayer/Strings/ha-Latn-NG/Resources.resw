@@ -1,182 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<data name="Add" xml:space="preserve"><value>Ƙara</value></data>
-<data name="AddToPlaylist" xml:space="preserve"><value>Ƙara zuwa jerin waƙoƙi</value></data>
-<data name="Album" xml:space="preserve"><value>Albam</value></data>
-<data name="AlbumInfoEditor" xml:space="preserve"><value>Mai gyara bayanan albam</value></data>
-<data name="Albums" xml:space="preserve"><value>Albam</value></data>
-<data name="Artist" xml:space="preserve"><value>Mai yin waƙa</value></data>
-<data name="Artists" xml:space="preserve"><value>Masu yin waƙa</value></data>
-<data name="Back" xml:space="preserve"><value>Koma baya</value></data>
-<data name="Cancel" xml:space="preserve"><value>Soke</value></data>
-<data name="Close" xml:space="preserve"><value>Rufe</value></data>
-<data name="CreatePlaylist" xml:space="preserve"><value>Ƙirƙiri jerin waƙoƙi</value></data>
-<data name="DateAdded" xml:space="preserve"><value>Ranar da aka ƙara</value></data>
-<data name="Delete" xml:space="preserve"><value>Goge</value></data>
-<data name="Done" xml:space="preserve"><value>An gama</value></data>
-<data name="Edit" xml:space="preserve"><value>Gyara</value></data>
-<data name="ItemMissingDialogMessage" xml:space="preserve"><value>{0} ɗin da kake ƙoƙarin buɗewa ya ɓace ko an goge shi har abada.</value></data>
-<data name="Info" xml:space="preserve"><value>Bayanai</value></data>
-<data name="Last" xml:space="preserve"><value>Na ƙarshe</value></data>
-<data name="Music" xml:space="preserve"><value>Kiɗa</value></data>
-<data name="NewPlaylist" xml:space="preserve"><value>Sabon jerin waƙoƙi</value></data>
-<data name="Next" xml:space="preserve"><value>Na gaba</value></data>
-<data name="Now" xml:space="preserve"><value>Yanzu</value></data>
-<data name="NowPlaying" xml:space="preserve"><value>Ana kunnawa yanzu</value></data>
-<data name="Pause" xml:space="preserve"><value>Dakata</value></data>
-<data name="Play" xml:space="preserve"><value>Kunna</value></data>
-<data name="Playlists" xml:space="preserve"><value>Jerin waƙoƙi</value></data>
-<data name="Previous" xml:space="preserve"><value>Na baya</value></data>
-<data name="ReleaseYear" xml:space="preserve"><value>Shekarar fitarwa</value></data>
-<data name="Remove" xml:space="preserve"><value>Cire</value></data>
-<data name="RemoveFromPlaylist" xml:space="preserve"><value>Cire daga jerin waƙoƙi</value></data>
-<data name="Repeat" xml:space="preserve"><value>Maimaita</value></data>
-<data name="RepeatNone" xml:space="preserve"><value>Kada a maimaita</value></data>
-<data name="RepeatOff" xml:space="preserve"><value>An kashe maimaitawa</value></data>
-<data name="RepeatOn" xml:space="preserve"><value>An kunna maimaitawa</value></data>
-<data name="RepeatOne" xml:space="preserve"><value>Maimaita guda ɗaya</value></data>
-<data name="Save" xml:space="preserve"><value>Ajiye</value></data>
-<data name="SaveQueue" xml:space="preserve"><value>Ajiye jerin kunnawa</value></data>
-<data name="Search" xml:space="preserve"><value>Bincika</value></data>
-<data name="SelectOrder" xml:space="preserve"><value>Zaɓi tsarin jerantawa</value></data>
-<data name="Settings" xml:space="preserve"><value>Saituna</value></data>
-<data name="ShowAlbum" xml:space="preserve"><value>Nuna albam</value></data>
-<data name="ShowArtist" xml:space="preserve"><value>Nuna mai yin waƙa</value></data>
-<data name="Shuffle" xml:space="preserve"><value>Kunna a gauraye</value></data>
-<data name="ShuffleAll" xml:space="preserve"><value>Kunna duka a gauraye</value></data>
-<data name="Song" xml:space="preserve"><value>Waƙa</value></data>
-<data name="SongInfo" xml:space="preserve"><value>Bayanan waƙa</value></data>
-<data name="SongInfoEditor" xml:space="preserve"><value>Mai gyara bayanan waƙa</value></data>
-<data name="Songs" xml:space="preserve"><value>Waƙoƙi</value></data>
-<data name="SortBy" xml:space="preserve"><value>Jera bisa</value></data>
-<data name="Speed" xml:space="preserve"><value>Sauri</value></data>
-<data name="Stop" xml:space="preserve"><value>Tsaya</value></data>
-<data name="Title" xml:space="preserve"><value>Suna</value></data>
-<data name="VideoInfo" xml:space="preserve"><value>Bayanan bidiyo</value></data>
-<data name="Videos" xml:space="preserve"><value>Bidiyoyi</value></data>
-<data name="ItemMissingDialogTitle" xml:space="preserve"><value>Ba a iya samun wannan ba</value></data>
-<data name="DeleteDialogTitle" xml:space="preserve"><value>Goge {0}</value></data>
-<data name="FeedbackPromptDialogTitle" xml:space="preserve"><value>Kana jin daɗin amfani da Sinai Player?</value></data>
-<data name="FeedbackPromptDialogMessage" xml:space="preserve"><value>Sinai Player yana aiki ne gaba ɗaya da gudummawar da muke samu daga masu amfani da mu. Idan kana jin daɗin amfani da wannan manhaja, muna roƙonka ka tallafa mana da ɗan gudummawa. Wannan zai taimaka mana wajen biyan kuɗin sabarorinmu, ƙirƙirar sabbin fasaloli akai-akai da kuma samar maka da manhaja marar tallace-tallace.</value></data>
-<data name="Donate" xml:space="preserve"><value>Ba da gudummawa</value></data>
-<data name="RateUs" xml:space="preserve"><value>Ba mu ƙima</value></data>
-<data name="Later" xml:space="preserve"><value>Daga baya</value></data>
-<data name="DeveloperProfileDialogTitle" xml:space="preserve"><value>Bayanan mai haɓaka manhaja</value></data>
-<data name="Position" xml:space="preserve"><value>Matsayi</value></data>
-<data name="Index" xml:space="preserve"><value>Fihirisa</value></data>
-<data name="SongArtist" xml:space="preserve"><value>Mai yin waƙar</value></data>
-<data name="AlbumArtist" xml:space="preserve"><value>Mai yin waƙar albam</value></data>
-<data name="Genre" xml:space="preserve"><value>Nau'i</value></data>
-<data name="Composer" xml:space="preserve"><value>Marubucin kiɗa</value></data>
-<data name="Genres" xml:space="preserve"><value>Nau'o'i</value></data>
-<data name="Composers" xml:space="preserve"><value>Marubutan kiɗa</value></data>
-<data name="Unknown" xml:space="preserve"><value>Ba a sani ba</value></data>
-<data name="DontShowThisAgain" xml:space="preserve"><value>Kada ka sake nuna wannan</value></data>
-<data name="SongNumber" xml:space="preserve"><value>Lambar waƙa</value></data>
-<data name="Format" xml:space="preserve"><value>Tsarin fayil</value></data>
-<data name="FileSize" xml:space="preserve"><value>Girman fayil</value></data>
-<data name="BitRate" xml:space="preserve"><value>Adadin bit</value></data>
-<data name="FileLocation" xml:space="preserve"><value>Wurin fayil</value></data>
-<data name="File" xml:space="preserve"><value>Fayil</value></data>
-<data name="Folder" xml:space="preserve"><value>Babban fayil</value></data>
-<data name="Folders" xml:space="preserve"><value>Manyan fayiloli</value></data>
-<data name="ShowInFolder" xml:space="preserve"><value>Nuna a cikin babban fayil</value></data>
-<data name="Duration" xml:space="preserve"><value>Tsawon lokaci</value></data>
-<data name="UnknownArtist" xml:space="preserve"><value>Mai yin waƙa da ba a sani ba</value></data>
-<data name="UnknownAlbum" xml:space="preserve"><value>Albam da ba a sani ba</value></data>
-<data name="AppName" xml:space="preserve"><value>Sinai Player</value></data>
-<data name="DeveloperName" xml:space="preserve"><value>Rohith Sinai</value></data>
-<data name="Version" xml:space="preserve"><value>Siga</value></data>
-<data name="DeveloperProfile" xml:space="preserve"><value>Bayanan mai haɓaka manhaja</value></data>
-<data name="OpenSourceLicenses" xml:space="preserve"><value>Lasisi na buɗaɗɗen tushe</value></data>
-<data name="PrivacyPolicy" xml:space="preserve"><value>Manufar sirri</value></data>
-<data name="SendFeedback" xml:space="preserve"><value>Aika ra'ayi</value></data>
-<data name="SettingsExpanderAboutDescription" xml:space="preserve"><value>© 2026. An kiyaye duk haƙƙoƙi.</value></data>
-<data name="About" xml:space="preserve"><value>Game da manhaja</value></data>
-<data name="General" xml:space="preserve"><value>Gabaɗaya</value></data>
-<data name="Metadata" xml:space="preserve"><value>Ƙarin bayanai</value></data>
-<data name="Light" xml:space="preserve"><value>Haske</value></data>
-<data name="Dark" xml:space="preserve"><value>Duhu</value></data>
-<data name="System" xml:space="preserve"><value>Tsarin na'ura</value></data>
-<data name="SettingsCardArtistSlideshowHeader" xml:space="preserve"><value>Nuna hotunan mai yin waƙa masu motsi yayin kunna waƙa</value></data>
-<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Ɗauko hotunan murfin albam da sauran bayanai daga intanet</value></data>
-<data name="SettingsCardThemeModeHeader" xml:space="preserve"><value>Yanayin jigo</value></data>
-<data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve"><value many="0">Manyan fayilolin kafofin watsa labarai</value></data>
-<data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve"><value>Zaɓi wuraren da za a bincika don nemo fayilolin kiɗa da bidiyo</value></data>
-<data name="AddFolder" xml:space="preserve"><value>Ƙara babban fayil</value></data>
-<data name="DeletedFile" xml:space="preserve"><value>Fayil da aka goge</value></data>
-<data name="UnTitled" xml:space="preserve"><value>Ba shi da suna {0}</value></data>
-<data name="Item" xml:space="preserve"><value>Abu</value></data>
-<data name="EmptyPlaylistSubTitle" xml:space="preserve"><value>Babu waƙoƙi ko bidiyoyi</value></data>
-<data name="DeleteDialogMessageSingular" xml:space="preserve"><value>Za a goge wannan {0} mai suna '{1}' har abada daga na'urarka</value></data>
-<data name="DeleteDialogMessagePlural" xml:space="preserve"><value>Za a goge {0} har abada daga na'urarka</value></data>
-<data name="DeleteDialogMessageDefault" xml:space="preserve"><value>Za a goge waɗannan fayiloli har abada daga na'urarka</value></data>
-<data name="SearchResultsHeader" xml:space="preserve"><value>Sakamakon bincike na "{0}"</value></data>
-<data name="DeletePlaylistDialogTitle" xml:space="preserve"><value>Goge jerin waƙoƙi</value></data>
-<data name="DeletePlaylistDialogMessage" xml:space="preserve"><value>Za a goge wannan jerin waƙoƙi mai suna '{0}'</value></data>
-<data name="PlaylistInfoEditor" xml:space="preserve"><value>Mai gyara bayanan jerin waƙoƙi</value></data>
-<data name="Modify" xml:space="preserve"><value>Canza</value></data>
-<data name="Video" xml:space="preserve"><value>Bidiyo</value></data>
-<data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve"><value>Yana cire '{0}' daga wannan jerin waƙoƙi</value></data>
-<data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve"><value>Cire daga {0}</value></data>
-<data name="RemoveFolderDialogTitle" xml:space="preserve"><value>Cire babban fayil</value></data>
-<data name="RemoveFolderDialogMessage" xml:space="preserve"><value>Cire "{0}" daga binciken fayilolin kafofin watsa labarai</value></data>
-<data name="IntroPageFeatureOneTitle" xml:space="preserve"><value>Tarin da ba ya buƙatar intanet</value></data>
-<data name="IntroPageFeatureOneSubTitle" xml:space="preserve"><value>Zaɓi manyan fayilolin da ke ɗauke da kafofin watsa labaranka, sannan ka gina ɗakin karatu na kanka</value></data>
-<data name="IntroPageFeatureTwoTitle" xml:space="preserve"><value>Ƙwarewa mai zurfi</value></data>
-<data name="IntroPageFeatureTwoSubTitle" xml:space="preserve"><value>Yana samar da ƙarin bayanai game da kafofin watsa labaran da ka saya ta dijital, ka kwafi daga CD ko ka sauke</value></data>
-<data name="IntroPageFeatureThreeTitle" xml:space="preserve"><value>Inganci ba tare da asarar bayanai ba</value></data>
-<data name="IntroPageFeatureThreeSubTitle" xml:space="preserve"><value>Yana tallafa wa nau'ikan tsarin sauti da bidiyo da dama kuma yana kunna su cikin sauƙi</value></data>
-<data name="IntroPageHeading" xml:space="preserve"><value>Barka da zuwa Sinai Player</value></data>
-<data name="Continue" xml:space="preserve"><value>Ci gaba</value></data>
-<data name="QueueList" xml:space="preserve"><value>Jerin abubuwan kunnawa</value></data>
-<data name="EmptyViewTitle" xml:space="preserve"><value>Ba a sami komai ba</value></data>
-<data name="EmptyViewSubTitle" xml:space="preserve"><value>Da alama ba a sami {0} a cikin manyan fayilolin da ka zaɓa ba. Zaɓi wani babban fayil daban</value></data>
-<data name="ImportFolders" xml:space="preserve"><value>Shigo da manyan fayiloli</value></data>
-<data name="AddingItems" xml:space="preserve"><value>Ana ƙara abubuwa ({0}/{1})</value></data>
-<data name="RemovingItems" xml:space="preserve"><value>Ana cire abubuwa ({0}/{1})</value></data>
-<data name="CheckingForNewItems" xml:space="preserve"><value>Ana bincika sabbin abubuwa</value></data>
-<data name="AddedItems" xml:space="preserve"><value>Mun ƙara abubuwa {0}</value></data>
-<data name="EmptyPlaylistViewTitle" xml:space="preserve"><value>Babu jerin waƙoƙi</value></data>
-<data name="EmptyPlaylistViewSubTitle" xml:space="preserve"><value>Jerin waƙoƙin da ka ƙirƙira za su bayyana a nan</value></data>
-<data name="RemovedItems" xml:space="preserve"><value>Mun cire abubuwa {0}</value></data>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Ƙara</value>
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
+    <value>Ƙara zuwa jerin waƙoƙi</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albam</value>
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
+    <value>Mai gyara bayanan albam</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albam</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Mai yin waƙa</value>
+  </data>
+  <data name="Artists" xml:space="preserve">
+    <value>Masu yin waƙa</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Koma baya</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Soke</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Rufe</value>
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
+    <value>Ƙirƙiri jerin waƙoƙi</value>
+  </data>
+  <data name="DateAdded" xml:space="preserve">
+    <value>Ranar da aka ƙara</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Goge</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>An gama</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Gyara</value>
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
+    <value>{0} ɗin da kake ƙoƙarin buɗewa ya ɓace ko an goge shi har abada.</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Bayanai</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Na ƙarshe</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Kiɗa</value>
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
+    <value>Sabon jerin waƙoƙi</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Na gaba</value>
+  </data>
+  <data name="Now" xml:space="preserve">
+    <value>Yanzu</value>
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
+    <value>Ana kunnawa yanzu</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Dakata</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Kunna</value>
+  </data>
+  <data name="Playlists" xml:space="preserve">
+    <value>Jerin waƙoƙi</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Na baya</value>
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
+    <value>Shekarar fitarwa</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Cire</value>
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
+    <value>Cire daga jerin waƙoƙi</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Maimaita</value>
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
+    <value>Kada a maimaita</value>
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
+    <value>An kashe maimaitawa</value>
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
+    <value>An kunna maimaitawa</value>
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
+    <value>Maimaita guda ɗaya</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Ajiye</value>
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
+    <value>Ajiye jerin kunnawa</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Bincika</value>
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
+    <value>Zaɓi tsarin jerantawa</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Saituna</value>
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
+    <value>Nuna albam</value>
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
+    <value>Nuna mai yin waƙa</value>
+  </data>
+  <data name="Shuffle" xml:space="preserve">
+    <value>Kunna a gauraye</value>
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
+    <value>Kunna duka a gauraye</value>
+  </data>
+  <data name="Song" xml:space="preserve">
+    <value>Waƙa</value>
+  </data>
+  <data name="SongInfo" xml:space="preserve">
+    <value>Bayanan waƙa</value>
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
+    <value>Mai gyara bayanan waƙa</value>
+  </data>
+  <data name="Songs" xml:space="preserve">
+    <value>Waƙoƙi</value>
+  </data>
+  <data name="SortBy" xml:space="preserve">
+    <value>Jera bisa</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Sauri</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Tsaya</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Suna</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>Bayanan bidiyo</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>Bidiyoyi</value>
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
+    <value>Ba a iya samun wannan ba</value>
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
+    <value>Goge {0}</value>
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
+    <value>Kana jin daɗin amfani da Sinai Player?</value>
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
+    <value>Sinai Player yana aiki ne gaba ɗaya da gudummawar da muke samu daga masu amfani da mu. Idan kana jin daɗin amfani da wannan manhaja, muna roƙonka ka tallafa mana da ɗan gudummawa. Wannan zai taimaka mana wajen biyan kuɗin sabarorinmu, ƙirƙirar sabbin fasaloli akai-akai da kuma samar maka da manhaja marar tallace-tallace.</value>
+  </data>
+  <data name="Donate" xml:space="preserve">
+    <value>Ba da gudummawa</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>Ba mu ƙima</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>Daga baya</value>
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
+    <value>Bayanan mai haɓaka manhaja</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Matsayi</value>
+  </data>
+  <data name="Index" xml:space="preserve">
+    <value>Fihirisa</value>
+  </data>
+  <data name="SongArtist" xml:space="preserve">
+    <value>Mai yin waƙar</value>
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
+    <value>Mai yin waƙar albam</value>
+  </data>
+  <data name="Genre" xml:space="preserve">
+    <value>Nau'i</value>
+  </data>
+  <data name="Composer" xml:space="preserve">
+    <value>Marubucin kiɗa</value>
+  </data>
+  <data name="Genres" xml:space="preserve">
+    <value>Nau'o'i</value>
+  </data>
+  <data name="Composers" xml:space="preserve">
+    <value>Marubutan kiɗa</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Ba a sani ba</value>
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
+    <value>Kada ka sake nuna wannan</value>
+  </data>
+  <data name="SongNumber" xml:space="preserve">
+    <value>Lambar waƙa</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Tsarin fayil</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>Girman fayil</value>
+  </data>
+  <data name="BitRate" xml:space="preserve">
+    <value>Adadin bit</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Wurin fayil</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fayil</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Babban fayil</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Manyan fayiloli</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Nuna a cikin babban fayil</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Tsawon lokaci</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Mai yin waƙa da ba a sani ba</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Albam da ba a sani ba</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Sinai Player</value>
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
+    <value>Rohith Sinai</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Siga</value>
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
+    <value>Bayanan mai haɓaka manhaja</value>
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
+    <value>Lasisi na buɗaɗɗen tushe</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Manufar sirri</value>
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
+    <value>Aika ra'ayi</value>
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
+    <value>© 2026. An kiyaye duk haƙƙoƙi.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>Game da manhaja</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Gabaɗaya</value>
+  </data>
+  <data name="Metadata" xml:space="preserve">
+    <value>Ƙarin bayanai</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Haske</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Duhu</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Tsarin na'ura</value>
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
+    <value>Nuna hotunan mai yin waƙa masu motsi yayin kunna waƙa</value>
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
+    <value>Yanayin jigo</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
+    <value>Manyan fayilolin kafofin watsa labarai</value>
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
+    <value>Zaɓi wuraren da za a bincika don nemo fayilolin kiɗa da bidiyo</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>Ƙara babban fayil</value>
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
+    <value>Fayil da aka goge</value>
+  </data>
+  <data name="UnTitled" xml:space="preserve">
+    <value>Ba shi da suna {0}</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>Abu</value>
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
+    <value>Babu waƙoƙi ko bidiyoyi</value>
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
+    <value>Za a goge wannan {0} mai suna '{1}' har abada daga na'urarka</value>
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
+    <value>Za a goge {0} har abada daga na'urarka</value>
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
+    <value>Za a goge waɗannan fayiloli har abada daga na'urarka</value>
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
+    <value>Sakamakon bincike na "{0}"</value>
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
+    <value>Goge jerin waƙoƙi</value>
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
+    <value>Za a goge wannan jerin waƙoƙi mai suna '{0}'</value>
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
+    <value>Mai gyara bayanan jerin waƙoƙi</value>
+  </data>
+  <data name="Modify" xml:space="preserve">
+    <value>Canza</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Bidiyo</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
+    <value>Yana cire '{0}' daga wannan jerin waƙoƙi</value>
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
+    <value>Cire daga {0}</value>
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
+    <value>Cire babban fayil</value>
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
+    <value>Cire "{0}" daga binciken fayilolin kafofin watsa labarai</value>
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
+    <value>Tarin da ba ya buƙatar intanet</value>
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
+    <value>Zaɓi manyan fayilolin da ke ɗauke da kafofin watsa labaranka, sannan ka gina ɗakin karatu na kanka</value>
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
+    <value>Ƙwarewa mai zurfi</value>
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
+    <value>Yana samar da ƙarin bayanai game da kafofin watsa labaran da ka saya ta dijital, ka kwafi daga CD ko ka sauke</value>
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
+    <value>Inganci ba tare da asarar bayanai ba</value>
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
+    <value>Yana tallafa wa nau'ikan tsarin sauti da bidiyo da dama kuma yana kunna su cikin sauƙi</value>
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
+    <value>Barka da zuwa Sinai Player</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Ci gaba</value>
+  </data>
+  <data name="QueueList" xml:space="preserve">
+    <value>Jerin abubuwan kunnawa</value>
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
+    <value>Ba a sami komai ba</value>
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
+    <value>Da alama ba a sami {0} a cikin manyan fayilolin da ka zaɓa ba. Zaɓi wani babban fayil daban</value>
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
+    <value>Shigo da manyan fayiloli</value>
+  </data>
+  <data name="AddingItems" xml:space="preserve">
+    <value>Ana ƙara abubuwa ({0}/{1})</value>
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
+    <value>Ana cire abubuwa ({0}/{1})</value>
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
+    <value>Ana bincika sabbin abubuwa</value>
+  </data>
+  <data name="AddedItems" xml:space="preserve">
+    <value>Mun ƙara abubuwa {0}</value>
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
+    <value>Babu jerin waƙoƙi</value>
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
+    <value>Jerin waƙoƙin da ka ƙirƙira za su bayyana a nan</value>
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
+    <value>Mun cire abubuwa {0}</value>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Sarrafa maɓallin API dina</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Ɗauko bayanan kiɗa ta atomatik</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Dole ne ka bayar da maɓallin API domin loda hotunan murfin kundi, hotunan mawaka, mabiya, tarihin rayuwa da sauran bayanai ta intanet daga gidan yanar gizon TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Shafin da za a buɗe lokacin farawa</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Wanda aka rufe na ƙarshe</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Tuna jerin waƙoƙi lokacin fita</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Dakata da bidiyo lokacin danna baya</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Gajerun hanyoyin madannai</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>Daƙiƙa {0}</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Tsawon da za a tsallake da maɓallan kibiya na hagu/dama</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Adadin ƙarar sauti da maɓallan kibiya na sama/ƙasa</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Share ma'ajiyar wucin gadi</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Samu lambar tushe</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Manna maɓallin API ɗinka a nan</value></data>
 </root>

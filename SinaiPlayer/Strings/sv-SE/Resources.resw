@@ -414,9 +414,6 @@
   <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>Show animated artist images while playing song</value>
   </data>
-  <data name="SettingsCardFetchMetadataHeader" xml:space="preserve">
-    <value>Load music artworks and other info from online</value>
-  </data>
   <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>Theme mode</value>
   </data>
@@ -537,4 +534,18 @@
   <data name="RemovedItems" xml:space="preserve">
     <value>Vi har tagit bort {0} objekt</value>
   </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>Hantera min API-nyckel</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>Hämta musikmetadata automatiskt</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>Du måste ange en API-nyckel för att hämta albumomslag, artistbilder, följare, biografier och annan information online från webbplatsen TheAudioDb</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>Öppna flik vid start</value></data>
+<data name="LastClosed" xml:space="preserve"><value>Senast stängd</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>Kom ihåg kön vid avslut</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>Pausa videon när bakåtknappen trycks ned</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>Tangentbordsgenvägar</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} sekunder</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>Antal sekunder att hoppa med vänster-/högerpiltangenterna</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>Volymprocent med uppåt-/nedåtpiltangenterna</value></data>
+<data name="ClearCache" xml:space="preserve"><value>Rensa cacheminnet</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>Hämta källkod</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>Klistra in din API-nyckel här</value></data>
 </root>

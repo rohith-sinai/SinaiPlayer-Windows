@@ -1,462 +1,551 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<root>	
-	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-		<xsd:element name="root" msdata:IsDataSet="true">
-			<xsd:complexType>
-				<xsd:choice maxOccurs="unbounded">
-					<xsd:element name="data">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
-							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-						</xsd:complexType>
-					</xsd:element>
-					<xsd:element name="resheader">
-						<xsd:complexType>
-							<xsd:sequence>
-								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-							</xsd:sequence>
-							<xsd:attribute name="name" type="xsd:string" use="required" />
-						</xsd:complexType>
-					</xsd:element>
-				</xsd:choice>
-			</xsd:complexType>
-		</xsd:element>
-	</xsd:schema>
-	<resheader name="resmimetype">
-		<value>text/microsoft-resx</value>
-	</resheader>
-	<resheader name="version">
-		<value>1.3</value>
-	</resheader>
-	<resheader name="reader">
-		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<resheader name="writer">
-		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-	</resheader>
-	<data name="Add">
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
     <value>ਸ਼ਾਮਲ ਕਰੋ</value>
-</data>
-<data name="AddToPlaylist">
+  </data>
+  <data name="AddToPlaylist" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ</value>
-</data>
-<data name="Album">
+  </data>
+  <data name="Album" xml:space="preserve">
     <value>ਐਲਬਮ</value>
-</data>
-<data name="AlbumInfoEditor">
+  </data>
+  <data name="AlbumInfoEditor" xml:space="preserve">
     <value>ਐਲਬਮ ਦੀ ਜਾਣਕਾਰੀ ਸੋਧੋ</value>
-</data>
-<data name="Albums">
+  </data>
+  <data name="Albums" xml:space="preserve">
     <value>ਐਲਬਮ</value>
-</data>
-<data name="Artist">
+  </data>
+  <data name="Artist" xml:space="preserve">
     <value>ਕਲਾਕਾਰ</value>
-</data>
-<data name="Artists">
+  </data>
+  <data name="Artists" xml:space="preserve">
     <value>ਕਲਾਕਾਰ</value>
-</data>
-<data name="Back">
+  </data>
+  <data name="Back" xml:space="preserve">
     <value>ਪਿੱਛੇ</value>
-</data>
-<data name="Cancel">
+  </data>
+  <data name="Cancel" xml:space="preserve">
     <value>ਰੱਦ ਕਰੋ</value>
-</data>
-<data name="Close">
+  </data>
+  <data name="Close" xml:space="preserve">
     <value>ਬੰਦ ਕਰੋ</value>
-</data>
-<data name="CreatePlaylist">
+  </data>
+  <data name="CreatePlaylist" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟ ਬਣਾਓ</value>
-</data>
-<data name="DateAdded">
+  </data>
+  <data name="DateAdded" xml:space="preserve">
     <value>ਸ਼ਾਮਲ ਕਰਨ ਦੀ ਮਿਤੀ</value>
-</data>
-<data name="Delete">
+  </data>
+  <data name="Delete" xml:space="preserve">
     <value>ਮਿਟਾਓ</value>
-</data>
-<data name="Done">
+  </data>
+  <data name="Done" xml:space="preserve">
     <value>ਹੋ ਗਿਆ</value>
-</data>
-<data name="Edit">
+  </data>
+  <data name="Edit" xml:space="preserve">
     <value>ਸੋਧੋ</value>
-</data>
-<data name="ItemMissingDialogMessage">
+  </data>
+  <data name="ItemMissingDialogMessage" xml:space="preserve">
     <value>ਜਿਸ {0} ਨੂੰ ਤੁਸੀਂ ਖੋਲ੍ਹਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਹੇ ਹੋ, ਉਹ ਮੌਜੂਦ ਨਹੀਂ ਹੈ ਜਾਂ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ।</value>
-</data>
-<data name="Info">
+  </data>
+  <data name="Info" xml:space="preserve">
     <value>ਜਾਣਕਾਰੀ</value>
-</data>
-<data name="Last">
+  </data>
+  <data name="Last" xml:space="preserve">
     <value>ਆਖਰੀ</value>
-</data>
-<data name="Music">
+  </data>
+  <data name="Music" xml:space="preserve">
     <value>ਸੰਗੀਤ</value>
-</data>
-<data name="NewPlaylist">
+  </data>
+  <data name="NewPlaylist" xml:space="preserve">
     <value>ਨਵੀਂ ਪਲੇਲਿਸਟ</value>
-</data>
-<data name="Next">
+  </data>
+  <data name="Next" xml:space="preserve">
     <value>ਅਗਲਾ</value>
-</data>
-<data name="Now">
+  </data>
+  <data name="Now" xml:space="preserve">
     <value>ਹੁਣ</value>
-</data>
-<data name="NowPlaying">
+  </data>
+  <data name="NowPlaying" xml:space="preserve">
     <value>ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ</value>
-</data>
-<data name="Pause">
+  </data>
+  <data name="Pause" xml:space="preserve">
     <value>ਰੋਕੋ</value>
-</data>
-<data name="Play">
+  </data>
+  <data name="Play" xml:space="preserve">
     <value>ਚਲਾਓ</value>
-</data>
-<data name="Playlists">
+  </data>
+  <data name="Playlists" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟਾਂ</value>
-</data>
-<data name="Previous">
+  </data>
+  <data name="Previous" xml:space="preserve">
     <value>ਪਿਛਲਾ</value>
-</data>
-<data name="ReleaseYear">
+  </data>
+  <data name="ReleaseYear" xml:space="preserve">
     <value>ਰਿਲੀਜ਼ ਦਾ ਸਾਲ</value>
-</data>
-<data name="Remove">
+  </data>
+  <data name="Remove" xml:space="preserve">
     <value>ਹਟਾਓ</value>
-</data>
-<data name="RemoveFromPlaylist">
+  </data>
+  <data name="RemoveFromPlaylist" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟ ਵਿੱਚੋਂ ਹਟਾਓ</value>
-</data>
-<data name="Repeat">
+  </data>
+  <data name="Repeat" xml:space="preserve">
     <value>ਦੁਹਰਾਓ</value>
-</data>
-<data name="RepeatNone">
+  </data>
+  <data name="RepeatNone" xml:space="preserve">
     <value>ਦੁਹਰਾਓ ਨਹੀਂ</value>
-</data>
-<data name="RepeatOff">
+  </data>
+  <data name="RepeatOff" xml:space="preserve">
     <value>ਦੁਹਰਾਉਣਾ ਬੰਦ</value>
-</data>
-<data name="RepeatOn">
+  </data>
+  <data name="RepeatOn" xml:space="preserve">
     <value>ਦੁਹਰਾਉਣਾ ਚਾਲੂ</value>
-</data>
-<data name="RepeatOne">
+  </data>
+  <data name="RepeatOne" xml:space="preserve">
     <value>ਇੱਕ ਗੀਤ ਦੁਹਰਾਓ</value>
-</data>
-<data name="Save">
+  </data>
+  <data name="Save" xml:space="preserve">
     <value>ਸੁਰੱਖਿਅਤ ਕਰੋ</value>
-</data>
-<data name="SaveQueue">
+  </data>
+  <data name="SaveQueue" xml:space="preserve">
     <value>ਕਤਾਰ ਸੁਰੱਖਿਅਤ ਕਰੋ</value>
-</data>
-<data name="Search">
+  </data>
+  <data name="Search" xml:space="preserve">
     <value>ਖੋਜੋ</value>
-</data>
-<data name="SelectOrder">
+  </data>
+  <data name="SelectOrder" xml:space="preserve">
     <value>ਤਰਤੀਬ ਚੁਣੋ</value>
-</data>
-<data name="Settings">
+  </data>
+  <data name="Settings" xml:space="preserve">
     <value>ਸੈਟਿੰਗਾਂ</value>
-</data>
-<data name="ShowAlbum">
+  </data>
+  <data name="ShowAlbum" xml:space="preserve">
     <value>ਐਲਬਮ ਦਿਖਾਓ</value>
-</data>
-<data name="ShowArtist">
+  </data>
+  <data name="ShowArtist" xml:space="preserve">
     <value>ਕਲਾਕਾਰ ਦਿਖਾਓ</value>
-</data>
-<data name="Shuffle">
+  </data>
+  <data name="Shuffle" xml:space="preserve">
     <value>ਬੇਤਰਤੀਬ ਚਲਾਓ</value>
-</data>
-<data name="ShuffleAll">
+  </data>
+  <data name="ShuffleAll" xml:space="preserve">
     <value>ਸਭ ਕੁਝ ਬੇਤਰਤੀਬ ਚਲਾਓ</value>
-</data>
-<data name="Song">
+  </data>
+  <data name="Song" xml:space="preserve">
     <value>ਗੀਤ</value>
-</data>
-<data name="SongInfo">
+  </data>
+  <data name="SongInfo" xml:space="preserve">
     <value>ਗੀਤ ਦੀ ਜਾਣਕਾਰੀ</value>
-</data>
-<data name="SongInfoEditor">
+  </data>
+  <data name="SongInfoEditor" xml:space="preserve">
     <value>ਗੀਤ ਦੀ ਜਾਣਕਾਰੀ ਸੋਧੋ</value>
-</data>
-<data name="Songs">
+  </data>
+  <data name="Songs" xml:space="preserve">
     <value>ਗੀਤ</value>
-</data>
-<data name="SortBy">
+  </data>
+  <data name="SortBy" xml:space="preserve">
     <value>ਇਸ ਅਨੁਸਾਰ ਕ੍ਰਮਬੱਧ ਕਰੋ</value>
-</data>
-<data name="Speed">
+  </data>
+  <data name="Speed" xml:space="preserve">
     <value>ਗਤੀ</value>
-</data>
-<data name="Stop">
+  </data>
+  <data name="Stop" xml:space="preserve">
     <value>ਰੋਕੋ</value>
-</data>
-<data name="Title">
+  </data>
+  <data name="Title" xml:space="preserve">
     <value>ਸਿਰਲੇਖ</value>
-</data>
-<data name="VideoInfo">
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
     <value>ਵੀਡੀਓ ਦੀ ਜਾਣਕਾਰੀ</value>
-</data>
-<data name="Videos">
+  </data>
+  <data name="Videos" xml:space="preserve">
     <value>ਵੀਡੀਓ</value>
-</data>
-<data name="ItemMissingDialogTitle">
+  </data>
+  <data name="ItemMissingDialogTitle" xml:space="preserve">
     <value>ਆਈਟਮ ਮੌਜੂਦ ਨਹੀਂ ਹੈ</value>
-</data>
-<data name="DeleteDialogTitle">
+  </data>
+  <data name="DeleteDialogTitle" xml:space="preserve">
     <value>{0} ਮਿਟਾਓ</value>
-</data>
-<data name="FeedbackPromptDialogTitle">
+  </data>
+  <data name="FeedbackPromptDialogTitle" xml:space="preserve">
     <value>ਸਾਡਾ ਸਮਰਥਨ ਕਰੋ</value>
-</data>
-<data name="FeedbackPromptDialogMessage">
+  </data>
+  <data name="FeedbackPromptDialogMessage" xml:space="preserve">
     <value>Sinai Player ਪੂਰੀ ਤਰ੍ਹਾਂ ਸਾਡੇ ਪ੍ਰਸ਼ੰਸਕਾਂ ਵੱਲੋਂ ਦਿੱਤੇ ਦਾਨ ਨਾਲ ਚੱਲਦਾ ਹੈ। ਜੇਕਰ ਤੁਹਾਨੂੰ ਇਹ ਐਪ ਵਰਤਣਾ ਪਸੰਦ ਹੈ, ਤਾਂ ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਛੋਟੀ ਜਿਹੀ ਰਕਮ ਦਾਨ ਕਰਕੇ ਸਾਡਾ ਸਮਰਥਨ ਕਰੋ। ਇਸ ਨਾਲ ਸਾਨੂੰ ਸਰਵਰ ਦੇ ਖਰਚੇ ਪੂਰੇ ਕਰਨ, ਲਗਾਤਾਰ ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਬਣਾਉਣ ਅਤੇ ਤੁਹਾਨੂੰ ਵਿਗਿਆਪਨ-ਮੁਕਤ ਐਪ ਦਾ ਅਨੁਭਵ ਦੇਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।</value>
-</data>
-<data name="Donate">
+  </data>
+  <data name="Donate" xml:space="preserve">
     <value>ਦਾਨ ਕਰੋ</value>
-</data>
-<data name="RateUs">
+  </data>
+  <data name="RateUs" xml:space="preserve">
     <value>ਸਾਨੂੰ ਰੇਟ ਕਰੋ</value>
-</data>
-<data name="Later">
+  </data>
+  <data name="Later" xml:space="preserve">
     <value>ਬਾਅਦ ਵਿੱਚ</value>
-</data>
-<data name="DeveloperProfileDialogTitle">
+  </data>
+  <data name="DeveloperProfileDialogTitle" xml:space="preserve">
     <value>ਡਿਵੈਲਪਰ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ</value>
-</data>
-<data name="Position">
+  </data>
+  <data name="Position" xml:space="preserve">
     <value>ਸਥਿਤੀ</value>
-</data>
-<data name="Index">
+  </data>
+  <data name="Index" xml:space="preserve">
     <value>ਸੂਚਕਾਂਕ</value>
-</data>
-<data name="SongArtist">
+  </data>
+  <data name="SongArtist" xml:space="preserve">
     <value>ਗੀਤ ਦਾ ਕਲਾਕਾਰ</value>
-</data>
-<data name="AlbumArtist">
+  </data>
+  <data name="AlbumArtist" xml:space="preserve">
     <value>ਐਲਬਮ ਦਾ ਕਲਾਕਾਰ</value>
-</data>
-<data name="Genre">
+  </data>
+  <data name="Genre" xml:space="preserve">
     <value>ਸੰਗੀਤ ਸ਼ੈਲੀ</value>
-</data>
-<data name="Composer">
+  </data>
+  <data name="Composer" xml:space="preserve">
     <value>ਸੰਗੀਤਕਾਰ</value>
-</data>
-<data name="Genres">
+  </data>
+  <data name="Genres" xml:space="preserve">
     <value>ਸੰਗੀਤ ਸ਼ੈਲੀਆਂ</value>
-</data>
-<data name="Composers">
+  </data>
+  <data name="Composers" xml:space="preserve">
     <value>ਸੰਗੀਤਕਾਰ</value>
-</data>
-<data name="Unknown">
+  </data>
+  <data name="Unknown" xml:space="preserve">
     <value>ਅਣਜਾਣ</value>
-</data>
-<data name="DontShowThisAgain">
+  </data>
+  <data name="DontShowThisAgain" xml:space="preserve">
     <value>ਇਹ ਦੁਬਾਰਾ ਨਾ ਦਿਖਾਓ</value>
-</data>
-<data name="SongNumber">
+  </data>
+  <data name="SongNumber" xml:space="preserve">
     <value>ਗੀਤ ਨੰਬਰ</value>
-</data>
-<data name="Format">
+  </data>
+  <data name="Format" xml:space="preserve">
     <value>ਫਾਰਮੈਟ</value>
-</data>
-<data name="FileSize">
+  </data>
+  <data name="FileSize" xml:space="preserve">
     <value>ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ</value>
-</data>
-<data name="BitRate">
+  </data>
+  <data name="BitRate" xml:space="preserve">
     <value>ਬਿੱਟ ਰੇਟ</value>
-</data>
-<data name="FileLocation">
+  </data>
+  <data name="FileLocation" xml:space="preserve">
     <value>ਫ਼ਾਈਲ ਦਾ ਟਿਕਾਣਾ</value>
-</data>
-<data name="File">
+  </data>
+  <data name="File" xml:space="preserve">
     <value>ਫ਼ਾਈਲ</value>
-</data>
-<data name="Folder">
+  </data>
+  <data name="Folder" xml:space="preserve">
     <value>ਫੋਲਡਰ</value>
-</data>
-<data name="Folders">
+  </data>
+  <data name="Folders" xml:space="preserve">
     <value>ਫੋਲਡਰ</value>
-</data>
-<data name="ShowInFolder">
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
     <value>ਫੋਲਡਰ ਵਿੱਚ ਦਿਖਾਓ</value>
-</data>
-<data name="Duration">
+  </data>
+  <data name="Duration" xml:space="preserve">
     <value>ਮਿਆਦ</value>
-</data>
-<data name="UnknownArtist">
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
     <value>ਅਣਜਾਣ ਕਲਾਕਾਰ</value>
-</data>
-<data name="UnknownAlbum">
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
     <value>ਅਣਜਾਣ ਐਲਬਮ</value>
-</data>
-<data name="AppName">
+  </data>
+  <data name="AppName" xml:space="preserve">
     <value>Sinai Player</value>
-</data>
-<data name="DeveloperName">
+  </data>
+  <data name="DeveloperName" xml:space="preserve">
     <value>Rohith Sinai</value>
-</data>
-<data name="Version">
+  </data>
+  <data name="Version" xml:space="preserve">
     <value>ਵਰਜਨ</value>
-</data>
-<data name="DeveloperProfile">
+  </data>
+  <data name="DeveloperProfile" xml:space="preserve">
     <value>ਡਿਵੈਲਪਰ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ</value>
-</data>
-<data name="OpenSourceLicenses">
+  </data>
+  <data name="OpenSourceLicenses" xml:space="preserve">
     <value>ਓਪਨ ਸੋਰਸ ਲਾਇਸੰਸ</value>
-</data>
-<data name="PrivacyPolicy">
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
     <value>ਪਰਦੇਦਾਰੀ ਨੀਤੀ</value>
-</data>
-<data name="SendFeedback">
+  </data>
+  <data name="SendFeedback" xml:space="preserve">
     <value>ਫੀਡਬੈਕ ਭੇਜੋ</value>
-</data>
-<data name="SettingsExpanderAboutDescription">
+  </data>
+  <data name="SettingsExpanderAboutDescription" xml:space="preserve">
     <value>© 2026. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ।</value>
-</data>
-<data name="About">
+  </data>
+  <data name="About" xml:space="preserve">
     <value>ਇਸ ਬਾਰੇ</value>
-</data>
-<data name="General">
+  </data>
+  <data name="General" xml:space="preserve">
     <value>ਆਮ</value>
-</data>
-<data name="Metadata">
+  </data>
+  <data name="Metadata" xml:space="preserve">
     <value>ਮੈਟਾਡੇਟਾ</value>
-</data>
-<data name="Light">
+  </data>
+  <data name="Light" xml:space="preserve">
     <value>ਹਲਕਾ</value>
-</data>
-<data name="Dark">
+  </data>
+  <data name="Dark" xml:space="preserve">
     <value>ਗੂੜ੍ਹਾ</value>
-</data>
-<data name="System">
+  </data>
+  <data name="System" xml:space="preserve">
     <value>ਸਿਸਟਮ</value>
-</data>
-<data name="SettingsCardArtistSlideshowHeader">
+  </data>
+  <data name="SettingsCardArtistSlideshowHeader" xml:space="preserve">
     <value>ਕਲਾਕਾਰ ਦੀਆਂ ਤਸਵੀਰਾਂ</value>
-</data>
-<data name="SettingsCardFetchMetadataHeader">
-    <value>ਮੈਟਾਡੇਟਾ ਪ੍ਰਾਪਤ ਕਰੋ</value>
-</data>
-<data name="SettingsCardThemeModeHeader">
+  </data>
+  <data name="SettingsCardThemeModeHeader" xml:space="preserve">
     <value>ਥੀਮ ਮੋਡ</value>
-</data>
-<data name="SettingsExpandedMediaFoldersHeader">
+  </data>
+  <data name="SettingsExpandedMediaFoldersHeader" xml:space="preserve">
     <value>ਮੀਡੀਆ ਫੋਲਡਰ</value>
-</data>
-<data name="SettingsExpandedMediaFoldersDescription">
+  </data>
+  <data name="SettingsExpandedMediaFoldersDescription" xml:space="preserve">
     <value>ਉਹ ਫੋਲਡਰ ਚੁਣੋ ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਮੀਡੀਆ ਫ਼ਾਈਲਾਂ ਸਕੈਨ ਕੀਤੀਆਂ ਜਾਣ।</value>
-</data>
-<data name="AddFolder">
+  </data>
+  <data name="AddFolder" xml:space="preserve">
     <value>ਫੋਲਡਰ ਸ਼ਾਮਲ ਕਰੋ</value>
-</data>
-<data name="DeletedFile">
+  </data>
+  <data name="DeletedFile" xml:space="preserve">
     <value>ਮਿਟਾਈ ਗਈ ਫ਼ਾਈਲ</value>
-</data>
-<data name="UnTitled">
+  </data>
+  <data name="UnTitled" xml:space="preserve">
     <value>ਬਿਨਾਂ ਸਿਰਲੇਖ ਵਾਲਾ {0}</value>
-</data>
-<data name="Item">
+  </data>
+  <data name="Item" xml:space="preserve">
     <value>ਆਈਟਮ</value>
-</data>
-<data name="EmptyPlaylistSubTitle">
+  </data>
+  <data name="EmptyPlaylistSubTitle" xml:space="preserve">
     <value>ਇਸ ਪਲੇਲਿਸਟ ਵਿੱਚ ਹਾਲੇ ਕੋਈ ਆਈਟਮ ਨਹੀਂ ਹੈ।</value>
-</data>
-<data name="DeleteDialogMessageSingular">
+  </data>
+  <data name="DeleteDialogMessageSingular" xml:space="preserve">
     <value>ਇਹ {0} '{1}' ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੋਂ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।</value>
-</data>
-<data name="DeleteDialogMessagePlural">
+  </data>
+  <data name="DeleteDialogMessagePlural" xml:space="preserve">
     <value>{0} ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੋਂ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੇ ਜਾਣਗੇ।</value>
-</data>
-<data name="DeleteDialogMessageDefault">
+  </data>
+  <data name="DeleteDialogMessageDefault" xml:space="preserve">
     <value>ਇਹ ਫ਼ਾਈਲਾਂ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੋਂ ਪੱਕੇ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ।</value>
-</data>
-<data name="SearchResultsHeader">
+  </data>
+  <data name="SearchResultsHeader" xml:space="preserve">
     <value>"{0}" ਲਈ ਨਤੀਜੇ</value>
-</data>
-<data name="DeletePlaylistDialogTitle">
+  </data>
+  <data name="DeletePlaylistDialogTitle" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟ ਮਿਟਾਓ</value>
-</data>
-<data name="DeletePlaylistDialogMessage">
+  </data>
+  <data name="DeletePlaylistDialogMessage" xml:space="preserve">
     <value>ਇਹ ਪਲੇਲਿਸਟ '{0}' ਮਿਟਾ ਦਿੱਤੀ ਜਾਵੇਗੀ।</value>
-</data>
-<data name="PlaylistInfoEditor">
+  </data>
+  <data name="PlaylistInfoEditor" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟ ਦੀ ਜਾਣਕਾਰੀ ਸੋਧੋ</value>
-</data>
-<data name="Modify">
+  </data>
+  <data name="Modify" xml:space="preserve">
     <value>ਬਦਲੋ</value>
-</data>
-<data name="Video">
+  </data>
+  <data name="Video" xml:space="preserve">
     <value>ਵੀਡੀਓ</value>
-</data>
-<data name="RemoveItemFromPlaylistDialogMessage">
+  </data>
+  <data name="RemoveItemFromPlaylistDialogMessage" xml:space="preserve">
     <value>'{0}' ਨੂੰ ਇਸ ਪਲੇਲਿਸਟ ਵਿੱਚੋਂ ਹਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।</value>
-</data>
-<data name="RemoveItemFromPlaylistDialogTitle">
+  </data>
+  <data name="RemoveItemFromPlaylistDialogTitle" xml:space="preserve">
     <value>{0} ਵਿੱਚੋਂ ਹਟਾਓ</value>
-</data>
-<data name="RemoveFolderDialogTitle">
+  </data>
+  <data name="RemoveFolderDialogTitle" xml:space="preserve">
     <value>ਫੋਲਡਰ ਹਟਾਓ</value>
-</data>
-<data name="RemoveFolderDialogMessage">
+  </data>
+  <data name="RemoveFolderDialogMessage" xml:space="preserve">
     <value>ਮੀਡੀਆ ਫ਼ਾਈਲਾਂ ਦੀ ਸਕੈਨਿੰਗ ਵਿੱਚੋਂ "{0}" ਨੂੰ ਹਟਾਓ।</value>
-</data>
-<data name="IntroPageFeatureOneTitle">
+  </data>
+  <data name="IntroPageFeatureOneTitle" xml:space="preserve">
     <value>ਤੁਹਾਡਾ ਸੰਗੀਤ, ਤੁਹਾਡੇ ਤਰੀਕੇ ਨਾਲ</value>
-</data>
-<data name="IntroPageFeatureOneSubTitle">
+  </data>
+  <data name="IntroPageFeatureOneSubTitle" xml:space="preserve">
     <value>ਆਪਣੇ ਸੰਗੀਤ ਨੂੰ ਆਸਾਨੀ ਨਾਲ ਸੁਣੋ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ।</value>
-</data>
-<data name="IntroPageFeatureTwoTitle">
+  </data>
+  <data name="IntroPageFeatureTwoTitle" xml:space="preserve">
     <value>ਸੁੰਦਰ ਅਤੇ ਸੌਖਾ ਇੰਟਰਫੇਸ</value>
-</data>
-<data name="IntroPageFeatureTwoSubTitle">
+  </data>
+  <data name="IntroPageFeatureTwoSubTitle" xml:space="preserve">
     <value>ਸਾਫ਼-ਸੁਥਰੇ ਅਤੇ ਵਰਤਣ ਵਿੱਚ ਆਸਾਨ ਡਿਜ਼ਾਈਨ ਦਾ ਆਨੰਦ ਮਾਣੋ।</value>
-</data>
-<data name="IntroPageFeatureThreeTitle">
+  </data>
+  <data name="IntroPageFeatureThreeTitle" xml:space="preserve">
     <value>ਆਪਣੇ ਸੰਗੀਤ 'ਤੇ ਪੂਰਾ ਕੰਟਰੋਲ</value>
-</data>
-<data name="IntroPageFeatureThreeSubTitle">
+  </data>
+  <data name="IntroPageFeatureThreeSubTitle" xml:space="preserve">
     <value>ਆਪਣੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਪਲੇਬੈਕ ਨੂੰ ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਕੰਟਰੋਲ ਕਰੋ।</value>
-</data>
-<data name="IntroPageHeading">
+  </data>
+  <data name="IntroPageHeading" xml:space="preserve">
     <value>Sinai Player ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ</value>
-</data>
-<data name="Continue">
+  </data>
+  <data name="Continue" xml:space="preserve">
     <value>ਜਾਰੀ ਰੱਖੋ</value>
-</data>
-<data name="QueueList">
+  </data>
+  <data name="QueueList" xml:space="preserve">
     <value>ਚਲਾਉਣ ਦੀ ਕਤਾਰ</value>
-</data>
-<data name="EmptyViewTitle">
+  </data>
+  <data name="EmptyViewTitle" xml:space="preserve">
     <value>ਕੋਈ ਆਈਟਮ ਨਹੀਂ ਮਿਲੀ</value>
-</data>
-<data name="EmptyViewSubTitle">
+  </data>
+  <data name="EmptyViewSubTitle" xml:space="preserve">
     <value>ਲੱਗਦਾ ਹੈ ਕਿ ਤੁਹਾਡੇ ਚੁਣੇ ਹੋਏ ਫੋਲਡਰਾਂ ਵਿੱਚ ਕੋਈ {0} ਨਹੀਂ ਮਿਲਿਆ। ਕੋਈ ਹੋਰ ਫੋਲਡਰ ਚੁਣੋ।</value>
-</data>
-<data name="ImportFolders">
+  </data>
+  <data name="ImportFolders" xml:space="preserve">
     <value>ਫੋਲਡਰ ਆਯਾਤ ਕਰੋ</value>
-</data>
-<data name="AddingItems">
+  </data>
+  <data name="AddingItems" xml:space="preserve">
     <value>ਆਈਟਮਾਂ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ ({0}/{1})</value>
-</data>
-<data name="RemovingItems">
+  </data>
+  <data name="RemovingItems" xml:space="preserve">
     <value>ਆਈਟਮਾਂ ਹਟਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ ({0}/{1})</value>
-</data>
-<data name="CheckingForNewItems">
+  </data>
+  <data name="CheckingForNewItems" xml:space="preserve">
     <value>ਨਵੀਆਂ ਆਈਟਮਾਂ ਦੀ ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</value>
-</data>
-<data name="AddedItems">
+  </data>
+  <data name="AddedItems" xml:space="preserve">
     <value>{0} ਆਈਟਮਾਂ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ</value>
-</data>
-<data name="EmptyPlaylistViewTitle">
+  </data>
+  <data name="EmptyPlaylistViewTitle" xml:space="preserve">
     <value>ਪਲੇਲਿਸਟ ਖਾਲੀ ਹੈ</value>
-</data>
-<data name="EmptyPlaylistViewSubTitle">
+  </data>
+  <data name="EmptyPlaylistViewSubTitle" xml:space="preserve">
     <value>ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇਸ ਪਲੇਲਿਸਟ ਵਿੱਚ ਗੀਤ ਸ਼ਾਮਲ ਕਰੋ।</value>
-</data>
-<data name="RemovedItems">
+  </data>
+  <data name="RemovedItems" xml:space="preserve">
     <value>{0} ਆਈਟਮਾਂ ਹਟਾਈਆਂ ਗਈਆਂ ਹਨ</value>
-</data>
+  </data>
+  <data name="ManageApiKey" xml:space="preserve"><value>ਮੇਰੀ API ਕੁੰਜੀ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</value></data>
+<data name="SettingsCardFetchMetadataHeader" xml:space="preserve"><value>ਸੰਗੀਤ ਦਾ ਮੈਟਾਡੇਟਾ ਆਪਣੇ-ਆਪ ਪ੍ਰਾਪਤ ਕਰੋ</value></data>
+<data name="SettingsCardFetchMetadataDescription" xml:space="preserve"><value>TheAudioDb ਵੈੱਬਸਾਈਟ ਤੋਂ ਐਲਬਮ ਕਵਰ ਆਰਟ, ਕਲਾਕਾਰਾਂ ਦੀਆਂ ਤਸਵੀਰਾਂ, ਫਾਲੋਅਰਜ਼, ਜੀਵਨੀਆਂ ਅਤੇ ਹੋਰ ਜਾਣਕਾਰੀ ਆਨਲਾਈਨ ਲੋਡ ਕਰਨ ਲਈ ਤੁਹਾਨੂੰ API ਕੁੰਜੀ ਦੇਣੀ ਪਵੇਗੀ</value></data>
+<data name="SettingsCardStartupTab" xml:space="preserve"><value>ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਖੁੱਲ੍ਹਣ ਵਾਲੀ ਟੈਬ</value></data>
+<data name="LastClosed" xml:space="preserve"><value>ਆਖਰੀ ਵਾਰ ਬੰਦ ਕੀਤੀ ਗਈ</value></data>
+<data name="SettingsCardRememberQueue" xml:space="preserve"><value>ਬਾਹਰ ਜਾਣ ਵੇਲੇ ਕਤਾਰ ਯਾਦ ਰੱਖੋ</value></data>
+<data name="SettingsCardPauseOnBackHeader" xml:space="preserve"><value>ਪਿੱਛੇ ਦਬਾਉਣ 'ਤੇ ਵੀਡੀਓ ਰੋਕੋ</value></data>
+<data name="KeyboardShortcuts" xml:space="preserve"><value>ਕੀਬੋਰਡ ਸ਼ਾਰਟਕੱਟ</value></data>
+<data name="CustomSeconds" xml:space="preserve"><value>{0} ਸਕਿੰਟ</value></data>
+<data name="SettingsCardKeyboardArrowSkipSeconds" xml:space="preserve"><value>ਕੀਬੋਰਡ ਦੇ ਖੱਬੇ/ਸੱਜੇ ਤੀਰ ਵਾਲੀਆਂ ਕੁੰਜੀਆਂ ਨਾਲ ਛੱਡਣ ਦਾ ਸਮਾਂ</value></data>
+<data name="SettingsCardKeyboardArrowVolumePercentage" xml:space="preserve"><value>ਕੀਬੋਰਡ ਦੇ ਉੱਪਰ/ਹੇਠਾਂ ਤੀਰ ਵਾਲੀਆਂ ਕੁੰਜੀਆਂ ਨਾਲ ਆਵਾਜ਼ ਦਾ ਪ੍ਰਤੀਸ਼ਤ</value></data>
+<data name="ClearCache" xml:space="preserve"><value>ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ</value></data>
+<data name="GetSourceCode" xml:space="preserve"><value>ਸਰੋਤ ਕੋਡ ਪ੍ਰਾਪਤ ਕਰੋ</value></data>
+<data name="PasteApiKey" xml:space="preserve"><value>ਆਪਣੀ API ਕੁੰਜੀ ਇੱਥੇ ਪੇਸਟ ਕਰੋ</value></data>
 </root>
